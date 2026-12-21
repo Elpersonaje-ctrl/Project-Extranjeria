@@ -126,6 +126,9 @@
         .urgente-web { padding: .8rem 1rem; border-radius: 10px; background: #F6EBD3; color: #8a6420; font-size: .9rem; }
         .cta-web { border: 1px solid var(--rule); border-radius: 14px; background: var(--surface); padding: 1rem 1.1rem; display: flex; gap: 1rem; align-items: center; justify-content: space-between; flex-wrap: wrap; text-align: left; margin-bottom: 1rem; }
         .cta-web b { font-family: var(--font-display); font-size: 1.05rem; }
+        .invita-web { border-top: 1px solid var(--rule); margin-top: .9rem; padding-top: .8rem; font-size: .9rem; color: var(--ink-soft); }
+        .invita-web b { color: var(--ink); }
+        .invita-web button { margin-top: .55rem; background: none; border: 1px solid var(--forest); color: var(--forest); font: inherit; font-weight: 600; padding: .55rem .9rem; cursor: pointer; }
         .cta-web p { margin: 0; font-size: .9rem; color: var(--ink-soft); }
         .btn-cuenta { background: var(--forest); color: #fff; padding: .6rem 1.1rem; border-radius: 8px; font-weight: 600; font-size: .88rem; text-decoration: none; }
         .btn-cuenta:hover { background: var(--forest-light); }
@@ -345,7 +348,7 @@
                         <!-- 2026-11-07 (decisión del dueño): al acabar las preguntas, lo primero es la cita gratuita; la cuenta queda como segunda opción. -->
                         <div class="cita-web"><b>Habla gratis de tu caso con un experto</b><p>Primera cita gratuita por llamada de WhatsApp con un experto en migración: te ayudamos a ver por dónde empezar. De lunes a viernes, de 14:00 a 20:00 (hora de España).</p>
                             <a class="btn-cuenta btn-cita" href="https://wa.me/34665112314?text=Hola%2C%20quiero%20mi%20cita%20gratuita%20con%20un%20experto%20en%20migraci%C3%B3n%20%28WEB%29.%20Mi%20consulta%20es%20sobre%3A%20" target="_blank" rel="noopener">Pedir mi cita gratuita por WhatsApp</a></div>
-                        <div><b>Tu caso queda guardado. Sigue donde lo dejaste</b><p>Crea tu cuenta gratis y continúa esta misma conversación aquí mismo: tendrás a mano tus trámites, plazos y requisitos.</p></div>
+                        <div><b>Tu caso queda guardado. Sigue donde lo dejaste</b><p>Crea tu cuenta gratis y continúa esta misma conversación aquí mismo, sin límite de preguntas. También podrás guardar tus documentos en tu cuenta, gratis.</p></div>
                         <button type="button" class="btn-google" id="alta-google">Continuar con Google</button>
                         <p class="alta-o" id="alta-o">o con tu correo</p>
                         <p class="alta-interno" id="alta-interno" hidden>Para entrar con Google, abre esta página en tu navegador (Chrome o Safari). Aquí puedes crear la cuenta con tu correo:</p>
@@ -947,9 +950,24 @@
             if (esCuenta()) $("ask-pie").textContent = "Has entrado como " + (auth.currentUser.email || "tu cuenta") + ". Asistente virtual con inteligencia artificial. Orientación informativa: no sustituye a un abogado.";
         }
         function pedirCuenta() { $("ask-form").hidden = true; $("ask-tope").hidden = false; $("ask-pie").hidden = true; }
+        // Invitación suave a crear cuenta tras la primera respuesta (decisión del dueño 21-12-2026): la mitad de
+        // las conversaciones acaban en 1 pregunta y casi nadie llegaba al recuadro del final. No bloquea el chat.
+        let invitacionMostrada = false;
+        function invitarCuenta(nodo) {
+            if (invitacionMostrada || esCuenta()) return;
+            invitacionMostrada = true;
+            const d = document.createElement("div");
+            d.className = "invita-web";
+            d.innerHTML = '<b>Guarda tu caso y aprende cómo sacar los papeles tú mismo.</b> Crea tu cuenta gratis: preguntas sin límite y un sitio privado para guardar tus documentos.<br><button type="button">Crear mi cuenta gratis</button>';
+            d.querySelector("button").onclick = () => {
+                try { if (window.goatcounter && window.goatcounter.count) window.goatcounter.count({ path: "cuenta-invitacion-clic", title: "Clic en la invitación a crear cuenta", event: true }); } catch (_) {}
+                $("ask-tope").hidden = false; $("alta-google").scrollIntoView({ block: "center", behavior: "smooth" });
+            };
+            nodo.querySelector(".cuerpo").appendChild(d);
+        }
         // Cuenta sin preguntas libres (2026-11-07): primero la cita gratuita por WhatsApp; los servicios, después.
         function finCuenta() {
-            pintarAsistente('<div class="cta-web fin-web"><div><b>Has usado tus preguntas gratis por ahora</b><p>Habla gratis de tu caso con un experto en migración: primera cita por llamada de WhatsApp para ayudarte a ver por dónde empezar, de lunes a viernes de 14:00 a 20:00 (hora de España).</p></div>' +
+            pintarAsistente('<div class="cta-web fin-web"><div><b>Has hecho muchas preguntas hoy</b><p>Habla gratis de tu caso con un experto en migración: primera cita por llamada de WhatsApp para ayudarte a ver por dónde empezar, de lunes a viernes de 14:00 a 20:00 (hora de España).</p></div>' +
                 '<div class="fin-botones"><a class="btn-cuenta" href="https://wa.me/34665112314?text=Hola%2C%20quiero%20mi%20cita%20gratuita%20con%20un%20experto%20en%20migraci%C3%B3n%20%28WEB%29.%20Mi%20consulta%20es%20sobre%3A%20" target="_blank" rel="noopener">Pedir mi cita gratuita</a><a class="enlace-fin" href="' + APP + '/planes">Ver nuestros servicios</a></div></div>');
         }
 
@@ -984,6 +1002,7 @@
                 espera.querySelector(".cuerpo").innerHTML = html;
                 if (r.requiereCuenta) pedirCuenta();
                 else if (esCuenta() && r.cuota && r.cuota.restantes === 0) finCuenta();
+                else if (!esCuenta() && !r.urgente) invitarCuenta(espera);
             } catch (e) {
                 const msg = (e && e.message ? e.message : "Algo ha fallado. Inténtalo de nuevo.").replace(/^FirebaseError:\s*/, "");
                 espera.querySelector(".cuerpo").innerHTML = `<div class="error-web">${escapar(msg)}</div>`;
