@@ -2,346 +2,208 @@
 <html lang="es">
 <head>
     <meta charset="UTF-8">
-    <meta name="color-scheme" content="light dark">
+    <meta name="color-scheme" content="light">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Raíz - Asesores Expertos en Extranjería España</title>
-    <meta name="description" content="Pregunta tu duda de extranjería y recibe una respuesta con la normativa vigente y su fuente. Raíz prepara y presenta tu expediente de forma telemática.">
+    <meta name="description" content="Llevamos tu trámite de extranjería de principio a fin. La primera orientación es gratis por WhatsApp, y nuestro asistente responde tus dudas con la normativa vigente.">
     <link rel="canonical" href="https://raizextranjeria.es/">
     <meta property="og:type" content="website">
     <meta property="og:locale" content="es_ES">
     <meta property="og:site_name" content="Raíz - Asesores Expertos en Extranjería">
     <meta property="og:title" content="Raíz - Asesores Expertos en Extranjería">
-    <meta property="og:description" content="Tu trámite de extranjería, explicado con la fuente delante. Pregúntale a Raíz.">
+    <meta property="og:description" content="Llevamos tu trámite de extranjería de principio a fin. La primera orientación es gratis.">
     <meta property="og:url" content="https://raizextranjeria.es/">
     <meta property="og:image" content="https://raizextranjeria.es/og-image.png">
     <meta name="twitter:card" content="summary_large_image">
-    
+    <meta name="theme-color" content="#1C3B30">
     <link rel="preload" href="/fuentes/fraunces.woff2" as="font" type="font/woff2" crossorigin>
-    <link rel="preload" href="/fuentes/inter.woff2" as="font" type="font/woff2" crossorigin>
-
+    <link rel="preload" href="/fuentes/ibm-plex-sans.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="icon" href="/favicon.ico" sizes="any">
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+    <!-- Portada nueva (21-12-2026, R-260): diseño editorial sin recuadros, con la identidad de marca
+         (verde bosque y oro; títulos en Fraunces). La maqueta está en propuestas-diseno/g-portada-sin-cajas.html.
+         El chat (ids ask-* y alta-*) y su script de módulo son los de siempre: no cambies sus ids. -->
     <style>
+        @font-face { font-family: 'Fraunces'; font-style: normal; font-weight: 300 800; font-display: swap; src: url(/fuentes/fraunces.woff2) format('woff2'); }
+        @font-face { font-family: 'IBM Plex Sans'; font-style: normal; font-weight: 400 700; font-display: swap; src: url(/fuentes/ibm-plex-sans.woff2) format('woff2'); }
         :root {
-            --forest: #1C3B30;
-            --forest-light: #2F5C4C;
-            --forest-pale: #E7EEE8;
-            --gold: #B8874B;
-            --gold-light: #D9AE72;
-            --gold-texto: #8F6630; /* dorado para textos pequeños sobre fondo claro (contraste 4,9:1) */
-            --sand: #fbfaf7;
-            --sand-dark: #f3efe6;
-            --surface: #ffffff;
-            --ink: #211B14;
-            --ink-soft: #4A4032;
-            --ink-faint: #6b6250;
-            --rule: #C7B78E;
-            --rule-soft: #E4DCC5;
-            --shadow-lift: 0 10px 30px -12px rgba(28, 22, 12, 0.22);
-            --font-display: 'Fraunces', Georgia, serif;
-            --font-sans: 'Inter', system-ui, -apple-system, sans-serif;
-            --font-utility: 'Special Elite', 'Space Mono', monospace;
+            --bosque: #1C3B30; --oro: #8F6630; --oro-raya: #B8874B; --fondo: #FAF8F3; --tinta: #1B1916; --suave: #5C554B;
+            --raya: #D9D2C3; --tinte: #ECEEE4; --wa: #25D366; --wa-tinta: #06281A; --gratis: #13843F;
+            --fin-t: #E4ECE7; --fin-s: #AFC3B6; --blanco: #FFFFFF;
+            --tit: 'Fraunces', Georgia, serif; --txt: 'IBM Plex Sans', system-ui, sans-serif;
+            /* nombres que usa el chat */
+            --forest: var(--bosque); --forest-light: #2B5A47; --ink: var(--tinta); --ink-soft: var(--suave); --ink-faint: #8A8274;
+            --surface: var(--blanco); --rule: var(--raya); --gold-texto: var(--oro); --sand-dark: #F1EEE6; --font-display: var(--tit); --font-utility: var(--txt);
         }
-        body { font-family: var(--font-sans); color: var(--ink); background-color: var(--sand); scroll-behavior: smooth; -webkit-font-smoothing: antialiased; }
-        h1, h2, h3, h4, .font-serif-editorial { font-family: var(--font-display); text-wrap: balance; }
-        .font-stamp { font-family: var(--font-utility); }
-        :focus-visible { outline: 2px solid var(--forest-light); outline-offset: 2px; }
+        * { box-sizing: border-box; min-width: 0; }
+        [hidden] { display: none !important; }
+        html { scroll-behavior: smooth; scroll-padding-top: 76px; }
+        body { margin: 0; background: var(--fondo); color: var(--tinta); font: 17.5px/1.55 var(--txt); overflow-x: clip; -webkit-font-smoothing: antialiased; }
+        h1, h2, h3 { font-family: var(--tit); font-weight: 600; letter-spacing: -.015em; line-height: 1.08; margin: 0; text-wrap: balance; }
+        p { margin: 0; text-wrap: pretty; }
+        a { color: inherit; }
+        a:focus-visible, button:focus-visible, textarea:focus-visible { outline: 3px solid var(--oro-raya); outline-offset: 3px; }
+        .in { max-width: 760px; margin: 0 auto; }
 
-        /* Textura orgánica tipo papel (marca) */
-        .grain-bg { position: relative; }
-        .grain-bg::before {
-            content: ""; position: absolute; top: 0; left: 0; width: 100%; height: 100%;
-            opacity: 0.035; pointer-events: none; z-index: 1;
-            background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.65' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noise)'/%3E%3C/svg%3E");
-        }
+        /* Cabecera */
+        .cab { position: sticky; top: 0; z-index: 20; background: var(--fondo); border-bottom: 1px solid var(--tinta); }
+        .cab .in { display: flex; align-items: center; gap: 18px; padding: 12px 20px; max-width: 1040px; }
+        .logo { text-decoration: none; margin-right: auto; line-height: 1; }
+        .logo b { font: 600 27px/1 var(--tit); letter-spacing: -.015em; color: var(--bosque); }
+        .logo small { display: block; font-size: 11px; letter-spacing: .14em; text-transform: uppercase; color: var(--suave); margin-top: 4px; }
+        .cab-enlace { font-size: 16px; font-weight: 600; color: var(--bosque); text-underline-offset: 4px; }
+        .cab-guias { display: none; }
+        .wa-mini { display: grid; place-items: center; width: 42px; height: 42px; border-radius: 4px; background: var(--wa); color: var(--wa-tinta); flex: none; }
+        .wa-mini svg { width: 22px; height: 22px; }
+        @media (min-width: 560px) { .cab-guias { display: inline; } }
 
-        /* Transiciones de vistas */
-        .page-view { transition: opacity 0.3s ease-in-out, transform 0.3s ease-in-out; }
-        .page-view.hidden { display: none; opacity: 0; transform: translateY(10px); }
+        /* Portada */
+        .hero { padding: 40px 20px 34px; background: var(--tinte); }
+        .kicker { display: flex; align-items: center; gap: 10px; font-size: 12.5px; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; color: var(--oro); margin-bottom: 18px; }
+        .kicker::before { content: ""; width: 28px; height: 2px; background: var(--oro-raya); }
+        .hero h1 { font-size: clamp(40px, 11vw, 64px); color: var(--bosque); margin-bottom: 18px; }
+        .hero .lead { font-size: 20px; line-height: 1.45; color: var(--suave); }
+        .hero .lead b { color: var(--tinta); font-weight: 600; }
+        .btn { display: flex; align-items: center; justify-content: center; gap: 10px; width: 100%; max-width: 460px; min-height: 58px; margin-top: 28px; padding: 14px 18px; border-radius: 4px; background: var(--wa); color: var(--wa-tinta); font: 700 18px var(--txt); text-decoration: none; }
+        .btn svg { width: 23px; height: 23px; flex: none; }
+        .o-asistente { margin: 30px 0 12px; font-weight: 600; font-size: 17px; color: var(--bosque); }
+        .o-asistente span { font-weight: 400; color: var(--suave); }
+        .hechos { margin: 30px 0 0; padding: 0; list-style: none; border-top: 1px solid color-mix(in srgb, var(--bosque) 18%, transparent); }
+        .hechos li { padding: 12px 0; border-bottom: 1px solid color-mix(in srgb, var(--bosque) 18%, transparent); font-size: 16px; color: var(--suave); }
+        .hechos b { color: var(--tinta); font-weight: 600; }
 
-        /* Buscador del blog */
-        .triaje-input { border: 1px solid var(--rule); background-color: var(--surface); transition: all 0.2s ease; }
-        .triaje-input:focus { outline: none; border-color: var(--forest-light); box-shadow: 0 0 0 3px rgba(47,92,76,0.12); }
-
-        ::-webkit-scrollbar { width: 8px; }
-        ::-webkit-scrollbar-track { background: var(--sand); }
-        ::-webkit-scrollbar-thumb { background: var(--rule); border-radius: 4px; }
-        ::-webkit-scrollbar-thumb:hover { background: var(--gold); }
-
-        /* Cabecera y pie: en /comun.css (iguales en todas las páginas) */
-
-        /* ---- Portada: caja de pregunta ---- */
-        .hero { padding: 3.5rem 1rem 2.5rem; }
-        .hero-col { max-width: 720px; margin: 0 auto; text-align: center; }
-        .kicker { font-family: var(--font-utility); font-size: .75rem; letter-spacing: .14em; text-transform: uppercase; color: var(--gold-texto); }
-        .hero h1 { font-size: clamp(2.2rem, 7vw, 3.6rem); line-height: 1.08; font-weight: 700; color: var(--forest); margin: .7rem 0 .8rem; }
-        .hero h1 em { display: block; font-style: italic; font-weight: 400; color: var(--gold); }
-        .hero .lead { color: var(--ink-soft); max-width: 58ch; margin: 0 auto 1.6rem; font-size: 1.02rem; line-height: 1.6; }
-        .comp-caja { background: var(--surface); border: 1px solid var(--rule); border-radius: 16px; padding: .6rem .6rem .6rem 1rem; display: flex; align-items: flex-end; gap: .6rem; box-shadow: var(--shadow-lift); text-align: left; }
-        .comp-caja textarea { flex: 1; border: 0; outline: 0; background: none; resize: none; padding: .55rem 0; min-height: 44px; max-height: 120px; font: inherit; color: var(--ink); }
-        .comp-caja .env { width: 44px; height: 44px; border-radius: 11px; background: var(--forest); color: #fff; display: grid; place-items: center; border: 0; cursor: pointer; flex: none; }
-        .comp-caja .env:hover { background: var(--forest-light); }
-        .comp-caja .env svg { width: 18px; height: 18px; stroke: currentColor; fill: none; stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round; }
-        .hero .mini { margin-top: 1.1rem; font-size: .875rem; color: var(--ink-faint); }
-        .hero .mini.priv { margin-top: .3rem; } .hero .mini a { color: var(--forest); text-decoration: underline; }
-        .acciones-franja { display: flex; flex-wrap: wrap; align-items: center; gap: 1rem 1.5rem; margin-top: 1.8rem; }
-        .btn-cta-web { background: var(--forest); color: #fff; padding: .8rem 1.4rem; border-radius: 8px; font-weight: 600; text-decoration: none; }
-        .btn-cta-web:hover { background: var(--forest-light); }
-        .enlace-sec { font-size: .9rem; font-weight: 600; color: var(--forest); text-decoration: none; border-bottom: 1px solid var(--gold); padding-bottom: 1px; }
-        .leyenda { font-size: .82rem; color: var(--ink-soft); padding: .6rem .8rem; border-radius: 10px; background: var(--sand-dark); }
-        .btn-empezar { display: inline-block; background: var(--forest); color: #fff; padding: .85rem 1.8rem; border-radius: 999px; font-weight: 600; font-size: 1rem; text-decoration: none; box-shadow: var(--shadow-lift); }
-        .btn-empezar:hover { background: var(--forest-light); }
-        .nota-hero { margin: .8rem 0 0; font-size: .82rem; color: var(--ink-faint); }
-        .nota-hero span { color: var(--gold); margin: 0 .3rem; }
-        .nota-hero b { font-weight: inherit; white-space: nowrap; }
-        .pregunta-aqui { margin: 2.2rem 0 .7rem; font-size: .9rem; font-weight: 500; color: var(--ink-soft); }
-        /* Preguntas guía (2026-10-14): para quien no sabe por dónde empezar. Esquinas rectas, filete dorado al pasar. */
-        .sugs-web { display: flex; flex-wrap: wrap; justify-content: center; gap: .45rem; margin: 0 0 .9rem; }
-        .sugs-web button { padding: .55rem .85rem; min-height: 44px; border: 1px solid var(--rule); border-radius: 2px; background: var(--surface); font: inherit; font-size: .85rem; color: var(--ink-soft); cursor: pointer; text-align: left; }
-        .sugs-web button:hover, .sugs-web button:focus-visible { border-color: var(--gold); color: var(--forest); }
-        .hero .otro { display: inline-block; margin-top: .9rem; font-size: .86rem; font-weight: 500; color: var(--forest); text-decoration: none; border-bottom: 1px solid var(--gold); padding-bottom: 1px; }
-        .hero .otro:hover { color: var(--gold); }
-
-
-        /* ---- Conversación dentro de la portada ---- */
-        .conv-web { display: flex; flex-direction: column; gap: 1.3rem; margin: 0 0 1.3rem; text-align: left; }
+        /* Chat (mismos ids y clases que antes; solo cambia el aspecto) */
+        .comp-caja { background: var(--blanco); border: 1px solid var(--bosque); border-radius: 4px; padding: .55rem .55rem .55rem 1rem; display: flex; align-items: flex-end; gap: .6rem; }
+        .comp-caja textarea { flex: 1; border: 0; outline: 0; background: none; resize: none; padding: .6rem 0; min-height: 44px; max-height: 120px; font: inherit; color: var(--tinta); }
+        .comp-caja .env { width: 44px; height: 44px; border-radius: 4px; background: var(--bosque); color: #fff; display: grid; place-items: center; border: 0; cursor: pointer; flex: none; }
+        .comp-caja .env:disabled { opacity: .5; cursor: default; }
+        .comp-caja .env svg, .cab svg, .btn svg { stroke: currentColor; fill: none; stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round; }
+        .comp-caja .env svg { width: 18px; height: 18px; }
+        .hero .mini { margin-top: .9rem; font-size: 14px; color: var(--suave); }
+        .hero .mini.priv { margin-top: .3rem; }
+        .hero .mini a { color: var(--bosque); text-decoration: underline; }
+        .conv-web { display: flex; flex-direction: column; gap: 1.3rem; margin: 0 0 1.3rem; }
         .msg { display: flex; flex-direction: column; gap: .5rem; }
         .msg.yo { align-items: flex-end; }
-        .msg.yo .burbuja { background: var(--forest); color: #fff; padding: .6rem .95rem; border-radius: 16px 16px 4px 16px; max-width: 88%; white-space: pre-wrap; overflow-wrap: anywhere; }
-        .msg.ia .quien { font-family: var(--font-utility); font-size: .74rem; letter-spacing: .12em; color: var(--gold-texto); }
+        .msg.yo .burbuja { background: var(--bosque); color: #fff; padding: .6rem .95rem; border-radius: 4px; max-width: 88%; white-space: pre-wrap; overflow-wrap: anywhere; }
+        .msg.ia .quien { font-size: 12px; font-weight: 700; letter-spacing: .14em; color: var(--oro); }
         .msg.ia .cuerpo { display: flex; flex-direction: column; gap: .8rem; max-width: 64ch; }
-        .msg.ia p { margin: 0; font-size: 1rem; line-height: 1.6; color: var(--ink); }
+        .msg.ia p { margin: 0; font-size: 17px; line-height: 1.6; }
         .msg.ia ul { margin: 0; padding-left: 1.2rem; display: flex; flex-direction: column; gap: .3rem; }
-        .afirma { padding-left: .9rem; border-left: 2px solid var(--rule); display: flex; flex-direction: column; gap: .25rem; }
-        .afirma .tag { font-family: var(--font-utility); font-size: .76rem; letter-spacing: .08em; text-transform: uppercase; display: flex; align-items: center; gap: .4rem; }
+        .afirma { padding-left: .9rem; border-left: 2px solid var(--raya); display: flex; flex-direction: column; gap: .25rem; }
+        .afirma .tag { font-size: 12px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; display: flex; align-items: center; gap: .4rem; }
         .afirma .tag i { width: 7px; height: 7px; border-radius: 50%; background: currentColor; }
         .afirma.n { border-color: #2B6E4E; } .afirma.n .tag { color: #2B6E4E; }
         .afirma.o { border-color: #8a6420; } .afirma.o .tag { color: #8a6420; }
         .afirma.c { border-color: var(--forest-light); } .afirma.c .tag { color: var(--forest-light); }
         .afirma.v { border-color: #9C2B2B; } .afirma.v .tag { color: #9C2B2B; }
-        .fuente { font-family: var(--font-utility); font-size: .8rem; color: var(--ink-soft); }
+        .fuente { font-size: 13.5px; color: var(--suave); }
+        .leyenda { font-size: 13.5px; color: var(--suave); padding: .6rem .8rem; background: var(--blanco); border-left: 2px solid var(--raya); }
         .pensando { display: flex; gap: 4px; padding: .4rem 0; }
-        .pensando i { width: 7px; height: 7px; border-radius: 50%; background: var(--ink-faint); animation: pens 1s infinite ease-in-out; }
+        .pensando i { width: 7px; height: 7px; border-radius: 50%; background: var(--suave); animation: pens 1s infinite ease-in-out; }
         .pensando i:nth-child(2) { animation-delay: .15s; } .pensando i:nth-child(3) { animation-delay: .3s; }
         @keyframes pens { 0%, 80%, 100% { opacity: .25; } 40% { opacity: 1; } }
-        .error-web { padding: .7rem .9rem; border-radius: 10px; background: #F4E2E0; color: #9C2B2B; font-size: .9rem; }
-        .urgente-web { padding: .8rem 1rem; border-radius: 10px; background: #F6EBD3; color: #8a6420; font-size: .9rem; }
-        .cta-web { border: 1px solid var(--rule); border-radius: 14px; background: var(--surface); padding: 1rem 1.1rem; display: flex; gap: 1rem; align-items: center; justify-content: space-between; flex-wrap: wrap; text-align: left; margin-bottom: 1rem; }
-        .cta-web b { font-family: var(--font-display); font-size: 1.05rem; }
-        .invita-web { border-top: 1px solid var(--rule); margin-top: .9rem; padding-top: .8rem; font-size: .9rem; color: var(--ink-soft); }
-        .invita-web b { color: var(--ink); }
-        .invita-web button { margin-top: .55rem; background: none; border: 1px solid var(--forest); color: var(--forest); font: inherit; font-weight: 600; padding: .55rem .9rem; cursor: pointer; }
-        .cta-web p { margin: 0; font-size: .9rem; color: var(--ink-soft); }
-        .btn-cuenta { background: var(--forest); color: #fff; padding: .6rem 1.1rem; border-radius: 8px; font-weight: 600; font-size: .88rem; text-decoration: none; }
-        .btn-cuenta:hover { background: var(--forest-light); }
-        .comp-caja .env:disabled { opacity: .5; cursor: default; }
-
-
-        /* ---- Servicios: carrusel que se puede arrastrar, con flechas y puntos de página (2026-10-12) ---- */
-        .bloque-servicios { padding: 3.6rem 0 3.2rem; background: var(--sand-dark); border-top: 1px solid var(--rule-soft); overflow: hidden; }
-        .serv-cab { text-align: center; margin: 0 auto 2.2rem; padding: 0 1rem; }
-        .serv-cab h2 { font-size: clamp(1.6rem, 4vw, 2.2rem); font-weight: 500; letter-spacing: -.015em; color: var(--forest); margin: 0; }
-        .serv-cab h2 em { font-style: italic; font-weight: 300; color: var(--gold-texto); }
-        .cinta { max-width: 1240px; margin: 0 auto; }
-        .cinta-pista { position: relative; display: flex; gap: 1.4rem; overflow-x: auto; scroll-snap-type: x mandatory; scroll-behavior: smooth; scroll-padding: 0 1.5rem; padding: .5rem 1.5rem 1rem; scrollbar-width: none; cursor: grab; }
-        .cinta-pista::-webkit-scrollbar { display: none; }
-        .cinta-pista.arrastrando { cursor: grabbing; scroll-snap-type: none; scroll-behavior: auto; user-select: none; }
-        .cinta-nav { display: flex; align-items: center; justify-content: center; gap: 1.1rem; margin-top: 1.1rem; padding: 0 1rem; }
-        .cinta-flecha { width: 44px; height: 44px; flex: none; border: 1px solid #C7B78E; background: transparent; color: var(--forest); display: grid; place-items: center; cursor: pointer; transition: background .2s, color .2s; }
-        .cinta-flecha:hover, .cinta-flecha:focus-visible { background: var(--forest); color: #fff; border-color: var(--forest); outline: none; }
-        .cinta-flecha svg { width: 16px; height: 16px; stroke: currentColor; fill: none; stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; }
-        .cinta-puntos { display: flex; flex-wrap: wrap; justify-content: center; gap: .1rem; max-width: 70vw; }
-        .cinta-puntos button { width: 22px; height: 22px; padding: 0; border: 0; background: none; cursor: pointer; display: grid; place-items: center; }
-        .cinta-puntos button::before { content: ""; width: 8px; height: 8px; border-radius: 50%; border: 1px solid var(--gold); transition: background .2s, transform .2s; }
-        .cinta-puntos button[aria-current="true"]::before { background: var(--gold); transform: scale(1.15); }
-        .cinta-puntos button:focus-visible { outline: 1px solid var(--forest); }
-        .serv-tarjeta { flex: none; width: 300px; scroll-snap-align: start; background: var(--surface); border: 1px solid #C7B78E; display: flex; flex-direction: column; text-decoration: none; color: inherit; transition: border-color .3s, transform .3s; }
-        .serv-tarjeta:hover, .serv-tarjeta:focus-visible { border-color: var(--forest); transform: translateY(-3px); outline: none; }
-        .serv-dibujo { aspect-ratio: 4 / 3; overflow: hidden; background: var(--forest); }
-        .serv-dibujo img, .serv-dibujo svg { width: 100%; height: 100%; object-fit: cover; display: block; }
-        .serv-texto { padding: 1.2rem 1.3rem 1.3rem; display: flex; flex-direction: column; gap: .55rem; flex: 1; }
-        .serv-texto h3 { font-size: 1.25rem; font-weight: 500; color: var(--forest); margin: 0; letter-spacing: -.01em; display: flex; justify-content: space-between; align-items: flex-start; gap: .8rem; }
-        .serv-ver { margin-top: auto; padding-top: .6rem; font-size: .9rem; font-weight: 600; color: var(--forest); text-decoration: underline; text-decoration-color: var(--gold); text-underline-offset: 4px; }
-        .serv-tarjeta:hover .serv-ver { color: var(--gold-texto); }
-        .serv-texto p { margin: 0; font-size: .95rem; line-height: 1.55; color: var(--ink-soft); }
-        @media (max-width: 720px) { .serv-tarjeta { width: 250px; } .cinta-pista { gap: 1rem; padding: .5rem 1rem 1rem; scroll-padding: 0 1rem; } .cinta-nav { gap: .5rem; } .cinta-puntos { max-width: none; flex-wrap: nowrap; gap: 0; } .cinta-cuenta { min-width: 5.5rem; text-align: center; font-family: var(--font-utility); font-size: .9rem; letter-spacing: .08em; color: var(--ink-soft); } }
-        @media (prefers-reduced-motion: reduce) { .cinta-pista { scroll-behavior: auto; } }
-
-        /* ---- La IA de Raíz ---- */
-        .etiqueta { font-family: var(--font-utility); font-size: .75rem; letter-spacing: .2em; text-transform: uppercase; color: var(--gold-texto); display: block; margin-bottom: .5rem; }
-        .bloque-ia { padding: 3.6rem 1rem 3.2rem; background: var(--surface); border-top: 1px solid var(--rule-soft); border-bottom: 1px solid var(--rule-soft); }
-        .ia-in { max-width: 960px; margin: 0 auto; display: grid; grid-template-columns: minmax(0, 1fr) 325px; gap: 3rem; align-items: center; }
-        .ia-in.sin-video { grid-template-columns: minmax(0, 1fr); max-width: 760px; }
-        .bloque-ia h2 { font-size: clamp(1.7rem, 4vw, 2.3rem); font-weight: 700; line-height: 1.15; color: var(--forest); margin: 0 0 .9rem; }
-        .bloque-ia h2 em { font-style: italic; font-weight: 400; color: var(--gold-texto); }
-        .ia-intro { color: var(--ink-soft); font-size: 1.02rem; line-height: 1.65; margin: 0 0 1.5rem; }
-        .ia-puntos { list-style: none; margin: 0 0 1.8rem; padding: 0; display: flex; flex-direction: column; gap: .95rem; }
-        .ia-puntos li { position: relative; padding-left: 1.6rem; font-size: .94rem; line-height: 1.6; color: var(--ink-soft); }
-        .ia-puntos li::before { content: ""; position: absolute; left: 0; top: .5rem; width: 9px; height: 9px; border-radius: 50%; background: var(--gold); box-shadow: 0 0 0 4px rgba(184, 135, 75, .18); }
-        .ia-puntos b { color: var(--forest); }
-        .ia-video { width: 325px; aspect-ratio: 9 / 16; border-radius: 16px; overflow: hidden; background: var(--sand-dark); border: 1px solid var(--rule); }
-        .ia-video iframe { width: 100%; height: 100%; border: 0; display: block; }
-        .ia-video .hueco { height: 100%; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: .5rem; padding: 1.5rem; text-align: center; border: 2px dashed var(--rule); border-radius: 16px; color: var(--ink-soft); font-size: .88rem; }
-        .ia-video .hueco b { font-family: var(--font-display); color: var(--forest); font-size: 1.1rem; }
-        .ia-aviso { max-width: 960px; margin: 2.4rem auto 0; }
-        @media (max-width: 820px) { .ia-in { grid-template-columns: 1fr; gap: 2rem; } .ia-video { justify-self: center; width: min(325px, 100%); } }
-
-        /* ---- Franja "quiénes somos" ---- */
-        .franja { border-top: 1px solid var(--rule-soft); padding: 3rem 1rem; background: var(--surface); }
-        .franja-in { max-width: 960px; margin: 0 auto; }
-        .franja h2 { font-size: 1.75rem; font-weight: 700; margin: 0 0 1.4rem; }
-        .puntos { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.6rem; }
-        .puntos h3 { font-family: var(--font-sans); font-size: .95rem; font-weight: 600; letter-spacing: 0; margin: 0 0 .3rem; color: var(--forest); }
-        .puntos p { font-size: .9rem; color: var(--ink-soft); line-height: 1.55; margin: 0; }
-        .aviso-legal { margin-top: 1.8rem; padding: .85rem 1rem; border-radius: 10px; background: var(--sand-dark); color: var(--ink-soft); font-size: .875rem; line-height: 1.55; }
-        .blog-franja { padding: 3rem 1rem 3.5rem; }
-        .blog-franja-in { max-width: 960px; margin: 0 auto; }
-        @media (max-width: 720px) { .puntos { grid-template-columns: 1fr; gap: 1.2rem; } .hero { padding-top: 2.4rem; } }
-
-        /* ---- Acabado sobrio y elegante (2026-09-24, la dueña: «menos redondeado, más luxury») ----
-           Esquinas rectas, líneas finas doradas, tipografía con más aire y botones en versalitas. */
-        .btn-empezar, .btn-cta-web, .btn-cuenta { display: inline-block; }
-        .hero { padding-top: 4.5rem; }
-        .hero h1 { font-weight: 500; letter-spacing: -.02em; }
-        .hero h1 em { font-weight: 300; }
-        .kicker, .etiqueta { letter-spacing: .28em; }
-        .btn-empezar, .btn-cta-web, .btn-cuenta {
-            border-radius: 0; box-shadow: none; text-transform: uppercase; letter-spacing: .16em; font-size: .76rem; font-weight: 600;
-            padding: 1.05rem 2.2rem; background: var(--forest); border: 1px solid var(--forest); outline: 1px solid rgba(184,135,75,.55); outline-offset: -5px;
-        }
-        .btn-empezar:hover, .btn-cta-web:hover, .btn-cuenta:hover { background: #142C24; }
-        .comp-caja { border-radius: 0; border-color: #C7B78E; box-shadow: 0 24px 60px -30px rgba(28,59,48,.35); padding: .75rem .75rem .75rem 1.2rem; }
-        .comp-caja .env { border-radius: 0; }
-        .msg.yo .burbuja { border-radius: 0; }
-        .leyenda, .error-web, .urgente-web, .cta-web { border-radius: 0; }
-        /* Crear la cuenta dentro del chat (2026-10-22): mismo acabado sobrio, esquinas rectas */
-        .alta-web { flex-direction: column; align-items: stretch; gap: .7rem; }
-        .cita-web { display: flex; flex-direction: column; gap: .5rem; padding-bottom: .9rem; border-bottom: 1px solid var(--rule); }
-        .cita-web .btn-cita { align-self: flex-start; }
-        .alta-web .btn-google { background: var(--surface); color: var(--ink); border: 1px solid #C7B78E; padding: .9rem 1rem; font: inherit; font-weight: 600; cursor: pointer; border-radius: 0; }
-        .alta-web .btn-google:hover { border-color: var(--forest); }
-        .alta-web .alta-o, .alta-web .alta-interno { text-align: center; font-size: .875rem; color: var(--ink-faint); margin: 0; }
-        .alta-web .alta-interno { text-align: left; color: var(--ink-soft); }
+        .error-web { padding: .7rem .9rem; background: #F4E2E0; color: #9C2B2B; font-size: 15px; }
+        .urgente-web { padding: .8rem 1rem; background: #F6EBD3; color: #6E4F18; font-size: 15px; }
+        .urgente-web a { color: inherit; font-weight: 700; }
+        .invita-web { border-top: 1px solid var(--raya); margin-top: .4rem; padding-top: .8rem; font-size: 16px; color: var(--suave); }
+        .invita-web b { color: var(--tinta); }
+        .invita-web button { margin-top: .6rem; background: none; border: 1px solid var(--bosque); color: var(--bosque); font: inherit; font-weight: 600; padding: .6rem 1rem; border-radius: 4px; cursor: pointer; }
+        .cta-web { border-top: 2px solid var(--bosque); background: var(--blanco); padding: 1.1rem 1.1rem 1.2rem; display: flex; flex-direction: column; gap: .8rem; margin-bottom: 1rem; }
+        .cta-web b { font-family: var(--tit); font-size: 20px; font-weight: 600; color: var(--bosque); }
+        .cta-web p { margin: .25rem 0 0; font-size: 15.5px; color: var(--suave); }
+        .btn-cuenta { display: inline-flex; align-items: center; justify-content: center; min-height: 48px; background: var(--bosque); color: #fff; padding: .7rem 1.2rem; border: 0; border-radius: 4px; font: 600 16px var(--txt); text-decoration: none; cursor: pointer; }
+        .btn-cuenta.btn-cita, .fin-web .btn-cuenta { background: var(--wa); color: var(--wa-tinta); }
+        .cita-web { display: flex; flex-direction: column; gap: .5rem; padding-bottom: 1rem; border-bottom: 1px solid var(--raya); }
+        .cita-web .btn-cita { align-self: stretch; }
+        .alta-web .btn-google { background: var(--blanco); color: var(--tinta); border: 1px solid var(--tinta); padding: .9rem 1rem; font: inherit; font-weight: 600; cursor: pointer; border-radius: 4px; }
+        .alta-web .alta-o, .alta-web .alta-interno { text-align: center; font-size: 14px; color: var(--suave); margin: 0; }
+        .alta-web .alta-interno { text-align: left; }
         .alta-web form { display: flex; flex-direction: column; gap: .55rem; }
-        .alta-web input { width: 100%; border: 1px solid #C7B78E; background: var(--surface); padding: .8rem .9rem; font: inherit; color: var(--ink); border-radius: 0; }
-        .alta-web input:focus { outline: 1px solid var(--forest); border-color: var(--forest); }
+        .alta-web input { width: 100%; border: 1px solid var(--raya); background: var(--blanco); padding: .8rem .9rem; font: inherit; color: var(--tinta); border-radius: 4px; }
+        .alta-web input:focus { outline: 2px solid var(--bosque); border-color: var(--bosque); }
         .alta-web .alta-pass { display: flex; }
-        .alta-web .alta-pass input { flex: 1; border-right: 0; }
-        .alta-web .alta-pass button { border: 1px solid #C7B78E; background: var(--surface); padding: 0 .9rem; font: inherit; font-size: .82rem; color: var(--forest); cursor: pointer; }
-        .alta-web .btn-cuenta { width: 100%; cursor: pointer; }
+        .alta-web .alta-pass input { flex: 1; border-radius: 4px 0 0 4px; }
+        .alta-web .alta-pass button { border: 1px solid var(--raya); border-left: 0; background: var(--blanco); padding: 0 .9rem; font: inherit; font-size: 14px; color: var(--bosque); cursor: pointer; border-radius: 0 4px 4px 0; }
+        .alta-web .btn-cuenta { width: 100%; }
         .alta-web .btn-cuenta:disabled { opacity: .6; cursor: default; }
-        .alta-web .alta-letra { font-size: .875rem; color: var(--ink-faint); margin: 0; }
-        .alta-web .alta-letra a { color: var(--forest); text-decoration: underline; }
+        .alta-web .alta-letra { font-size: 14px; color: var(--suave); margin: 0; }
+        .alta-web .alta-letra a { color: var(--bosque); text-decoration: underline; }
         .fin-web { margin: 0; }
         .fin-web .fin-botones { display: flex; gap: 1rem; align-items: center; flex-wrap: wrap; }
-        .fin-web .enlace-fin { color: var(--forest); text-decoration: underline; font-size: .88rem; }
-        .aviso-legal { border-radius: 0; background: transparent; border-top: 1px solid #C7B78E; padding: 1rem 0 0; }
-        .serv-cab h2, .bloque-ia h2 { font-weight: 500; letter-spacing: -.015em; }
-        .serv-cab h2 em, .bloque-ia h2 em { font-weight: 300; }
-        .ia-puntos li::before { width: 14px; height: 1px; border-radius: 0; box-shadow: none; top: .8rem; }
-        .ia-puntos li { padding-left: 1.9rem; }
-        .ia-video, .ia-video .hueco { border-radius: 0; }
-        /* Portada del lienzo (2026-11-02): botón de WhatsApp con el mismo acabado que los demás y tamaños que eligió el dueño */
-        .btn-empezar.btn-wa { display: inline-flex; align-items: center; gap: .7rem; min-height: 44px; }
-        .btn-wa svg { width: 18px; height: 18px; stroke: currentColor; fill: none; stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; flex: none; }
-        #ask-saludo { margin-bottom: 2.4rem; }
-        @media (min-width: 721px) { .hero .kicker { font-size: 17.5px; } }
-        @media (max-width: 720px) { .hero h1 { font-size: 33.2px; } .hero .lead { font-size: 14px; line-height: 1.25; } .btn-empezar.btn-wa { padding-left: 1.6rem; padding-right: 1.6rem; } }
-        /* ---- Cómo funciona: 3 pasos con precio (2026-11-22) ---- */
-        .bloque-pasos { padding: 3.4rem 1rem 3.2rem; background: var(--surface); border-top: 1px solid var(--rule-soft); }
-        .bloque-pasos h2 { font-size: clamp(1.6rem, 4vw, 2.2rem); font-weight: 500; letter-spacing: -.015em; line-height: 1.15; color: var(--forest); margin: 0 0 1.8rem; }
-        .bloque-pasos h2 em { font-style: italic; font-weight: 300; color: var(--gold-texto); }
-        .pasos { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0; border-top: 1px solid var(--rule); }
-        .pasos li { position: relative; padding: 1.4rem 1.6rem 1.4rem 0; display: flex; flex-direction: column; gap: .35rem; }
-        .pasos li + li { padding-left: 1.6rem; border-left: 1px solid var(--rule-soft); }
-        .paso-num { font-family: var(--font-display); font-size: 2.4rem; line-height: 1; font-weight: 500; color: var(--gold); }
-        .pasos h3 { margin: .5rem 0 0; font-size: 1.2rem; font-weight: 600; color: var(--forest); }
-        .paso-precio { margin: 0; font-family: var(--font-display); font-size: 1.35rem; font-weight: 600; color: var(--gold-texto); }
-        .pasos p:not(.paso-precio) { margin: .2rem 0 0; font-size: .95rem; line-height: 1.55; color: var(--ink-soft); }
-        .pasos-nota { margin: .4rem 0 1.6rem; padding-top: 1rem; border-top: 1px solid var(--rule-soft); font-size: .875rem; line-height: 1.55; color: var(--ink-faint); }
-        @media (max-width: 760px) {
-            .pasos { grid-template-columns: 1fr; }
-            .pasos li, .pasos li + li { padding: 1.2rem 0 1.2rem 3.4rem; border-left: 0; }
-            .pasos li + li { border-top: 1px solid var(--rule-soft); }
-            .paso-num { position: absolute; left: 0; top: 1.15rem; font-size: 2rem; }
-            .pasos h3 { margin-top: 0; }
-        }
-        /* La portada (hero) explica que la caja es del asistente: WhatsApp primero, el chat como segunda opción. */
-        #ask-saludo { margin-bottom: 0; }
-        .hero .o-asistente { margin: 1.9rem 0 .8rem; font-size: .9rem; color: var(--ink-soft); }
+        .fin-web .enlace-fin { color: var(--bosque); text-decoration: underline; font-size: 15px; }
 
-        /* ---- Mismo ancho que la cabecera y el pie en todas las secciones (2026-11-22) ----
-           Antes cada bloque tenía su ancho (960, 1240, 760 px) y en el ordenador los bordes no casaban. */
-        .pasos-in, .ia-in, .ia-in.sin-video, .ia-aviso, .blog-franja-in, .serv-cab { max-width: calc(72rem - 32px); margin-left: auto; margin-right: auto; }
-        .ia-in.sin-video .ia-texto { max-width: 760px; }
-        .serv-cab { text-align: left; padding: 0 1rem; box-sizing: content-box; }
-        /* El carrusel sigue de borde a borde, pero la primera tarjeta empieza donde empieza el resto del contenido. */
-        .cinta { max-width: none; }
-        .cinta-pista, .cinta-pista.arrastrando { --borde: max(1rem, calc((100% - 72rem) / 2 + 16px)); padding-left: var(--borde); padding-right: var(--borde); scroll-padding: 0 var(--borde); }
+        /* Secciones */
+        .sec { padding: 46px 20px 42px; border-top: 1px solid var(--tinta); }
+        .tinte { background: var(--tinte); }
+        .num { display: flex; justify-content: space-between; font-size: 12.5px; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; color: var(--suave); margin-bottom: 16px; }
+        .num span:first-child { color: var(--oro); }
+        .sec h2 { font-size: clamp(32px, 8.6vw, 44px); color: var(--bosque); margin-bottom: 10px; }
+        .sec .sub { font-size: 17.5px; color: var(--suave); margin-bottom: 22px; }
+        .filas { border-top: 1px solid var(--raya); }
+        .filas a { display: flex; align-items: center; gap: 14px; padding: 18px 0; border-bottom: 1px solid var(--raya); text-decoration: none; }
+        .filas a:hover b { text-decoration: underline; text-decoration-color: var(--oro-raya); text-underline-offset: 4px; }
+        .filas b { display: block; font: 600 22px/1.2 var(--tit); letter-spacing: -.01em; }
+        .filas small { display: block; color: var(--suave); font-size: 15px; margin-top: 4px; }
+        .filas i { margin-left: auto; font-style: normal; font-size: 22px; color: var(--oro-raya); flex: none; }
+        .enlace { display: inline-flex; align-items: center; gap: 8px; margin-top: 18px; font-weight: 600; font-size: 17px; color: var(--bosque); text-decoration: underline; text-decoration-thickness: 1.5px; text-underline-offset: 5px; }
+        .precios { border-top: 1px solid color-mix(in srgb, var(--bosque) 18%, transparent); }
+        .precio { display: grid; grid-template-columns: 104px minmax(0, 1fr); gap: 16px; padding: 22px 0; border-bottom: 1px solid color-mix(in srgb, var(--bosque) 18%, transparent); }
+        .precio .cifra { font: 600 32px/1 var(--tit); letter-spacing: -.015em; color: var(--bosque); }
+        .precio .cifra small { display: block; font: 500 13px var(--txt); color: var(--suave); margin-bottom: 4px; letter-spacing: 0; }
+        .precio.gratis .cifra { color: var(--gratis); }
+        .precio h3 { font-size: 21px; margin-bottom: 6px; }
+        .precio p { font-size: 16px; color: var(--suave); }
+        .nota { font-size: 14.5px; color: var(--suave); margin-top: 16px; }
+        .paso { display: grid; grid-template-columns: 56px minmax(0, 1fr); gap: 14px; padding: 20px 0; border-top: 1px solid var(--raya); }
+        .paso:first-child { border-top: 0; padding-top: 4px; }
+        .paso .n { font: 600 46px/1 var(--tit); color: var(--oro-raya); }
+        .paso h3 { font-size: 22px; margin-bottom: 6px; }
+        .paso p { font-size: 16.5px; color: var(--suave); }
+        .equipo p { color: var(--suave); }
+        .equipo p + p { margin-top: 12px; }
 
-        /* WhatsApp flotante (2026-11-21): aparece al bajar, cuando ya no se ve el botón de la portada. Igual en las guías (generar_guias.py). */
-        .wa-flota { position: fixed; z-index: 50; right: max(16px, env(safe-area-inset-right)); bottom: max(16px, env(safe-area-inset-bottom)); display: inline-flex; align-items: center; justify-content: center; gap: .5rem; width: 56px; height: 56px; border-radius: 999px; background: #1F7A4A; color: #fff; text-decoration: none; font-weight: 600; font-size: .95rem; box-shadow: 0 8px 24px -8px rgba(0,0,0,.45); transition: opacity .25s, transform .25s; }
-        .wa-flota:hover { background: #18613B; }
-        .wa-flota svg { width: 26px; height: 26px; stroke: currentColor; fill: none; stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round; flex: none; }
-        .wa-flota span { display: none; }
-        .wa-flota.oculto { opacity: 0; transform: translateY(12px); pointer-events: none; }
-        @media (min-width: 768px) { .wa-flota { width: auto; padding: 0 1.3rem 0 1.1rem; height: 52px; } .wa-flota svg { width: 22px; height: 22px; } .wa-flota span { display: inline; } }
+        /* Pie */
+        .fin { padding: 46px 20px 110px; background: var(--bosque); color: var(--fin-t); }
+        .fin h2 { font-size: 40px; color: #fff; margin-bottom: 10px; }
+        .fin .contacto { margin: 26px 0 0; padding: 0; list-style: none; font-size: 15.5px; }
+        .fin .contacto li { padding: 4px 0; }
+        .fin nav { display: flex; flex-wrap: wrap; gap: 8px 20px; margin-top: 22px; font-size: 15px; }
+        .fin .legal { font-size: 13.5px; color: var(--fin-s); margin-top: 22px; padding-top: 18px; border-top: 1px solid rgba(255,255,255,.18); }
+
+        .flota { position: fixed; right: 16px; bottom: 18px; z-index: 25; display: grid; place-items: center; width: 58px; height: 58px; border-radius: 50%; background: var(--wa); color: var(--wa-tinta); box-shadow: 0 8px 22px -8px rgba(0,0,0,.45); transition: opacity .2s, transform .2s; }
+        .flota svg { width: 29px; height: 29px; }
+        .flota.oculta { opacity: 0; transform: scale(.6); pointer-events: none; }
+        @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } .flota { transition: none; } }
     </style>
-    <link rel="stylesheet" href="/comun.css">
-    <link rel="stylesheet" href="/modo-oscuro.css">
-    <link rel="stylesheet" href="/estilos.css"> <!-- Tailwind ya preparado (generar_guias.py); va el último, como iba el de cdn.tailwindcss.com -->
     <script data-goatcounter="https://raizextranjeria.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
     <script src="/wa-clics.js" defer></script>
-    <link rel="icon" href="/favicon.ico" sizes="any">
-    <link rel="icon" href="/favicon.svg" type="image/svg+xml">
-    <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 </head>
-<body class="grain-bg flex flex-col min-h-screen">
+<body>
+    <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+        <symbol id="wa" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.3 2.2 2.2 0 0 0 .2-1.3c-.1-.1-.3-.2-.5-.3z"/></symbol>
+    </svg>
 
-    <!-- CABECERA-COMUN: la escribe Herramientas-Internas/generar_guias.py; cámbiala allí, no aquí -->
     <header class="cab">
-        <div class="cab-in">
-            <a href="/" class="cab-logo" aria-label="Raíz, Asesores de Extranjería: ir al inicio"><span class="cab-raiz">Raíz</span><span class="cab-lema">Asesores de Extranjería</span></a>
-            <nav class="cab-nav" aria-label="Principal">
-                <a href="/#servicios">Servicios</a>
-                <a href="/guias/">Guías</a>
-                <a href="https://app.raizextranjeria.es" class="cab-area">Área de clientes</a>
-            </nav>
-            <details class="cab-menu">
-                <summary><svg class="ico-abrir" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg><svg class="ico-cerrar" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>Menú</summary>
-                <nav class="cab-panel" aria-label="Menú">
-                    <a href="/#servicios">Servicios</a>
-                    <a href="/guias/">Guías</a>
-                    <a href="https://app.raizextranjeria.es">Área de clientes</a>
-                    <a href="https://wa.me/34665112314?text=Hola%2C%20tengo%20una%20duda%20de%20extranjer%C3%ADa%20%28WEB%29" class="cab-panel-wa" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 20.5l1.4-4.1A8.5 8.5 0 1 1 8.2 19.4z"/><path d="M9 8.6c0 3.4 2.9 6.4 6.4 6.4l1.1-1.4-1.9-1-.9.8c-1.2-.5-2.2-1.5-2.7-2.7l.8-.9-1-1.9z"/></svg>Escríbenos por WhatsApp</a>
-                </nav>
-            </details>
+        <div class="in">
+            <a class="logo" href="/" aria-label="Raíz, Asesores de Extranjería: ir al inicio"><b>Raíz</b><small>Asesores de extranjería</small></a>
+            <a class="cab-enlace cab-guias" href="/guias/">Guías</a>
+            <a class="cab-enlace" href="https://app.raizextranjeria.es">Tu espacio</a>
+            <a class="wa-mini" data-wa="cabecera" href="https://wa.me/34665112314?text=Hola%2C%20tengo%20una%20duda%20de%20extranjer%C3%ADa%20%28WEB%29" target="_blank" rel="noopener" aria-label="Escríbenos por WhatsApp"><svg aria-hidden="true"><use href="#wa"/></svg></a>
         </div>
     </header>
-    <script>
-        // Menú del móvil: se cierra al elegir una opción, al tocar fuera o con Escape.
-        (function () {
-            var m = document.querySelector('.cab-menu'); if (!m) return;
-            document.addEventListener('click', function (e) { if (m.open && (!m.contains(e.target) || e.target.closest('.cab-panel a'))) m.open = false; });
-            document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && m.open) { m.open = false; m.querySelector('summary').focus(); } });
-        })();
-    </script>
-    <!-- /CABECERA-COMUN -->
 
-    <main class="flex-grow">
-        
-        <!-- ================= VISTA 1: PORTADA ================= -->
-        <div id="home-view" class="page-view">
-
-            <section id="inicio" class="hero">
-                <div class="hero-col">
-                    <div id="ask-saludo">
-                        <span class="kicker">Asistente de extranjería</span>
-                        <h1>Encuentra una respuesta <em>a tus dudas de extranjería</em></h1>
-                        <p class="lead">Sabemos lo difícil que es llegar a otro país y no entender por dónde empezar. Nuestro asistente especializado en extranjería responde tus preguntas con la normativa actual.</p>
-                        <!-- 2026-11-02 (lienzo de la web): el botón principal pasa a ser WhatsApp; fuera la línea «Gratis ✦…», la frase «Escribe tu duda…» y las 3 preguntas guía. -->
-                        <a href="https://wa.me/34665112314?text=Hola%2C%20tengo%20una%20duda%20de%20extranjer%C3%ADa%20%28WEB%29" class="btn-empezar btn-wa" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 20.5l1.4-4.1A8.5 8.5 0 1 1 8.2 19.4z"/><path d="M9 8.6c0 3.4 2.9 6.4 6.4 6.4l1.1-1.4-1.9-1-.9.8c-1.2-.5-2.2-1.5-2.7-2.7l.8-.9-1-1.9z"/></svg>Escríbenos por WhatsApp</a>
-                        <p class="o-asistente">o pregúntale a nuestro asistente:</p>
-                    </div>
-
+    <main>
+        <section id="inicio" class="hero">
+            <div class="in">
+                <div id="ask-saludo">
+                    <span class="kicker">Extranjería en España</span>
+                    <h1>Llevamos tu trámite de extranjería de principio a fin.</h1>
+                    <p class="lead">Escríbenos y te ayudamos a ver por dónde empezar. <b>La primera orientación es gratis.</b></p>
+                    <a class="btn" id="cta" data-wa="inicio" href="https://wa.me/34665112314?text=Hola%2C%20tengo%20una%20duda%20de%20extranjer%C3%ADa%20%28WEB%29" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#wa"/></svg>Escríbenos por WhatsApp</a>
+                    <p class="o-asistente">O pregúntale a nuestro asistente virtual <span>(gratis, al momento)</span>:</p>
+                </div>
                     <div id="ask-conv" class="conv-web" aria-live="polite" hidden></div>
 
                     <div id="ask-tope" class="cta-web alta-web" hidden>
@@ -369,458 +231,121 @@
                     </form>
                     <p class="mini" id="ask-pie">Asistente virtual con inteligencia artificial. Orientación informativa: no sustituye a un abogado.</p>
                     <p class="mini priv">Guardamos tus preguntas para mejorar el servicio y este navegador recuerda tu conversación para que puedas seguirla. No escribas tu DNI ni datos de salud. <a href="politica-privacidad.html">Política de privacidad</a>.</p>
-                </div>
-            </section>
+                <ul class="hechos">
+                    <li><b>Precio cerrado</b> antes de empezar, con IVA incluido.</li>
+                    <li><b>Presentación telemática</b> y seguimiento hasta la resolución.</li>
+                    <li><b>De lunes a viernes</b>, de 14:00 a 20:00 (hora de España).</li>
+                </ul>
+            </div>
+        </section>
 
-            <!-- Cómo funciona (2026-11-22): los 3 pasos del embudo con sus precios (ESTRATEGIA_VIGENTE.md §2-3).
-                 Si cambian los precios o el horario, cámbialos aquí también. -->
-            <section id="como-funciona" class="bloque-pasos" aria-labelledby="pasos-tit">
-                <div class="pasos-in">
-                    <span class="etiqueta">Cómo funciona</span>
-                    <h2 id="pasos-tit">Tres pasos, <em>con el precio delante</em></h2>
-                    <ol class="pasos">
-                        <li>
-                            <span class="paso-num" aria-hidden="true">1</span>
-                            <h3>Escríbenos por WhatsApp</h3>
-                            <p class="paso-precio">Gratis</p>
-                            <p>Te ayudamos a ver por dónde empezar. De lunes a viernes, de 14:00 a 20:00 (hora de España).</p>
-                        </li>
-                        <li>
-                            <span class="paso-num" aria-hidden="true">2</span>
-                            <h3>Asesoría integral</h3>
-                            <p class="paso-precio">29 €</p>
-                            <p>Para saber qué camino tomar. Subes tus papeles a tu área de clientes y los revisamos. Si contratas el trámite en los 30 días siguientes, te descontamos estos 29 €.</p>
-                        </li>
-                        <li>
-                            <span class="paso-num" aria-hidden="true">3</span>
-                            <h3>Llevamos tu trámite</h3>
-                            <p class="paso-precio">Desde 190 €</p>
-                            <p>Preparamos tu expediente, lo presentamos de forma telemática y lo sigues desde tu área de clientes.</p>
-                        </li>
-                    </ol>
-                    <p class="pasos-nota">Precios con IVA incluido. Las tasas oficiales se pagan aparte. 190 € en arraigos, nacionalidad, renovaciones y modificaciones, y larga duración; 270 € en reagrupación familiar, familiares de español, trabajo y estudios.</p>
-                    <a href="https://wa.me/34665112314?text=Hola%2C%20quiero%20saber%20por%20d%C3%B3nde%20empezar%20con%20mi%20tr%C3%A1mite%20%28WEB%29" class="btn-empezar btn-wa" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 20.5l1.4-4.1A8.5 8.5 0 1 1 8.2 19.4z"/><path d="M9 8.6c0 3.4 2.9 6.4 6.4 6.4l1.1-1.4-1.9-1-.9.8c-1.2-.5-2.2-1.5-2.7-2.7l.8-.9-1-1.9z"/></svg>Empezar por WhatsApp</a>
+        <section id="servicios" class="sec">
+            <div class="in">
+                <div class="num"><span>01</span><span>Tu situación</span></div>
+                <h2>¿Qué necesitas resolver?</h2>
+                <p class="sub">Elige lo que más se parece a tu caso y lee la guía.</p>
+                <div class="filas">
+                    <a href="/guias/arraigo-social-guia-2026.html"><span><b>Vivo en España sin papeles</b><small>Arraigo social, sociolaboral o socioformativo</small></span><i aria-hidden="true">→</i></a>
+                    <a href="/guias/reagrupacion-familiar-requisitos-2026.html"><span><b>Quiero traer a mi familia</b><small>Reagrupación familiar · familiar de español</small></span><i aria-hidden="true">→</i></a>
+                    <a href="/guias/renovaciones-modificaciones-residencia-guia-2026.html"><span><b>Se me vence la tarjeta</b><small>Renovación o modificación</small></span><i aria-hidden="true">→</i></a>
+                    <a href="/guias/residencia-trabajo-cuenta-ajena-2026.html"><span><b>Quiero trabajar o cambiar de permiso</b><small>Cuenta ajena · cuenta propia · modificación</small></span><i aria-hidden="true">→</i></a>
+                    <a href="/guias/nacionalidad-espanola-residencia-guia-2026.html"><span><b>Quiero la nacionalidad española</b><small>Nacionalidad por residencia</small></span><i aria-hidden="true">→</i></a>
+                    <a href="/guias/visado-estudios-espana-guia-2026.html"><span><b>Estudio aquí o quiero estudiar</b><small>Estancia por estudios · de estudios a trabajo</small></span><i aria-hidden="true">→</i></a>
+                    <a href="/guias/residencia-larga-duracion-guia-2026.html"><span><b>Llevo 5 años con papeles</b><small>Residencia de larga duración</small></span><i aria-hidden="true">→</i></a>
+                    <a href="/guias/recurso-denegacion-extranjeria-guia-2026.html"><span><b>Me han denegado la solicitud</b><small>Recurso de reposición</small></span><i aria-hidden="true">→</i></a>
                 </div>
-            </section>
+            </div>
+        </section>
 
-            <!-- Servicios en carrusel (2026-10-12, a petición de la socia; 2026-11-22: sin avance automático y cada
-                 tarjeta lleva a su guía). Se puede arrastrar con el ratón, deslizar con el dedo o mover con las flechas,
-                 y los puntos indican la página. Ilustración: img/servicios/<id>.webp (640 px); si no existe, dibujo de respaldo. -->
-            <section id="servicios" class="bloque-servicios" aria-label="Trámites que llevamos">
-                <div class="serv-cab">
-                    <span class="etiqueta">Lo que hacemos por ti</span>
-                    <h2>Trámites que llevamos <em>de principio a fin</em></h2>
+        <!-- Precios (ESTRATEGIA_VIGENTE.md §3). Si cambian los precios o lo que es gratis, cámbialos aquí también. -->
+        <section id="precios" class="sec tinte">
+            <div class="in">
+                <div class="num"><span>02</span><span>Precios</span></div>
+                <h2>Empieza gratis. Paga solo si lo necesitas.</h2>
+                <p class="sub">Sabes lo que cuesta antes de dar cada paso.</p>
+                <div class="precios">
+                    <div class="precio gratis"><div class="cifra">Gratis</div><div><h3>Orientación y Tu espacio</h3><p>Una llamada de WhatsApp para ver por dónde empezar, 16 guías y, con tu cuenta gratis, el asistente sin límite de preguntas y tus documentos guardados.</p></div></div>
+                    <div class="precio"><div class="cifra">29 €</div><div><h3>Asesoría integral</h3><p>La lista de documentos de tu trámite, la revisión de un asesor y el camino a seguir. Se descuenta si contratas el trámite en los 30 días siguientes.</p></div></div>
+                    <div class="precio"><div class="cifra"><small>desde</small>190 €</div><div><h3>Trámite completo</h3><p>Preparamos y presentamos tu expediente, respondemos a los requerimientos y lo seguimos hasta la resolución.</p></div></div>
                 </div>
-                <div class="cinta" id="cinta">
-                    <div class="cinta-pista" id="cinta-pista" tabindex="-1"></div>
-                    <div class="cinta-nav">
-                        <button type="button" class="cinta-flecha" id="cinta-ant" aria-label="Trámites anteriores"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 6l-6 6 6 6"/></svg></button>
-                        <div class="cinta-puntos" id="cinta-puntos" role="group" aria-label="Páginas de trámites"></div>
-                        <button type="button" class="cinta-flecha" id="cinta-sig" aria-label="Más trámites"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></button>
-                    </div>
-                </div>
-            </section>
+                <p class="nota">IVA incluido. Las tasas oficiales se pagan aparte. 190&nbsp;€ en arraigos, nacionalidad, renovaciones y modificaciones, y larga duración; 270&nbsp;€ en reagrupación familiar, familiares de español, trabajo y estudios. <a href="https://app.raizextranjeria.es/planes">Todo lo que incluye cada opción</a>.</p>
+            </div>
+        </section>
 
-            <!-- La IA de Raíz (2026-09-24): sustituye a «Raíz prepara y presenta tu expediente» y a «Cuánto cuesta»
-                 (los precios viven ahora en app.raizextranjeria.es/planes). -->
-            <section id="ia" class="bloque-ia">
-                <div class="ia-in">
-                    <div class="ia-texto">
-                        <span class="etiqueta">El asistente de Raíz</span>
-                        <h2>Una IA especializada <em>en trámites de extranjería</em></h2>
-                        <p class="ia-intro">La hemos desarrollado para una sola cosa: la extranjería en España. Trabaja con la normativa vigente y, cada vez que le preguntas, la consulta antes de responderte. No es un buscador ni un chat genérico: te va guiando hasta saber qué trámite te corresponde.</p>
-                        <ul class="ia-puntos">
-                            <li><b>Con la ley delante.</b> Busca en el Reglamento de Extranjería y en las instrucciones oficiales, y te dice de qué artículo sale cada cosa.</li>
-                            <li><b>Ley y práctica, por separado.</b> Distingue lo que dice la norma de cómo lo aplican las oficinas, para que no te lleves sorpresas.</li>
-                            <li><b>Honesta con lo que no sabe.</b> Si no puede comprobar algo en la normativa, lo marca como «sin verificar».</li>
-                            <li><b>Arma tu expediente contigo.</b> Con tu cuenta, cada conversación queda guardada en tu expediente y, cuando quieras, un asesor de Raíz revisa tus papeles y lo presenta por ti.</li>
-                        </ul>
-                        <div class="acciones-franja">
-                            <a href="#inicio" onclick="navigateTo('home', 'inicio'); setTimeout(() => document.getElementById('ask-input').focus(), 700); return false;" class="btn-cta-web">Consulta gratuita</a>
-                            <a href="#servicios" onclick="navigateTo('home', 'servicios'); return false;" class="btn-cta-web">Nuestros servicios</a>
-                        </div>
-                    </div>
-                    <!-- Vídeo de TikTok: pega el enlace del vídeo en VIDEO_TIKTOK (más abajo, en el script).
-                         Si está vacío, este hueco no se muestra en la web publicada (solo en la vista previa local). -->
-                    <div class="ia-video" id="ia-video" hidden></div>
+        <section id="como-funciona" class="sec">
+            <div class="in">
+                <div class="num"><span>03</span><span>Cómo trabajamos</span></div>
+                <h2>Tres pasos</h2>
+                <div class="pasos">
+                    <div class="paso"><span class="n">1</span><div><h3>Nos escribes</h3><p>Te llamamos por WhatsApp y te ayudamos a ver por dónde empezar.</p></div></div>
+                    <div class="paso"><span class="n">2</span><div><h3>Revisamos tus documentos</h3><p>Con la Asesoría integral sabes qué camino tomar y qué te falta.</p></div></div>
+                    <div class="paso"><span class="n">3</span><div><h3>Presentamos tu trámite</h3><p>Por vía telemática. Ves cada novedad en Tu espacio.</p></div></div>
                 </div>
-                <p class="aviso-legal ia-aviso">Raíz es una agencia de representación administrativa (Ley 39/2015). No somos un despacho de abogados colegiados ni gestionamos recursos judiciales. La IA ofrece orientación informativa y no sustituye a un abogado.</p>
-            </section>
+            </div>
+        </section>
 
-            <section class="blog-franja">
-                <div class="blog-franja-in">
-                    <div class="flex flex-wrap justify-between items-end gap-3 mb-6">
-                        <h2 class="font-serif-editorial text-2xl font-bold">Guías del blog</h2>
-                        <a href="/guias/" class="inline-flex items-center min-h-[44px] text-sm font-semibold text-[#1C3B30] underline decoration-[#B8874B] underline-offset-4 hover:text-[#B8874B] transition-all">Ver todas las guías →</a>
-                    </div>
-                    <div class="grid grid-cols-1 md:grid-cols-3 gap-6" id="home-blog-container">
-                        <!-- Insertado dinámicamente con JS -->
-                    </div>
+        <section id="guias" class="sec">
+            <div class="in">
+                <div class="num"><span>04</span><span>Guías</span></div>
+                <h2>Guías de trámites</h2>
+                <p class="sub">Requisitos, plazos y errores frecuentes, explicados en claro.</p>
+                <div class="filas" id="home-blog-container">
+                    <a href="/guias/arraigo-social-guia-2026.html"><span><b>Arraigo social 2026: requisitos y documentación</b><small>Arraigo</small></span><i aria-hidden="true">→</i></a>
                 </div>
-            </section>
-        </div>
+                <a class="enlace" href="/guias/">Ver las 16 guías →</a>
+            </div>
+        </section>
 
+        <section class="sec equipo">
+            <div class="in">
+                <div class="num"><span>05</span><span>Quién te atiende</span></div>
+                <h2>Personas, no formularios</h2>
+                <p>Alejandra y Sebastián contestan tu WhatsApp y llevan tu expediente de principio a fin.</p>
+                <p>Raíz es una agencia de representación administrativa: preparamos y presentamos tu solicitud ante la Administración en tu nombre.</p>
+            </div>
+        </section>
     </main>
 
-    <!-- PIE-COMUN: lo escribe Herramientas-Internas/generar_guias.py; cámbialo allí, no aquí -->
-    <footer class="pie">
-        <div class="pie-in">
-            <div>
-                <a href="/" class="cab-logo" aria-label="Raíz, Asesores de Extranjería: ir al inicio"><span class="cab-raiz">Raíz</span><span class="cab-lema">Asesores de Extranjería</span></a>
-                <p class="pie-desc">Trámites administrativos de extranjería, telemáticos y con seguimiento online. Agencia de representación administrativa (Ley 39/2015); no somos un despacho de abogados.</p>
-            </div>
-            <nav aria-label="Enlaces del pie">
-                <p class="pie-tit">Enlaces</p>
-                <ul>
-                    <li><a href="/#inicio">Pregúntale a Raíz</a></li>
-                    <li><a href="/#servicios">Servicios</a></li>
-                    <li><a href="/guias/">Guías de extranjería</a></li>
-                    <li><a href="https://app.raizextranjeria.es">Área de clientes</a></li>
-                    <li><a href="/aviso-legal.html">Aviso legal</a></li>
-                    <li><a href="/politica-privacidad.html">Política de privacidad</a></li>
-                </ul>
-            </nav>
-            <div>
-                <p class="pie-tit">Contacto</p>
-                <ul>
-                    <li><a href="https://wa.me/34665112314?text=Hola%2C%20vengo%20de%20la%20web%20de%20Ra%C3%ADz%20y%20quiero%20informaci%C3%B3n%20sobre%20mi%20caso.%20%28WEB%29" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 20.5l1.4-4.1A8.5 8.5 0 1 1 8.2 19.4z"/><path d="M9 8.6c0 3.4 2.9 6.4 6.4 6.4l1.1-1.4-1.9-1-.9.8c-1.2-.5-2.2-1.5-2.7-2.7l.8-.9-1-1.9z"/></svg>WhatsApp: +34 665 11 23 14</a></li>
-                    <li><a href="mailto:contacto@raizextranjeria.es"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5.5" width="18" height="13" rx="1.5"/><path d="M3.5 6.5l8.5 6.5 8.5-6.5"/></svg>contacto@raizextranjeria.es</a></li>
-                    <li><span><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></svg>Lunes a viernes, de 14:00 a 20:00 (hora de España)</span></li>
-                </ul>
-            </div>
+    <footer class="fin">
+        <div class="in">
+            <h2>¿Hablamos?</h2>
+            <p>Cuéntanos tu caso y te ayudamos a ver por dónde empezar.</p>
+            <a class="btn" id="cta2" data-wa="pie" href="https://wa.me/34665112314?text=Hola%2C%20vengo%20de%20la%20web%20de%20Ra%C3%ADz%20y%20quiero%20informaci%C3%B3n%20sobre%20mi%20caso.%20%28WEB%29" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#wa"/></svg>Escríbenos por WhatsApp</a>
+            <ul class="contacto">
+                <li>WhatsApp: +34 665 11 23 14</li>
+                <li><a href="mailto:contacto@raizextranjeria.es">contacto@raizextranjeria.es</a></li>
+                <li>Lunes a viernes, de 14:00 a 20:00 (hora de España)</li>
+            </ul>
+            <nav aria-label="Enlaces del pie"><a href="/guias/">Guías</a><a href="https://app.raizextranjeria.es">Tu espacio</a><a href="https://app.raizextranjeria.es/planes">Precios</a><a href="/politica-privacidad.html">Política de privacidad</a><a href="/aviso-legal.html">Aviso legal</a></nav>
+            <p class="legal">Raíz es una agencia de representación administrativa (Ley 39/2015). No somos un despacho de abogados ni llevamos recursos judiciales. El asistente virtual ofrece orientación informativa y no sustituye a un abogado. © 2026 Raíz - Asesores Expertos en Extranjería.</p>
         </div>
-        <div class="pie-legal"><p>&copy; 2026 Raíz - Asesores Expertos en Extranjería. Todos los derechos reservados.</p></div>
     </footer>
-    <!-- /PIE-COMUN -->
 
-    <a class="wa-flota oculto" id="wa-flota" href="https://wa.me/34665112314?text=Hola%2C%20tengo%20una%20duda%20de%20extranjer%C3%ADa%20%28WEB%29" target="_blank" rel="noopener" aria-label="Escríbenos por WhatsApp" tabindex="-1" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 20.5l1.4-4.1A8.5 8.5 0 1 1 8.2 19.4z"/><path d="M9 8.6c0 3.4 2.9 6.4 6.4 6.4l1.1-1.4-1.9-1-.9.8c-1.2-.5-2.2-1.5-2.7-2.7l.8-.9-1-1.9z"/></svg><span>WhatsApp</span></a>
-    <script>
-        // WhatsApp flotante: se ve cuando la portada (botón de WhatsApp y chat) sale de la pantalla,
-        // así no se repite arriba ni tapa la caja del chat mientras alguien escribe.
-        (function () {
-            const flota = document.getElementById('wa-flota');
-            const portada = document.getElementById('inicio');
-            const mostrar = (si) => { flota.classList.toggle('oculto', !si); flota.tabIndex = si ? 0 : -1; flota.setAttribute('aria-hidden', si ? 'false' : 'true'); };
-            if (!portada || !('IntersectionObserver' in window)) { mostrar(true); return; }
-            // En el móvil también se aparta mientras se ven las flechas del carrusel, que quedan debajo (2026-11-22).
-            const flechas = document.querySelector('.cinta-nav');
-            const movil = window.matchMedia('(max-width: 767px)');
-            let enPortada = true, enFlechas = false;
-            const decidir = () => mostrar(!enPortada && !(enFlechas && movil.matches));
-            new IntersectionObserver(([e]) => { enPortada = e.isIntersecting; decidir(); }).observe(portada);
-            if (flechas) new IntersectionObserver(([e]) => { enFlechas = e.isIntersecting; decidir(); }).observe(flechas);
-        })();
-    </script>
+    <a class="flota oculta" id="wa-flota" data-wa="flotante" href="https://wa.me/34665112314?text=Hola%2C%20tengo%20una%20duda%20de%20extranjer%C3%ADa%20%28WEB%29" target="_blank" rel="noopener" aria-label="Escríbenos por WhatsApp" tabindex="-1" aria-hidden="true"><svg aria-hidden="true"><use href="#wa"/></svg></a>
 
     <script>
-        // ============================================================
-        // CONFIGURACIÓN
-        // ------------------------------------------------------------
-        // El camino principal de la web es "Pregúntale a Raíz": el chat de IA
-        // de la portada (script de módulo al final del archivo), que habla con
-        // la misma Cloud Function que la plataforma. El formulario de
-        // diagnóstico gratuito se retiró (2026-09-21): lo sustituye el chat.
-        // La videollamada suelta de 39 € (Cal.com) se retiró el 2026-09-24. Desde el
-        // 2026-10-06 quien quiere hablar pide «Quiero que me llamen» en su cuenta.
-        // ============================================================
-
-        // Plataforma de clientes y chat del asistente.
-        const URL_PLATAFORMA = "https://app.raizextranjeria.es/";
-
-        // === Servicios: carrusel ===
-        // Cada tarjeta lleva a la guía de su trámite (2026-11-22; antes rellenaba el chat y tenía un «+» que
-        // parecía desplegar algo). Ya no avanza solo: en el móvil se movía mientras alguien leía.
-        // Se puede arrastrar con el ratón, deslizar con el dedo o usar flechas y puntos.
-        // Ilustración: img/servicios/<id>.webp. Al subir una, añade su id a CON_ILUSTRACION;
-        // mientras no esté, se dibuja el respaldo (sin pedir archivos que no existen).
-        const CON_ILUSTRACION = new Set(['arraigo-social', 'arraigo-sociolaboral', 'arraigo-formacion', 'arraigo-familiar', 'familiares-espanol', 'reagrupacion', 'renovaciones', 'larga-duracion', 'cuenta-ajena', 'cuenta-propia', 'estudios', 'nacionalidad', 'recursos']);
-        const SERVICIOS = [
-            { id: 'arraigo-social', guia: 'arraigo-social-guia-2026', t: 'Arraigo social', d: 'Si llevas dos años en España y tienes familia aquí o un informe de integración social.' },
-            { id: 'arraigo-sociolaboral', guia: 'arraigo-sociolaboral-guia-2026', t: 'Arraigo sociolaboral', d: 'Si llevas dos años en España y una empresa quiere contratarte.' },
-            { id: 'arraigo-formacion', guia: 'arraigo-socioformativo-guia-2026', t: 'Arraigo para la formación', d: 'Si llevas dos años en España y quieres formarte para trabajar.' },
-            { id: 'arraigo-familiar', guia: 'arraigo-familiar-menor-discapacidad-ue', t: 'Arraigo familiar', d: 'Si eres madre o padre de un menor de la UE, o apoyas a una persona con discapacidad.' },
-            { id: 'familiares-espanol', guia: 'residencia-familiar-ciudadano-espanol-2026', t: 'Familiares de español', d: 'Si tu pareja, tu hija o hijo, o tu madre o padre tiene la nacionalidad española.' },
-            { id: 'reagrupacion', guia: 'reagrupacion-familiar-requisitos-2026', t: 'Reagrupación familiar', d: 'Si vives legalmente en España y quieres que tu familia viva contigo.' },
-            { id: 'renovaciones', guia: 'renovaciones-modificaciones-residencia-guia-2026', t: 'Renovaciones y modificaciones', d: 'Para renovar tu autorización o pasar a otro tipo de permiso.' },
-            { id: 'larga-duracion', guia: 'residencia-larga-duracion-guia-2026', t: 'Residencia de larga duración', d: 'Si llevas cinco años de residencia legal y quieres un permiso estable.' },
-            { id: 'cuenta-ajena', guia: 'residencia-trabajo-cuenta-ajena-2026', t: 'Trabajo por cuenta ajena', d: 'Autorización de residencia y trabajo con el contrato de una empresa.' },
-            { id: 'cuenta-propia', guia: 'residencia-trabajo-cuenta-propia-2026', t: 'Trabajo por cuenta propia', d: 'Si quieres trabajar como autónomo o poner en marcha tu negocio.' },
-            { id: 'estudios', guia: 'visado-estudios-espana-guia-2026', t: 'Estancia por estudios', d: 'Tu estancia por estudios: la solicitud, la prórroga y el trabajo compatible.' },
-            { id: 'nacionalidad', guia: 'nacionalidad-espanola-residencia-guia-2026', t: 'Nacionalidad española', d: 'Si ya cumples los años de residencia legal que pide la ley.' },
-            { id: 'recursos', guia: 'recurso-denegacion-extranjeria-guia-2026', t: 'Recurso de reposición', d: 'Si te han denegado una solicitud y quieres recurrir ante la Administración.' }
-        ];
-        function dibujoRespaldo(i) {
-            // Respaldo sobrio mientras falta la ilustración: fondo verde bosque con una arcada de líneas doradas finas.
-            const n = 3 + (i % 3), w = 400 / n, off = (i * 23) % 60;
-            let arcos = '';
-            for (let k = 0; k < n; k++) {
-                const x = k * w + 12, y = 110 + ((k + i) % 2) * 14;
-                arcos += '<path d="M' + x + ' 300 V' + y + ' A' + (w / 2 - 12) + ' ' + (w / 2 - 12) + ' 0 0 1 ' + (x + w - 24) + ' ' + y + ' V300" fill="none" stroke="#B8874B" stroke-width="1" opacity=".55"/>';
-            }
-            return '<svg viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice" role="img" aria-hidden="true"><rect width="400" height="300" fill="#1C3B30"/>' + arcos +
-                '<line x1="0" y1="' + (250 - off / 4) + '" x2="400" y2="' + (250 - off / 4) + '" stroke="#D9AE72" stroke-width=".6" opacity=".4"/></svg>';
-        }
+        // WhatsApp flotante: escondido mientras se ve la portada (botón y chat) o el botón del pie.
         (function () {
-            const pista = document.getElementById('cinta-pista');
-            if (!pista) return;
-            let arrastro = false;
-            SERVICIOS.forEach((sv, i) => {
-                const a = document.createElement('a');
-                a.className = 'serv-tarjeta';
-                a.href = '/guias/' + sv.guia + '.html';
-                a.draggable = false;
-                a.innerHTML = '<div class="serv-dibujo">' +
-                    (CON_ILUSTRACION.has(sv.id) ? '<img src="img/servicios/' + sv.id + '.webp" alt="" width="640" height="480" loading="lazy" decoding="async" draggable="false">' : dibujoRespaldo(i)) +
-                    '</div><div class="serv-texto"><h3>' + sv.t + '</h3><p>' + sv.d + '</p><span class="serv-ver">Ver la guía <span aria-hidden="true">→</span></span></div>';
-                const img = a.querySelector('img');
-                if (img) img.onerror = () => { img.parentElement.innerHTML = dibujoRespaldo(i); };
-                a.onclick = (e) => { if (arrastro) e.preventDefault(); }; // el clic que cierra un arrastre no abre la guía
-                pista.appendChild(a);
-            });
-
-            // Páginas: una página = las tarjetas enteras que caben a la vista (en móvil, una). Los puntos
-            // se recalculan al cambiar el tamaño de la ventana.
-            const puntos = document.getElementById('cinta-puntos');
-            const maxScroll = () => pista.scrollWidth - pista.clientWidth;
-            const paso = () => {
-                const t = pista.children;
-                const unaTarjeta = t.length > 1 ? t[1].offsetLeft - t[0].offsetLeft : pista.clientWidth;
-                return Math.max(1, Math.floor(pista.clientWidth / unaTarjeta)) * unaTarjeta;
-            };
-            const numPaginas = () => maxScroll() <= 4 ? 1 : Math.ceil(maxScroll() / paso() - 0.05) + 1;
-            const paginaActual = () => pista.scrollLeft >= maxScroll() - 4 ? numPaginas() - 1 : Math.round(pista.scrollLeft / paso());
-            const irA = (n) => {
-                n = Math.max(0, Math.min(n, numPaginas() - 1));
-                pista.scrollTo({ left: Math.min(n * paso(), maxScroll()), behavior: 'smooth' });
-            };
-            const enMovil = window.matchMedia('(max-width: 720px)');
-            function pintarPuntos() {
-                const total = numPaginas();
-                puntos.innerHTML = '';
-                // En el móvil, «3 / 13» en vez de 13 puntos: los puntos eran demasiado pequeños para el dedo (2026-11-22).
-                if (enMovil.matches) {
-                    puntos.innerHTML = '<span class="cinta-cuenta" aria-live="polite"></span>';
-                    marcarPunto();
-                    puntos.parentElement.hidden = total < 2;
-                    return;
-                }
-                for (let n = 0; n < total; n++) {
-                    const b = document.createElement('button');
-                    b.type = 'button';
-                    b.setAttribute('aria-label', 'Página ' + (n + 1) + ' de ' + total);
-                    b.onclick = () => irA(n);
-                    puntos.appendChild(b);
-                }
-                marcarPunto();
-                puntos.parentElement.hidden = total < 2;
-            }
-            function marcarPunto() {
-                const actual = paginaActual();
-                const cuenta = puntos.querySelector('.cinta-cuenta');
-                if (cuenta) { cuenta.textContent = (actual + 1) + ' / ' + numPaginas(); return; }
-                [...puntos.children].forEach((b, n) => b.setAttribute('aria-current', n === actual ? 'true' : 'false'));
-            }
-            let espera;
-            pista.addEventListener('scroll', () => { clearTimeout(espera); espera = setTimeout(marcarPunto, 60); }, { passive: true });
-            let ancho = window.innerWidth;
-            window.addEventListener('resize', () => { if (window.innerWidth !== ancho) { ancho = window.innerWidth; pintarPuntos(); } });
-            document.getElementById('cinta-ant').onclick = () => irA(paginaActual() - 1);
-            document.getElementById('cinta-sig').onclick = () => irA(paginaActual() + 1);
-
-            // Arrastrar con el ratón (en móvil el dedo ya desliza solo).
-            let inicioX = 0, inicioScroll = 0, pulsado = false;
-            pista.addEventListener('pointerdown', (e) => {
-                if (e.pointerType !== 'mouse' || e.button !== 0) return;
-                pulsado = true; arrastro = false; inicioX = e.clientX; inicioScroll = pista.scrollLeft;
-            });
-            window.addEventListener('pointermove', (e) => {
-                if (!pulsado) return;
-                const dx = e.clientX - inicioX;
-                if (!arrastro && Math.abs(dx) > 6) { arrastro = true; pista.classList.add('arrastrando'); }
-                if (arrastro) pista.scrollLeft = inicioScroll - dx;
-            });
-            window.addEventListener('pointerup', () => {
-                if (!pulsado) return;
-                pulsado = false;
-                if (!arrastro) return;
-                pista.classList.remove('arrastrando');
-                // Encaja en la tarjeta más cercana y deja pasar el clic que cierra el arrastre sin abrir nada.
-                const margen = parseFloat(getComputedStyle(pista).paddingLeft) || 0;
-                const dist = (t) => Math.abs(t.offsetLeft - margen - pista.scrollLeft);
-                const cerca = [...pista.children].reduce((m, t) => dist(t) < dist(m) ? t : m);
-                pista.scrollTo({ left: Math.min(Math.max(cerca.offsetLeft - margen, 0), maxScroll()), behavior: 'smooth' });
-                setTimeout(() => { arrastro = false; }, 0);
-            });
-
-            pintarPuntos();
+            var fl = document.getElementById('wa-flota'), vis = new Set();
+            var poner = function (si) { fl.classList.toggle('oculta', !si); fl.tabIndex = si ? 0 : -1; fl.setAttribute('aria-hidden', si ? 'false' : 'true'); };
+            if (!('IntersectionObserver' in window)) { poner(true); return; }
+            var io = new IntersectionObserver(function (es) { es.forEach(function (e) { e.isIntersecting ? vis.add(e.target) : vis.delete(e.target); }); poner(vis.size === 0); });
+            io.observe(document.getElementById('inicio')); io.observe(document.getElementById('cta2'));
         })();
 
-        // === Vídeo de TikTok en «La IA de Raíz» ===
-        // Pega aquí el enlace del vídeo (el que da TikTok al pulsar «Compartir → Copiar enlace»),
-        // p. ej. "https://www.tiktok.com/@raizextranjeria/video/7412345678901234567".
-        // Vacío = el hueco no se muestra en la web publicada; en la vista previa local se ve un marco de ejemplo.
-        const VIDEO_TIKTOK = "";
-        (function () {
-            const caja = document.getElementById('ia-video');
-            if (!caja) return;
-            const id = (/\/video\/(\d+)/.exec(VIDEO_TIKTOK) || [])[1];
-            const local = ['localhost', '127.0.0.1'].includes(location.hostname);
-            if (id) {
-                caja.innerHTML = '<iframe src="https://www.tiktok.com/embed/v2/' + id + '" title="Vídeo de Raíz en TikTok" allow="encrypted-media; fullscreen" allowfullscreen loading="lazy"></iframe>';
-                caja.hidden = false;
-            } else if (local) {
-                caja.innerHTML = '<div class="hueco"><b>Aquí irá tu vídeo de TikTok</b>Pega el enlace en VIDEO_TIKTOK (index.html). En la web publicada este hueco no se ve mientras esté vacío.</div>';
-                caja.hidden = false;
-            } else {
-                caja.parentElement.classList.add('sin-video');
-            }
-        })();
-
-        // === Artículos del Blog ===
-        // Los artículos ya NO están escritos aquí. Se cargan automáticamente
-        // desde la carpeta blog-posts/ (ver blog-posts/lista.txt para el orden).
-        // Para publicar un artículo nuevo: crea su archivo en blog-posts/ y añade
-        // su nombre a blog-posts/lista.txt — no hace falta tocar este archivo.
-        let articlesDB = [];
-
-        function parseArticuloTexto(texto) {
-            const partes = texto.split('---CONTENIDO---');
-            const cabecera = partes[0];
-            const cuerpo = partes.slice(1).join('---CONTENIDO---').trim();
-
-            const campos = {};
-            cabecera.trim().split('\n').forEach(linea => {
-                const idx = linea.indexOf(':');
-                if (idx === -1) return;
-                const clave = linea.slice(0, idx).trim().toUpperCase();
-                const valor = linea.slice(idx + 1).trim();
-                campos[clave] = valor;
-            });
-
-            // Los párrafos separados por una línea en blanco se convierten en <p> automáticamente.
-            // Si un bloque ya trae sus propias etiquetas HTML (como en los artículos migrados), se respeta tal cual.
-            const contentHtml = cuerpo.split(/\n\s*\n/)
-                .map(bloque => bloque.trim())
-                .filter(bloque => bloque.length > 0)
-                .map(bloque => bloque.startsWith('<') ? bloque : `<p>${bloque}</p>`)
-                .join('\n');
-
-            return {
-                tag: campos['CATEGORIA'] || 'general',
-                tagLabel: campos['CATEGORIA_VISIBLE'] || 'General',
-                date: campos['FECHA'] || '',
-                title: campos['TITULO'] || 'Sin título',
-                excerpt: campos['RESUMEN'] || '',
-                content: contentHtml
-            };
-        }
-
-        async function cargarArticulosBlog() {
+        // Guías: las 3 primeras de blog-posts/lista.txt (las mismas que antes). Si falla, queda la del HTML.
+        // Enlaces antiguos #article-N: llevan a su guía.
+        (async function () {
             try {
-                const respuestaLista = await fetch('blog-posts/lista.txt');
-                const textoLista = await respuestaLista.text();
-                const nombresArchivos = textoLista.split('\n')
-                    .map(linea => linea.trim())
-                    .filter(linea => linea.length > 0 && !linea.startsWith('#'));
-                // La portada solo enseña 3: descarga esas 3 (antes las 16). Todas solo si llega un enlace
-                // antiguo #article-N, que necesita saber a qué guía corresponde cada número.
-                const todos = window.location.hash.startsWith('#article-');
-                const aCargar = todos ? nombresArchivos : nombresArchivos.slice(0, 3);
-
-                const articulos = await Promise.all(aCargar.map(async (nombreArchivo, index) => {
-                    const respuesta = await fetch(`blog-posts/${nombreArchivo}`);
-                    const texto = await respuesta.text();
-                    return { id: index + 1, slug: nombreArchivo.replace(/\.txt$/, ''), ...parseArticuloTexto(texto) };
-                }));
-
-                articlesDB = articulos;
-            } catch (error) {
-                console.warn('No se pudieron cargar los artículos del blog desde blog-posts/. Si abriste index.html con doble clic, usa un servidor local en su lugar (ver CLAUDE.md, sección "Preview locally").', error);
-            } finally {
-                renderBlogPreviews();
-                checkUrlHash();
-            }
-        }
-
-        function navigateTo(viewId, sectionId = null) {
-            // Ocultar todas las vistas
-            document.querySelectorAll('.page-view').forEach(view => {
-                view.classList.add('hidden');
-            });
-
-            // Mostrar la vista seleccionada
-            const targetView = document.getElementById(`${viewId}-view`);
-            if (targetView) {
-                targetView.classList.remove('hidden');
-            }
-
-
-            // Si hay sección específica, hacer scroll
-            if (sectionId) {
-                setTimeout(() => {
-                    scrollToSection(sectionId);
-                }, 100);
-            } else {
-                window.scrollTo({ top: 0, behavior: 'smooth' });
-            }
-        }
-
-        function scrollToSection(id) {
-            const el = document.getElementById(id);
-            if (el) {
-                const headerOffset = 90;
-                const elementPosition = el.getBoundingClientRect().top;
-                const offsetPosition = elementPosition + window.pageYOffset - headerOffset;
-
-                window.scrollTo({
-                    top: offsetPosition,
-                    behavior: 'smooth'
-                });
-            }
-        }
-
-        // Soporte de enlaces con # (#blog, #article-N). Los enlaces antiguos al
-        // diagnóstico gratuito o a las secciones retiradas llevan a la portada.
-        function checkUrlHash() {
-            const hash = window.location.hash;
-            if (hash === '#blog') {
-                window.location.replace('/guias/');
-            } else if (hash && hash.startsWith('#article-')) {
-                const id = parseInt(hash.replace('#article-', ''));
-                const post = articlesDB.find(p => p.id === id);
-                if (post) window.location.replace('guias/' + post.slug + '.html');
-            } else if (hash === '#precios') {
-                window.location.replace('https://app.raizextranjeria.es/planes');
-            } else if (hash === '#servicios') {
-                navigateTo('home', 'servicios');
-            } else if (hash === '#diagnostico-gratis' || hash === '#metodologia' || hash === '#inicio') {
-                navigateTo('home', 'inicio');
-            }
-        }
-
-        function renderBlogPreviews() {
-            // Render en la Home (Límite 3 artículos)
-            const homeContainer = document.getElementById('home-blog-container');
-            if (homeContainer) {
-                homeContainer.innerHTML = articlesDB.slice(0, 3).map(post => `
-                    <article class="bg-white border border-[#C7B78E] p-8 rounded-xl flex flex-col justify-between hover:border-[#B8874B] transition-all">
-                        <div class="space-y-4">
-                            <span class="font-stamp text-xs text-[#8F6630] uppercase tracking-wider">${post.tagLabel}</span>
-                            <h3 class="font-serif-editorial text-xl font-bold text-[#1C3B30] leading-tight">${post.title}</h3>
-                            <p class="text-sm text-[#4A4032] leading-relaxed">${post.excerpt}</p>
-                        </div>
-                        <a href="guias/${post.slug}.html" aria-label="Leer artículo completo: ${post.title}" class="text-sm font-bold text-[#1C3B30] hover:text-[#B8874B] text-left mt-6 pt-3 min-h-[44px] border-t border-[#C7B78E]/50 flex items-center gap-1.5 w-full">
-                            Leer artículo completo →
-                        </a>
-                    </article>
-                `).join('');
-            }
-        }
-
-        document.addEventListener('DOMContentLoaded', () => {
-            cargarArticulosBlog();
-            window.addEventListener('hashchange', checkUrlHash);
-        });
+                var lista = (await (await fetch('/blog-posts/lista.txt')).text()).split('\n').map(function (l) { return l.trim(); }).filter(function (l) { return l && l[0] !== '#'; });
+                var m = /^#article-(\d+)$/.exec(location.hash);
+                if (m && lista[m[1] - 1]) { location.replace('/guias/' + lista[m[1] - 1].replace(/\.txt$/, '') + '.html'); return; }
+                var campos = function (t) { var c = {}; t.split('---CONTENIDO---')[0].split('\n').forEach(function (l) { var i = l.indexOf(':'); if (i > 0) c[l.slice(0, i).trim().toUpperCase()] = l.slice(i + 1).trim(); }); return c; };
+                var esc = function (t) { return String(t || '').replace(/[&<>"']/g, function (x) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[x]; }); };
+                var tres = await Promise.all(lista.slice(0, 3).map(async function (f) { var c = campos(await (await fetch('/blog-posts/' + f)).text()); return { slug: f.replace(/\.txt$/, ''), t: c.TITULO, cat: c.CATEGORIA_VISIBLE || '' }; }));
+                document.getElementById('home-blog-container').innerHTML = tres.map(function (g) { return '<a href="/guias/' + esc(g.slug) + '.html"><span><b>' + esc(g.t) + '</b><small>' + esc(g.cat) + '</small></span><i aria-hidden="true">→</i></a>'; }).join('');
+            } catch (_) { /* se queda la guía escrita en el HTML */ }
+        })();
     </script>
 
     <script type="module">
