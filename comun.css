@@ -1,55 +1,63 @@
 /* ============================================
-   RAÍZ — Cabecera y pie comunes (2026-11-21)
-   Los usan todas las páginas: portada, guías, índice de guías, aviso legal y privacidad.
-   El HTML de la cabecera y del pie es el mismo en todas (en las guías lo escribe
-   Herramientas-Internas/generar_guias.py). Si cambias uno, cambia todos.
-   Se carga antes de modo-oscuro.css, que redefine las variables de color.
+   RAÍZ — Estilo común de toda la web (21-12-2026, R-260)
+   Lo cargan todas las páginas: portada, guías, índice de guías, aviso legal y privacidad.
+   El HTML de la cabecera y del pie es el mismo en todas: lo escribe
+   Herramientas-Internas/generar_guias.py (entre <!-- CABECERA-COMUN --> y <!-- PIE-COMUN -->).
+   Letras del manual de marca (BRAND_MANUAL §3.2): Fraunces en títulos, Inter en el texto,
+   Special Elite en antetítulos, etiquetas y fechas. Colores: verde bosque y oro.
+   Sin modo oscuro desde el 21-12-2026: toda la web se ve igual, en papel claro.
    Tamaños mínimos: zonas para tocar de 44 px y textos de 14 px o más.
    ============================================ */
 
-/* ---- Tipografías de la marca, servidas desde la propia web (2026-11-22) ----
-   Antes venían de Google Fonts: el móvil tenía que conectar con dos servidores más antes de mostrar texto.
-   Solo el juego «latin» (español incluido). Inter y Fraunces son variables: un archivo vale para todos los gruesos.
-   Licencia SIL Open Font License: se pueden servir libremente. */
+/* ---- Letras de la marca, servidas desde la propia web (licencia SIL OFL) ---- */
 @font-face { font-family: 'Inter'; font-style: normal; font-weight: 300 700; font-display: swap; src: url(/fuentes/inter.woff2) format('woff2'); }
-@font-face { font-family: 'Fraunces'; font-style: normal; font-weight: 500 700; font-display: swap; src: url(/fuentes/fraunces.woff2) format('woff2'); }
+@font-face { font-family: 'Fraunces'; font-style: normal; font-weight: 300 800; font-display: swap; src: url(/fuentes/fraunces.woff2) format('woff2'); }
 @font-face { font-family: 'Fraunces'; font-style: italic; font-weight: 400; font-display: swap; src: url(/fuentes/fraunces-cursiva.woff2) format('woff2'); }
 @font-face { font-family: 'Special Elite'; font-style: normal; font-weight: 400; font-display: swap; src: url(/fuentes/special-elite.woff2) format('woff2'); }
 
-[id] { scroll-margin-top: 76px; } /* que la cabecera fija no tape el título al saltar a una sección */
+:root { color-scheme: light; }
+[id] { scroll-margin-top: 80px; } /* que la cabecera fija no tape el título al saltar a una sección */
+.etiqueta, .kicker, .num, .logo small { font-family: 'Special Elite', 'Courier New', monospace; font-weight: 400; }
 
 /* ---- Cabecera ---- */
-.cab { position: sticky; top: 0; z-index: 40; background: rgba(251, 250, 247, .92); -webkit-backdrop-filter: blur(10px); backdrop-filter: blur(10px); border-bottom: 1px solid var(--rule, #C7B78E); }
-.cab-in { max-width: 72rem; margin: 0 auto; padding: 0 16px; height: 64px; display: flex; align-items: center; justify-content: space-between; gap: 1rem; }
-.cab-logo { display: flex; flex-direction: column; text-decoration: none; line-height: 1; padding: 6px 0; }
-.cab-raiz { font-family: 'Fraunces', Georgia, serif; font-size: 1.6rem; font-weight: 700; letter-spacing: -.02em; color: var(--forest, #1C3B30); }
-.cab-lema { font-family: 'Special Elite', 'Space Mono', monospace; font-size: 10px; text-transform: uppercase; letter-spacing: .22em; color: var(--gold-texto, #8F6630); margin-top: 3px; white-space: nowrap; }
-.cab-nav { display: flex; align-items: center; gap: .4rem; }
-.cab-nav a { display: inline-flex; align-items: center; min-height: 44px; padding: 0 .7rem; font-size: .95rem; font-weight: 500; color: var(--ink-soft, #4A4032); text-decoration: none; }
-.cab-nav a:hover { color: var(--forest, #1C3B30); }
-.cab-nav a[aria-current="page"] { color: var(--forest, #1C3B30); font-weight: 600; text-decoration: underline; text-decoration-color: var(--gold, #B8874B); text-underline-offset: 6px; }
-.cab-area, .cab-menu > summary { display: inline-flex; align-items: center; justify-content: center; gap: .5rem; min-height: 44px; padding: 0 1rem; border: 1px solid var(--forest, #1C3B30); background: transparent; color: var(--forest, #1C3B30) !important; font-size: .78rem; font-weight: 600; text-transform: uppercase; letter-spacing: .08em; white-space: nowrap; text-decoration: none; cursor: pointer; }
-.cab-nav .cab-area { margin-left: .5rem; padding: 0 1rem; font-size: .78rem; font-weight: 600; }
-.cab-area:hover, .cab-menu > summary:hover { background: var(--forest, #1C3B30); color: var(--sand, #fbfaf7) !important; }
+.cab { position: sticky; top: 0; z-index: 40; background: #FAF8F3; border-bottom: 1px solid #1B1916; }
+.cab .in { display: flex; align-items: center; gap: 16px; max-width: 1040px; margin: 0 auto; padding: 12px 20px; }
+.cab .logo { text-decoration: none; margin-right: auto; line-height: 1; }
+.cab .logo b, .fin .logo b { font: 600 27px/1 'Fraunces', Georgia, serif; letter-spacing: -.015em; color: #1C3B30; }
+.logo small { display: block; font-size: 10.5px; letter-spacing: .1em; white-space: nowrap; text-transform: uppercase; color: #8F6630; margin-top: 5px; }
+.cab-enlace { white-space: nowrap; font: 600 16px 'Inter', system-ui, sans-serif; color: #1C3B30; text-decoration: underline; text-underline-offset: 4px; min-height: 44px; display: inline-flex; align-items: center; }
+.cab-enlace[aria-current="page"] { text-decoration-color: #B8874B; text-decoration-thickness: 2px; }
+.cab-guias { display: none; }
+.wa-mini { display: grid; place-items: center; width: 44px; height: 44px; border-radius: 4px; background: #25D366; color: #06281A; flex: none; }
+.wa-mini svg, .btn-wa svg, .flota svg { fill: currentColor; stroke: none; flex: none; }
+.wa-mini svg { width: 22px; height: 22px; }
+@media (min-width: 560px) { .cab-guias { display: inline-flex; } }
 
-/* Menú del móvil: un botón «Menú» que abre la lista (sin cargar nada extra) */
-.cab-menu { display: none; }
-.cab-menu > summary { list-style: none; }
-.cab-menu > summary::-webkit-details-marker { display: none; }
-.cab-menu > summary svg { width: 18px; height: 18px; stroke: currentColor; fill: none; stroke-width: 1.7; stroke-linecap: round; }
-.cab-menu[open] > summary .ico-abrir, .cab-menu:not([open]) > summary .ico-cerrar { display: none; }
-.cab-panel { position: absolute; left: 0; right: 0; top: 100%; background: var(--sand, #fbfaf7); border-bottom: 1px solid var(--rule, #C7B78E); box-shadow: 0 18px 30px -18px rgba(0, 0, 0, .35); padding: .5rem 16px 1.2rem; display: flex; flex-direction: column; }
-.cab-panel a { display: flex; align-items: center; min-height: 52px; font-size: 1.05rem; font-weight: 500; color: var(--forest, #1C3B30); text-decoration: none; border-bottom: 1px solid var(--rule-soft, #E4DCC5); }
-.cab-panel a.cab-panel-wa { justify-content: center; gap: .6rem; margin-top: 1rem; border: 0; border-radius: 999px; background: #1F7A4A; color: #fff; font-weight: 600; }
-.cab-panel-wa svg, .pie svg { width: 20px; height: 20px; stroke: currentColor; fill: none; stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round; flex: none; }
-@media (max-width: 640px) {
-    .cab-nav { display: none; }
-    .cab-menu { display: block; }
-}
+/* ---- Botón verde de WhatsApp (el único verde de la web) ---- */
+.btn-wa { display: flex; align-items: center; justify-content: center; gap: 10px; width: 100%; max-width: 460px; min-height: 58px; margin-top: 28px; padding: 14px 18px; border-radius: 4px; background: #25D366; color: #06281A; font: 700 18px 'Inter', system-ui, sans-serif; text-decoration: none; }
+.btn-wa:hover { background: #1FBF5B; }
+.btn-wa svg { width: 23px; height: 23px; }
+
+/* ---- Pie ---- */
+.fin { padding: 46px 20px 110px; background: #1C3B30; color: #E4ECE7; font-family: 'Inter', system-ui, sans-serif; }
+.fin .in { max-width: 760px; margin: 0 auto; }
+.fin h2 { font: 600 40px/1.08 'Fraunces', Georgia, serif; letter-spacing: -.015em; color: #fff; margin: 0 0 10px; }
+.fin p { margin: 0; }
+.fin a { color: inherit; }
+.fin .contacto { margin: 26px 0 0; padding: 0; list-style: none; font-size: 15.5px; }
+.fin .contacto li { padding: 4px 0; }
+.fin nav { display: flex; flex-wrap: wrap; gap: 0 20px; margin-top: 18px; font-size: 15px; }
+.fin nav a { min-height: 44px; display: inline-flex; align-items: center; }
+.fin .legal { font-size: 13.5px; line-height: 1.55; color: #AFC3B6; margin-top: 18px; padding-top: 18px; border-top: 1px solid rgba(255,255,255,.18); }
+
+/* ---- WhatsApp flotante ---- */
+.flota { position: fixed; right: max(16px, env(safe-area-inset-right)); bottom: max(18px, env(safe-area-inset-bottom)); z-index: 25; display: grid; place-items: center; width: 58px; height: 58px; border-radius: 50%; background: #25D366; color: #06281A; box-shadow: 0 8px 22px -8px rgba(0,0,0,.45); transition: opacity .2s, transform .2s; }
+.flota svg { width: 30px; height: 30px; }
+.flota.oculta { opacity: 0; transform: translateY(12px); pointer-events: none; }
 
 /* ---- Índice desplegable «En esta guía» (guías y política de privacidad, 2026-11-22) ---- */
-.indice-guia { margin:0 0 2rem; border:1px solid var(--rule); background:var(--surface, #fff); }
-.indice-guia summary { display:flex; align-items:center; gap:.4rem; min-height:48px; padding:0 1rem; cursor:pointer; font-family:'Fraunces',Georgia,serif; font-weight:600; font-size:1.05rem; color:var(--forest); }
+.indice-guia { margin:0 0 2rem; border-top:1px solid var(--rule); border-bottom:1px solid var(--rule); }
+.indice-guia summary { display:flex; align-items:center; gap:.4rem; min-height:52px; padding:0; cursor:pointer; font-family:'Fraunces',Georgia,serif; font-weight:600; font-size:1.05rem; color:var(--forest); }
 .indice-guia summary span { font-family:'Inter',system-ui,sans-serif; font-weight:400; font-size:.875rem; color:var(--ink-soft); }
 .indice-guia summary::after { content:"+"; margin-left:auto; font-family:'Inter',system-ui,sans-serif; font-weight:300; font-size:1.3rem; color:var(--gold); }
 .indice-guia[open] summary::after { content:"–"; }
@@ -57,19 +65,19 @@
 .indice-guia li a { display:flex; font-weight:500; align-items:center; min-height:44px; color:var(--forest); text-decoration:none; font-size:.95rem; }
 .indice-guia li a:hover { text-decoration:underline; text-decoration-color:var(--gold); }
 
-/* ---- Pie ---- */
-.pie { background: #1C3B30; color: #E6E1D3; padding: 3rem 0 calc(2rem + 72px); } /* 72 px de más: que el botón flotante de WhatsApp no tape el pie */
-.pie-in { max-width: 72rem; margin: 0 auto; padding: 0 20px; display: grid; grid-template-columns: 5fr 3fr 4fr; gap: 2.5rem; }
-.pie .cab-raiz { color: #fff; }
-.pie .cab-lema { color: #D9AE72; }
-.pie-desc { margin: .9rem 0 0; max-width: 26rem; font-size: .9rem; line-height: 1.6; color: #D4CFC1; }
-.pie-tit { margin: 0 0 .4rem; font-family: 'Fraunces', Georgia, serif; font-size: 1.05rem; font-weight: 600; color: #D9AE72; }
-.pie ul { list-style: none; margin: 0; padding: 0; }
-.pie li a, .pie li > span { display: flex; align-items: center; gap: .65rem; min-height: 44px; font-size: .95rem; color: #E6E1D3; text-decoration: none; }
-.pie li a:hover { color: #fff; text-decoration: underline; text-underline-offset: 4px; }
-.pie li svg { color: #D9AE72; }
-.pie-legal { max-width: 72rem; margin: 2.2rem auto 0; padding: 1.4rem 20px 0; border-top: 1px solid rgba(255, 255, 255, .12); font-size: .875rem; color: #BDB6A4; }
-.pie-legal p { margin: 0; }
-@media (max-width: 760px) {
-    .pie-in { grid-template-columns: 1fr; gap: 1.8rem; }
-}
+/* ---- Iconos (21-12-2026): un solo juego en /iconos.svg, trazo fino verde bosque con detalle en oro ---- */
+.ico { width: 38px; height: 38px; flex: none; }
+.ico-s { width: 28px; height: 28px; }
+.filas a > .ico, .filas-guia a > .ico { align-self: center; }
+.precio .cifra .ico { display: block; margin-bottom: 12px; }
+.grupo-guias h2 { display: flex; align-items: center; gap: 12px; }
+.meta .ico { width: 22px; height: 22px; margin-right: -.4rem; align-self: center; }
+
+/* ---- Guías por momentos (portada, sección 04) ---- */
+.momentos { border-top: 1px solid #D9D2C3; }
+.momento { display: grid; grid-template-columns: 38px minmax(0, 1fr); gap: 16px; padding: 20px 0 18px; border-bottom: 1px solid #D9D2C3; }
+.momento h3 { font: 600 21px/1.2 'Fraunces', Georgia, serif; letter-spacing: -.01em; color: #1C3B30; margin: 6px 0 8px; }
+.momento ul { list-style: none; margin: 0; padding: 0; }
+.momento li { padding: 5px 0; }
+.momento li a { font-size: 16.5px; line-height: 1.5; color: #1B1916; text-decoration: underline; text-decoration-color: #B8874B; text-decoration-thickness: 1.5px; text-underline-offset: 5px; }
+.momento li a:hover { color: #1C3B30; }

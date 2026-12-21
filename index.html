@@ -17,7 +17,8 @@
     <meta name="twitter:card" content="summary_large_image">
     <meta name="theme-color" content="#1C3B30">
     <link rel="preload" href="/fuentes/fraunces.woff2" as="font" type="font/woff2" crossorigin>
-    <link rel="preload" href="/fuentes/ibm-plex-sans.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="/fuentes/inter.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="/comun.css">
     <link rel="icon" href="/favicon.ico" sizes="any">
     <link rel="icon" href="/favicon.svg" type="image/svg+xml">
     <link rel="apple-touch-icon" href="/apple-touch-icon.png">
@@ -25,13 +26,12 @@
          (verde bosque y oro; títulos en Fraunces). La maqueta está en propuestas-diseno/g-portada-sin-cajas.html.
          El chat (ids ask-* y alta-*) y su script de módulo son los de siempre: no cambies sus ids. -->
     <style>
-        @font-face { font-family: 'Fraunces'; font-style: normal; font-weight: 300 800; font-display: swap; src: url(/fuentes/fraunces.woff2) format('woff2'); }
-        @font-face { font-family: 'IBM Plex Sans'; font-style: normal; font-weight: 400 700; font-display: swap; src: url(/fuentes/ibm-plex-sans.woff2) format('woff2'); }
+        /* Letras (Fraunces, Inter y Special Elite), cabecera, pie y WhatsApp flotante: en /comun.css, iguales en toda la web */
         :root {
             --bosque: #1C3B30; --oro: #8F6630; --oro-raya: #B8874B; --fondo: #FAF8F3; --tinta: #1B1916; --suave: #5C554B;
             --raya: #D9D2C3; --tinte: #ECEEE4; --wa: #25D366; --wa-tinta: #06281A; --gratis: #13843F;
             --fin-t: #E4ECE7; --fin-s: #AFC3B6; --blanco: #FFFFFF;
-            --tit: 'Fraunces', Georgia, serif; --txt: 'IBM Plex Sans', system-ui, sans-serif;
+            --tit: 'Fraunces', Georgia, serif; --txt: 'Inter', system-ui, sans-serif;
             /* nombres que usa el chat */
             --forest: var(--bosque); --forest-light: #2B5A47; --ink: var(--tinta); --ink-soft: var(--suave); --ink-faint: #8A8274;
             --surface: var(--blanco); --rule: var(--raya); --gold-texto: var(--oro); --sand-dark: #F1EEE6; --font-display: var(--tit); --font-utility: var(--txt);
@@ -46,27 +46,13 @@
         a:focus-visible, button:focus-visible, textarea:focus-visible { outline: 3px solid var(--oro-raya); outline-offset: 3px; }
         .in { max-width: 760px; margin: 0 auto; }
 
-        /* Cabecera */
-        .cab { position: sticky; top: 0; z-index: 20; background: var(--fondo); border-bottom: 1px solid var(--tinta); }
-        .cab .in { display: flex; align-items: center; gap: 18px; padding: 12px 20px; max-width: 1040px; }
-        .logo { text-decoration: none; margin-right: auto; line-height: 1; }
-        .logo b { font: 600 27px/1 var(--tit); letter-spacing: -.015em; color: var(--bosque); }
-        .logo small { display: block; font-size: 11px; letter-spacing: .14em; text-transform: uppercase; color: var(--suave); margin-top: 4px; }
-        .cab-enlace { font-size: 16px; font-weight: 600; color: var(--bosque); text-underline-offset: 4px; }
-        .cab-guias { display: none; }
-        .wa-mini { display: grid; place-items: center; width: 42px; height: 42px; border-radius: 4px; background: var(--wa); color: var(--wa-tinta); flex: none; }
-        .wa-mini svg { width: 22px; height: 22px; }
-        @media (min-width: 560px) { .cab-guias { display: inline; } }
-
         /* Portada */
         .hero { padding: 40px 20px 34px; background: var(--tinte); }
-        .kicker { display: flex; align-items: center; gap: 10px; font-size: 12.5px; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; color: var(--oro); margin-bottom: 18px; }
+        .kicker { display: flex; align-items: center; gap: 10px; font-size: 13.5px; font-weight: 400; letter-spacing: .16em; text-transform: uppercase; color: var(--oro); margin-bottom: 18px; }
         .kicker::before { content: ""; width: 28px; height: 2px; background: var(--oro-raya); }
         .hero h1 { font-size: clamp(40px, 11vw, 64px); color: var(--bosque); margin-bottom: 18px; }
         .hero .lead { font-size: 20px; line-height: 1.45; color: var(--suave); }
         .hero .lead b { color: var(--tinta); font-weight: 600; }
-        .btn { display: flex; align-items: center; justify-content: center; gap: 10px; width: 100%; max-width: 460px; min-height: 58px; margin-top: 28px; padding: 14px 18px; border-radius: 4px; background: var(--wa); color: var(--wa-tinta); font: 700 18px var(--txt); text-decoration: none; }
-        .btn svg { width: 23px; height: 23px; flex: none; }
         .o-asistente { margin: 30px 0 12px; font-weight: 600; font-size: 17px; color: var(--bosque); }
         .o-asistente span { font-weight: 400; color: var(--suave); }
         .hechos { margin: 30px 0 0; padding: 0; list-style: none; border-top: 1px solid color-mix(in srgb, var(--bosque) 18%, transparent); }
@@ -78,7 +64,7 @@
         .comp-caja textarea { flex: 1; border: 0; outline: 0; background: none; resize: none; padding: .6rem 0; min-height: 44px; max-height: 120px; font: inherit; color: var(--tinta); }
         .comp-caja .env { width: 44px; height: 44px; border-radius: 4px; background: var(--bosque); color: #fff; display: grid; place-items: center; border: 0; cursor: pointer; flex: none; }
         .comp-caja .env:disabled { opacity: .5; cursor: default; }
-        .comp-caja .env svg, .cab svg, .btn svg { stroke: currentColor; fill: none; stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round; }
+        .comp-caja .env svg { stroke: currentColor; fill: none; stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round; }
         .comp-caja .env svg { width: 18px; height: 18px; }
         .hero .mini { margin-top: .9rem; font-size: 14px; color: var(--suave); }
         .hero .mini.priv { margin-top: .3rem; }
@@ -137,7 +123,7 @@
         /* Secciones */
         .sec { padding: 46px 20px 42px; border-top: 1px solid var(--tinta); }
         .tinte { background: var(--tinte); }
-        .num { display: flex; justify-content: space-between; font-size: 12.5px; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; color: var(--suave); margin-bottom: 16px; }
+        .num { display: flex; justify-content: space-between; font-size: 13.5px; font-weight: 400; letter-spacing: .16em; text-transform: uppercase; color: var(--suave); margin-bottom: 16px; }
         .num span:first-child { color: var(--oro); }
         .sec h2 { font-size: clamp(32px, 8.6vw, 44px); color: var(--bosque); margin-bottom: 10px; }
         .sec .sub { font-size: 17.5px; color: var(--suave); margin-bottom: 22px; }
@@ -156,25 +142,31 @@
         .precio h3 { font-size: 21px; margin-bottom: 6px; }
         .precio p { font-size: 16px; color: var(--suave); }
         .nota { font-size: 14.5px; color: var(--suave); margin-top: 16px; }
-        .paso { display: grid; grid-template-columns: 56px minmax(0, 1fr); gap: 14px; padding: 20px 0; border-top: 1px solid var(--raya); }
-        .paso:first-child { border-top: 0; padding-top: 4px; }
-        .paso .n { font: 600 46px/1 var(--tit); color: var(--oro-raya); }
-        .paso h3 { font-size: 22px; margin-bottom: 6px; }
+        /* 03 · El camino: una semilla baja por los tres pasos mientras lees, enciende cada paso al pasar
+           y echa raíces al final. Se mueve solo con el dedo (no hay animación en bucle); si el móvil
+           pide «reducir movimiento», se ve directamente brotada. Decorativa: los lectores de pantalla la ignoran. */
+        .camino { position: relative; padding: 46px 0 76px; }
+        .camino-linea, .camino-hecho { position: absolute; left: 27px; width: 2px; top: 0; }
+        .camino-linea { background: repeating-linear-gradient(to bottom, var(--oro-raya) 0 2px, transparent 2px 8px); }
+        .camino-hecho { background: var(--bosque); height: 0; }
+        .tierra { position: absolute; left: 0; width: 150px; height: 1px; background: var(--tinta); top: 0; }
+        .semilla { position: absolute; left: 0; top: 0; width: 56px; height: 80px; z-index: 1; pointer-events: none; will-change: transform; overflow: visible; }
+        .semilla .cuerpo { fill: var(--oro-raya); stroke: var(--bosque); stroke-width: 1.4; }
+        .semilla .veta { stroke: var(--bosque); stroke-width: 1; fill: none; opacity: .55; }
+        .semilla .brote, .semilla .raiz { fill: none; stroke-linecap: round; stroke-linejoin: round; stroke-dasharray: 1; stroke-dashoffset: 1; opacity: 0; transition: stroke-dashoffset .6s ease-out, opacity .15s; }
+        .semilla .brote { stroke: var(--bosque); stroke-width: 1.6; }
+        .semilla .hoja { fill: color-mix(in srgb, var(--bosque) 14%, transparent); }
+        .semilla .raiz { stroke: var(--oro-raya); stroke-width: 1.4; transition-delay: .15s; }
+        .camino.brota .semilla .brote, .camino.brota .semilla .raiz { stroke-dashoffset: 0; opacity: 1; }
+        .paso { position: relative; display: grid; grid-template-columns: 56px minmax(0, 1fr); gap: 16px; padding: 0 0 34px; }
+        .paso .n { position: relative; z-index: 2; display: grid; place-items: center; width: 56px; height: 56px; border-radius: 50%; background: var(--fondo); border: 1.5px solid var(--oro-raya); font: 600 24px/1 var(--tit); color: var(--oro); transition: background .2s, border-color .2s, color .2s; }
+        .paso .n.hecho { background: var(--bosque); border-color: var(--bosque); color: #fff; }
+        .paso h3 { font-size: 22px; margin: 12px 0 6px; }
         .paso p { font-size: 16.5px; color: var(--suave); }
+        @media (prefers-reduced-motion: reduce) { .semilla .brote, .semilla .raiz, .paso .n { transition: none; } }
         .equipo p { color: var(--suave); }
         .equipo p + p { margin-top: 12px; }
 
-        /* Pie */
-        .fin { padding: 46px 20px 110px; background: var(--bosque); color: var(--fin-t); }
-        .fin h2 { font-size: 40px; color: #fff; margin-bottom: 10px; }
-        .fin .contacto { margin: 26px 0 0; padding: 0; list-style: none; font-size: 15.5px; }
-        .fin .contacto li { padding: 4px 0; }
-        .fin nav { display: flex; flex-wrap: wrap; gap: 8px 20px; margin-top: 22px; font-size: 15px; }
-        .fin .legal { font-size: 13.5px; color: var(--fin-s); margin-top: 22px; padding-top: 18px; border-top: 1px solid rgba(255,255,255,.18); }
-
-        .flota { position: fixed; right: 16px; bottom: 18px; z-index: 25; display: grid; place-items: center; width: 58px; height: 58px; border-radius: 50%; background: var(--wa); color: var(--wa-tinta); box-shadow: 0 8px 22px -8px rgba(0,0,0,.45); transition: opacity .2s, transform .2s; }
-        .flota svg { width: 29px; height: 29px; }
-        .flota.oculta { opacity: 0; transform: scale(.6); pointer-events: none; }
         @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } .flota { transition: none; } }
     </style>
     <script data-goatcounter="https://raizextranjeria.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
@@ -185,14 +177,16 @@
         <symbol id="wa" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.3 2.2 2.2 0 0 0 .2-1.3c-.1-.1-.3-.2-.5-.3z"/></symbol>
     </svg>
 
+    <!-- CABECERA-COMUN: la escribe Herramientas-Internas/generar_guias.py; cámbiala allí, no aquí -->
     <header class="cab">
         <div class="in">
             <a class="logo" href="/" aria-label="Raíz, Asesores de Extranjería: ir al inicio"><b>Raíz</b><small>Asesores de extranjería</small></a>
             <a class="cab-enlace cab-guias" href="/guias/">Guías</a>
             <a class="cab-enlace" href="https://app.raizextranjeria.es">Tu espacio</a>
-            <a class="wa-mini" data-wa="cabecera" href="https://wa.me/34665112314?text=Hola%2C%20tengo%20una%20duda%20de%20extranjer%C3%ADa%20%28WEB%29" target="_blank" rel="noopener" aria-label="Escríbenos por WhatsApp"><svg aria-hidden="true"><use href="#wa"/></svg></a>
+            <a class="wa-mini" data-wa="cabecera" href="https://wa.me/34665112314?text=Hola%2C%20tengo%20una%20duda%20de%20extranjer%C3%ADa%20%28WEB%29" target="_blank" rel="noopener" aria-label="Escríbenos por WhatsApp"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.3 2.2 2.2 0 0 0 .2-1.3c-.1-.1-.3-.2-.5-.3z"/></svg></a>
         </div>
     </header>
+    <!-- /CABECERA-COMUN -->
 
     <main>
         <section id="inicio" class="hero">
@@ -201,7 +195,7 @@
                     <span class="kicker">Extranjería en España</span>
                     <h1>Llevamos tu trámite de extranjería de principio a fin.</h1>
                     <p class="lead">Escríbenos y te ayudamos a ver por dónde empezar. <b>La primera orientación es gratis.</b></p>
-                    <a class="btn" id="cta" data-wa="inicio" href="https://wa.me/34665112314?text=Hola%2C%20tengo%20una%20duda%20de%20extranjer%C3%ADa%20%28WEB%29" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#wa"/></svg>Escríbenos por WhatsApp</a>
+                    <a class="btn-wa" id="cta" data-wa="inicio" href="https://wa.me/34665112314?text=Hola%2C%20tengo%20una%20duda%20de%20extranjer%C3%ADa%20%28WEB%29" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#wa"/></svg>Escríbenos por WhatsApp</a>
                     <p class="o-asistente">O pregúntale a nuestro asistente virtual <span>(gratis, al momento)</span>:</p>
                 </div>
                     <div id="ask-conv" class="conv-web" aria-live="polite" hidden></div>
@@ -245,14 +239,14 @@
                 <h2>¿Qué necesitas resolver?</h2>
                 <p class="sub">Elige lo que más se parece a tu caso y lee la guía.</p>
                 <div class="filas">
-                    <a href="/guias/arraigo-social-guia-2026.html"><span><b>Vivo en España sin papeles</b><small>Arraigo social, sociolaboral o socioformativo</small></span><i aria-hidden="true">→</i></a>
-                    <a href="/guias/reagrupacion-familiar-requisitos-2026.html"><span><b>Quiero traer a mi familia</b><small>Reagrupación familiar · familiar de español</small></span><i aria-hidden="true">→</i></a>
-                    <a href="/guias/renovaciones-modificaciones-residencia-guia-2026.html"><span><b>Se me vence la tarjeta</b><small>Renovación o modificación</small></span><i aria-hidden="true">→</i></a>
-                    <a href="/guias/residencia-trabajo-cuenta-ajena-2026.html"><span><b>Quiero trabajar o cambiar de permiso</b><small>Cuenta ajena · cuenta propia · modificación</small></span><i aria-hidden="true">→</i></a>
-                    <a href="/guias/nacionalidad-espanola-residencia-guia-2026.html"><span><b>Quiero la nacionalidad española</b><small>Nacionalidad por residencia</small></span><i aria-hidden="true">→</i></a>
-                    <a href="/guias/visado-estudios-espana-guia-2026.html"><span><b>Estudio aquí o quiero estudiar</b><small>Estancia por estudios · de estudios a trabajo</small></span><i aria-hidden="true">→</i></a>
-                    <a href="/guias/residencia-larga-duracion-guia-2026.html"><span><b>Llevo 5 años con papeles</b><small>Residencia de larga duración</small></span><i aria-hidden="true">→</i></a>
-                    <a href="/guias/recurso-denegacion-extranjeria-guia-2026.html"><span><b>Me han denegado la solicitud</b><small>Recurso de reposición</small></span><i aria-hidden="true">→</i></a>
+                    <a href="/guias/arraigo-social-guia-2026.html"><svg class="ico" aria-hidden="true"><use href="/iconos.svg#i-arraigo"/></svg><span><b>Vivo en España sin papeles</b><small>Arraigo social, sociolaboral o socioformativo</small></span><i aria-hidden="true">→</i></a>
+                    <a href="/guias/reagrupacion-familiar-requisitos-2026.html"><svg class="ico" aria-hidden="true"><use href="/iconos.svg#i-familia"/></svg><span><b>Quiero traer a mi familia</b><small>Reagrupación familiar · familiar de español</small></span><i aria-hidden="true">→</i></a>
+                    <a href="/guias/renovaciones-modificaciones-residencia-guia-2026.html"><svg class="ico" aria-hidden="true"><use href="/iconos.svg#i-tarjeta"/></svg><span><b>Se me vence la tarjeta</b><small>Renovación o modificación</small></span><i aria-hidden="true">→</i></a>
+                    <a href="/guias/residencia-trabajo-cuenta-ajena-2026.html"><svg class="ico" aria-hidden="true"><use href="/iconos.svg#i-trabajo"/></svg><span><b>Quiero trabajar o cambiar de permiso</b><small>Cuenta ajena · cuenta propia · modificación</small></span><i aria-hidden="true">→</i></a>
+                    <a href="/guias/nacionalidad-espanola-residencia-guia-2026.html"><svg class="ico" aria-hidden="true"><use href="/iconos.svg#i-nacionalidad"/></svg><span><b>Quiero la nacionalidad española</b><small>Nacionalidad por residencia</small></span><i aria-hidden="true">→</i></a>
+                    <a href="/guias/visado-estudios-espana-guia-2026.html"><svg class="ico" aria-hidden="true"><use href="/iconos.svg#i-estudios"/></svg><span><b>Estudio aquí o quiero estudiar</b><small>Estancia por estudios · de estudios a trabajo</small></span><i aria-hidden="true">→</i></a>
+                    <a href="/guias/residencia-larga-duracion-guia-2026.html"><svg class="ico" aria-hidden="true"><use href="/iconos.svg#i-larga"/></svg><span><b>Llevo 5 años con papeles</b><small>Residencia de larga duración</small></span><i aria-hidden="true">→</i></a>
+                    <a href="/guias/recurso-denegacion-extranjeria-guia-2026.html"><svg class="ico" aria-hidden="true"><use href="/iconos.svg#i-recurso"/></svg><span><b>Me han denegado la solicitud</b><small>Recurso de reposición</small></span><i aria-hidden="true">→</i></a>
                 </div>
             </div>
         </section>
@@ -264,9 +258,9 @@
                 <h2>Empieza gratis. Paga solo si lo necesitas.</h2>
                 <p class="sub">Sabes lo que cuesta antes de dar cada paso.</p>
                 <div class="precios">
-                    <div class="precio gratis"><div class="cifra">Gratis</div><div><h3>Orientación y Tu espacio</h3><p>Una llamada de WhatsApp para ver por dónde empezar, 16 guías y, con tu cuenta gratis, el asistente sin límite de preguntas y tus documentos guardados.</p></div></div>
-                    <div class="precio"><div class="cifra">29 €</div><div><h3>Asesoría integral</h3><p>La lista de documentos de tu trámite, la revisión de un asesor y el camino a seguir. Se descuenta si contratas el trámite en los 30 días siguientes.</p></div></div>
-                    <div class="precio"><div class="cifra"><small>desde</small>190 €</div><div><h3>Trámite completo</h3><p>Preparamos y presentamos tu expediente, respondemos a los requerimientos y lo seguimos hasta la resolución.</p></div></div>
+                    <div class="precio gratis"><div class="cifra"><svg class="ico" aria-hidden="true"><use href="/iconos.svg#i-orientacion"/></svg>Gratis</div><div><h3>Orientación y Tu espacio</h3><p>Una llamada de WhatsApp para ver por dónde empezar, guías de cada trámite y, con tu cuenta gratis, el asistente sin límite de preguntas y tus documentos guardados.</p></div></div>
+                    <div class="precio"><div class="cifra"><svg class="ico" aria-hidden="true"><use href="/iconos.svg#i-revision"/></svg>29 €</div><div><h3>Asesoría integral</h3><p>La lista de documentos de tu trámite, la revisión de un asesor y el camino a seguir. Se descuenta si contratas el trámite en los 30 días siguientes.</p></div></div>
+                    <div class="precio"><div class="cifra"><svg class="ico" aria-hidden="true"><use href="/iconos.svg#i-expediente"/></svg><small>desde</small>190 €</div><div><h3>Trámite completo</h3><p>Preparamos y presentamos tu expediente, respondemos a los requerimientos y lo seguimos hasta la resolución.</p></div></div>
                 </div>
                 <p class="nota">IVA incluido. Las tasas oficiales se pagan aparte. 190&nbsp;€ en arraigos, nacionalidad, renovaciones y modificaciones, y larga duración; 270&nbsp;€ en reagrupación familiar, familiares de español, trabajo y estudios. <a href="https://app.raizextranjeria.es/planes">Todo lo que incluye cada opción</a>.</p>
             </div>
@@ -276,7 +270,20 @@
             <div class="in">
                 <div class="num"><span>03</span><span>Cómo trabajamos</span></div>
                 <h2>Tres pasos</h2>
-                <div class="pasos">
+                <div class="camino" id="camino">
+                    <span class="camino-linea" aria-hidden="true"></span>
+                    <span class="camino-hecho" aria-hidden="true"></span>
+                    <span class="tierra" aria-hidden="true"></span>
+                    <svg class="semilla" viewBox="0 0 56 80" aria-hidden="true">
+                        <path class="raiz" pathLength="1" d="M28 49c-1 9 0 17 2 27"/>
+                        <path class="raiz" pathLength="1" d="M27 52c-6 3-10 9-12 16"/>
+                        <path class="raiz" pathLength="1" d="M29 53c6 2 10 7 12 14"/>
+                        <path class="brote" pathLength="1" d="M28 31c0-6 1-11 3-15"/>
+                        <path class="brote hoja" pathLength="1" d="M31 17c-6-4-13-2-15 4 6 3 12 1 15-4z"/>
+                        <path class="brote hoja" pathLength="1" d="M30 21c5-5 12-6 15-1-5 4-11 4-15 1z"/>
+                        <path class="cuerpo" d="M28 30c6 3 8 12 0 20-8-8-6-17 0-20z"/>
+                        <path class="veta" d="M28 33v14"/>
+                    </svg>
                     <div class="paso"><span class="n">1</span><div><h3>Nos escribes</h3><p>Te llamamos por WhatsApp y te ayudamos a ver por dónde empezar.</p></div></div>
                     <div class="paso"><span class="n">2</span><div><h3>Revisamos tus documentos</h3><p>Con la Asesoría integral sabes qué camino tomar y qué te falta.</p></div></div>
                     <div class="paso"><span class="n">3</span><div><h3>Presentamos tu trámite</h3><p>Por vía telemática. Ves cada novedad en Tu espacio.</p></div></div>
@@ -287,12 +294,69 @@
         <section id="guias" class="sec">
             <div class="in">
                 <div class="num"><span>04</span><span>Guías</span></div>
-                <h2>Guías de trámites</h2>
-                <p class="sub">Requisitos, plazos y errores frecuentes, explicados en claro.</p>
-                <div class="filas" id="home-blog-container">
-                    <a href="/guias/arraigo-social-guia-2026.html"><span><b>Arraigo social 2026: requisitos y documentación</b><small>Arraigo</small></span><i aria-hidden="true">→</i></a>
+                <h2>¿En qué momento estás?</h2>
+                <p class="sub">Busca tu situación y abre la guía que te toca: requisitos, plazos y errores frecuentes, explicados en claro.</p>
+                <!-- GUIAS-PORTADA: la escribe Herramientas-Internas/generar_guias.py desde GRUPOS; cámbiala allí -->
+                <div class="momentos">
+                    <div class="momento">
+                        <svg class="ico" aria-hidden="true"><use href="/iconos.svg#i-arraigo"/></svg>
+                        <div>
+                            <h3>Vivo en España y aún no tengo papeles</h3>
+                            <ul>
+                                <li><a href="/guias/arraigo-social-guia-2026.html">Arraigo social</a></li>
+                                <li><a href="/guias/arraigo-socioformativo-guia-2026.html">Arraigo socioformativo</a></li>
+                                <li><a href="/guias/arraigo-sociolaboral-guia-2026.html">Arraigo sociolaboral</a></li>
+                                <li><a href="/guias/padron-renovar-cada-dos-anos-extranjeros.html">El padrón: renovarlo cada dos años</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="momento">
+                        <svg class="ico" aria-hidden="true"><use href="/iconos.svg#i-familia"/></svg>
+                        <div>
+                            <h3>Quiero tener conmigo a mi familia</h3>
+                            <ul>
+                                <li><a href="/guias/arraigo-familiar-menor-discapacidad-ue.html">Arraigo familiar</a></li>
+                                <li><a href="/guias/reagrupacion-familiar-requisitos-2026.html">Reagrupación familiar</a></li>
+                                <li><a href="/guias/residencia-familiar-ciudadano-espanol-2026.html">Familiar de español</a></li>
+                                <li><a href="/guias/dependencia-economica-51-pib-familiares.html">Traer a tus padres: la regla del 51 %</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="momento">
+                        <svg class="ico" aria-hidden="true"><use href="/iconos.svg#i-trabajo"/></svg>
+                        <div>
+                            <h3>Vengo a trabajar o a estudiar</h3>
+                            <ul>
+                                <li><a href="/guias/residencia-trabajo-cuenta-ajena-2026.html">Trabajo por cuenta ajena</a></li>
+                                <li><a href="/guias/residencia-trabajo-cuenta-propia-2026.html">Trabajo por cuenta propia</a></li>
+                                <li><a href="/guias/visado-estudios-espana-guia-2026.html">Estancia por estudios</a></li>
+                                <li><a href="/guias/modificacion-estudios-trabajo.html">De estudios a trabajo</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="momento">
+                        <svg class="ico" aria-hidden="true"><use href="/iconos.svg#i-tarjeta"/></svg>
+                        <div>
+                            <h3>Ya tengo papeles: renovar o dar el siguiente paso</h3>
+                            <ul>
+                                <li><a href="/guias/renovaciones-modificaciones-residencia-guia-2026.html">Renovar o modificar tu permiso</a></li>
+                                <li><a href="/guias/residencia-larga-duracion-guia-2026.html">Residencia de larga duración</a></li>
+                                <li><a href="/guias/nacionalidad-espanola-residencia-guia-2026.html">Nacionalidad española</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="momento">
+                        <svg class="ico" aria-hidden="true"><use href="/iconos.svg#i-recurso"/></svg>
+                        <div>
+                            <h3>Me han denegado la solicitud</h3>
+                            <ul>
+                                <li><a href="/guias/recurso-denegacion-extranjeria-guia-2026.html">Recurso de reposición</a></li>
+                            </ul>
+                        </div>
+                    </div>
                 </div>
-                <a class="enlace" href="/guias/">Ver las 16 guías →</a>
+                <!-- /GUIAS-PORTADA -->
+                <a class="enlace" href="/guias/">Ver cada guía con su resumen →</a>
             </div>
         </section>
 
@@ -306,11 +370,12 @@
         </section>
     </main>
 
+    <!-- PIE-COMUN: lo escribe Herramientas-Internas/generar_guias.py; cámbialo allí, no aquí -->
     <footer class="fin">
         <div class="in">
             <h2>¿Hablamos?</h2>
             <p>Cuéntanos tu caso y te ayudamos a ver por dónde empezar.</p>
-            <a class="btn" id="cta2" data-wa="pie" href="https://wa.me/34665112314?text=Hola%2C%20vengo%20de%20la%20web%20de%20Ra%C3%ADz%20y%20quiero%20informaci%C3%B3n%20sobre%20mi%20caso.%20%28WEB%29" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#wa"/></svg>Escríbenos por WhatsApp</a>
+            <a class="btn-wa" id="cta2" data-wa="pie" href="https://wa.me/34665112314?text=Hola%2C%20vengo%20de%20la%20web%20de%20Ra%C3%ADz%20y%20quiero%20informaci%C3%B3n%20sobre%20mi%20caso.%20%28WEB%29" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.3 2.2 2.2 0 0 0 .2-1.3c-.1-.1-.3-.2-.5-.3z"/></svg>Escríbenos por WhatsApp</a>
             <ul class="contacto">
                 <li>WhatsApp: +34 665 11 23 14</li>
                 <li><a href="mailto:contacto@raizextranjeria.es">contacto@raizextranjeria.es</a></li>
@@ -320,6 +385,7 @@
             <p class="legal">Raíz es una agencia de representación administrativa (Ley 39/2015). No somos un despacho de abogados ni llevamos recursos judiciales. El asistente virtual ofrece orientación informativa y no sustituye a un abogado. © 2026 Raíz - Asesores Expertos en Extranjería.</p>
         </div>
     </footer>
+    <!-- /PIE-COMUN -->
 
     <a class="flota oculta" id="wa-flota" data-wa="flotante" href="https://wa.me/34665112314?text=Hola%2C%20tengo%20una%20duda%20de%20extranjer%C3%ADa%20%28WEB%29" target="_blank" rel="noopener" aria-label="Escríbenos por WhatsApp" tabindex="-1" aria-hidden="true"><svg aria-hidden="true"><use href="#wa"/></svg></a>
 
@@ -333,18 +399,42 @@
             io.observe(document.getElementById('inicio')); io.observe(document.getElementById('cta2'));
         })();
 
-        // Guías: las 3 primeras de blog-posts/lista.txt (las mismas que antes). Si falla, queda la del HTML.
+        // 03 · La semilla baja por el camino al ritmo de la lectura y echa raíces al final.
+        (function () {
+            var c = document.getElementById('camino'); if (!c) return;
+            var sem = c.querySelector('.semilla'), lin = c.querySelector('.camino-linea'), hecho = c.querySelector('.camino-hecho'), tierra = c.querySelector('.tierra');
+            var nums = [].slice.call(c.querySelectorAll('.paso .n'));
+            var quieto = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
+            var ini = 0, fin = 0, centros = [], pend = false;
+            function medir() {
+                var r = c.getBoundingClientRect();
+                centros = nums.map(function (n) { var b = n.getBoundingClientRect(); return b.top - r.top + b.height / 2; });
+                ini = 14; fin = c.offsetHeight - 58;
+                lin.style.top = hecho.style.top = ini + 'px'; lin.style.height = (fin - ini) + 'px';
+                tierra.style.top = (fin + 10) + 'px';
+                pintar();
+            }
+            function pintar() {
+                pend = false;
+                var y = quieto ? fin : Math.min(fin, Math.max(ini, innerHeight * 0.55 - c.getBoundingClientRect().top));
+                sem.style.transform = 'translateY(' + (y - 40) + 'px)';
+                hecho.style.height = (y - ini) + 'px';
+                nums.forEach(function (n, i) { n.classList.toggle('hecho', y >= centros[i]); });
+                c.classList.toggle('brota', y >= fin - 1);
+            }
+            addEventListener('scroll', function () { if (!pend) { pend = true; requestAnimationFrame(pintar); } }, { passive: true });
+            addEventListener('resize', medir);
+            if (document.fonts && document.fonts.ready) document.fonts.ready.then(medir);
+            medir();
+        })();
+
         // Enlaces antiguos #article-N: llevan a su guía.
         (async function () {
+            var m = /^#article-(\d+)$/.exec(location.hash); if (!m) return;
             try {
                 var lista = (await (await fetch('/blog-posts/lista.txt')).text()).split('\n').map(function (l) { return l.trim(); }).filter(function (l) { return l && l[0] !== '#'; });
-                var m = /^#article-(\d+)$/.exec(location.hash);
-                if (m && lista[m[1] - 1]) { location.replace('/guias/' + lista[m[1] - 1].replace(/\.txt$/, '') + '.html'); return; }
-                var campos = function (t) { var c = {}; t.split('---CONTENIDO---')[0].split('\n').forEach(function (l) { var i = l.indexOf(':'); if (i > 0) c[l.slice(0, i).trim().toUpperCase()] = l.slice(i + 1).trim(); }); return c; };
-                var esc = function (t) { return String(t || '').replace(/[&<>"']/g, function (x) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[x]; }); };
-                var tres = await Promise.all(lista.slice(0, 3).map(async function (f) { var c = campos(await (await fetch('/blog-posts/' + f)).text()); return { slug: f.replace(/\.txt$/, ''), t: c.TITULO, cat: c.CATEGORIA_VISIBLE || '' }; }));
-                document.getElementById('home-blog-container').innerHTML = tres.map(function (g) { return '<a href="/guias/' + esc(g.slug) + '.html"><span><b>' + esc(g.t) + '</b><small>' + esc(g.cat) + '</small></span><i aria-hidden="true">→</i></a>'; }).join('');
-            } catch (_) { /* se queda la guía escrita en el HTML */ }
+                if (lista[m[1] - 1]) location.replace('/guias/' + lista[m[1] - 1].replace(/\.txt$/, '') + '.html');
+            } catch (_) {}
         })();
     </script>
 

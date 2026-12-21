@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg">
+<!-- Iconos de Raíz (21-12-2026, R-260). Un solo juego para toda la web: portada, guías y precios.
+     Trazo fino en verde bosque (#1C3B30) con un detalle en oro (#B8874B), como la semilla de «Tres pasos».
+     Se usan con <svg class="ico"><use href="/iconos.svg#i-nombre"/></svg>; el estilo (.ico) está en /comun.css.
+     Para añadir uno: copiar un <symbol>, viewBox 0 0 32 32, trazos con stroke="#B8874B" para el oro. -->
+
+<!-- Arraigo: un brote que echa raíces -->
+<symbol fill="none" stroke="#1C3B30" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" id="i-arraigo" viewBox="0 0 32 32">
+  <path d="M5 19h22"/>
+  <path d="M16 19v-8"/>
+  <path d="M16 12c-1-4-5-5.5-8.5-4.5 1 4 5 5.5 8.5 4.5z"/>
+  <path d="M16 10.5c1-4 5-5.5 8.5-4.5-1 4-5 5.5-8.5 4.5z"/>
+  <path stroke="#B8874B" d="M16 19v8M16 21.5c-2 1-4 3-5 5.5M16 21.5c2 1 4 3 5 5.5"/>
+</symbol>
+
+<!-- Familia: reagrupación y familiares de español -->
+<symbol fill="none" stroke="#1C3B30" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" id="i-familia" viewBox="0 0 32 32">
+  <circle cx="11" cy="9" r="3.3"/>
+  <path d="M4.5 26c0-5.2 2.9-8.8 6.5-8.8s6.5 3.6 6.5 8.8"/>
+  <circle stroke="#B8874B" cx="22.5" cy="13" r="2.5"/>
+  <path stroke="#B8874B" d="M18 26c0-3.8 2-6.4 4.5-6.4s4.5 2.6 4.5 6.4"/>
+</symbol>
+
+<!-- Renovaciones y modificaciones: la tarjeta, con la flecha de renovar -->
+<symbol fill="none" stroke="#1C3B30" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" id="i-tarjeta" viewBox="0 0 32 32">
+  <rect x="3" y="11" width="21" height="15" rx="2"/>
+  <rect x="6.5" y="15" width="5.5" height="7" rx=".8"/>
+  <path d="M15 17h6M15 20.5h4"/>
+  <path stroke="#B8874B" d="M24.5 3.6a4.6 4.6 0 1 1-4.3 3"/>
+  <path stroke="#B8874B" d="M19.6 3.9l.7 2.8 2.8-.6"/>
+</symbol>
+
+<!-- Trabajo: cuenta ajena y cuenta propia -->
+<symbol fill="none" stroke="#1C3B30" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" id="i-trabajo" viewBox="0 0 32 32">
+  <rect x="4" y="10" width="24" height="16" rx="2"/>
+  <path d="M12 10V7.5A1.5 1.5 0 0 1 13.5 6h5A1.5 1.5 0 0 1 20 7.5V10"/>
+  <path d="M4 16.5h24"/>
+  <rect stroke="#B8874B" x="13.8" y="14.8" width="4.4" height="3.4" rx=".6"/>
+</symbol>
+
+<!-- Nacionalidad: el pasaporte con su escudo -->
+<symbol fill="none" stroke="#1C3B30" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" id="i-nacionalidad" viewBox="0 0 32 32">
+  <rect x="7" y="4" width="18" height="24" rx="2"/>
+  <circle stroke="#B8874B" cx="16" cy="13.5" r="4.5"/>
+  <path stroke="#B8874B" d="M11.5 13.5h9M16 9v9"/>
+  <path d="M11 22.5h10"/>
+</symbol>
+
+<!-- Estudios -->
+<symbol fill="none" stroke="#1C3B30" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" id="i-estudios" viewBox="0 0 32 32">
+  <path d="M3 12.5l13-6 13 6-13 6z"/>
+  <path d="M9 15.5v5.5c0 2 3.2 3.6 7 3.6s7-1.6 7-3.6v-5.5"/>
+  <path stroke="#B8874B" d="M29 12.5v7.5"/>
+</symbol>
+
+<!-- Larga duración: años cumplidos -->
+<symbol fill="none" stroke="#1C3B30" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" id="i-larga" viewBox="0 0 32 32">
+  <rect x="5" y="7" width="22" height="20" rx="2"/>
+  <path d="M5 12.5h22M11 4.5v5M21 4.5v5"/>
+  <path stroke="#B8874B" d="M11.5 19.5l3 3 6-6"/>
+</symbol>
+
+<!-- Recurso de reposición: el escrito que vuelve a la Administración -->
+<symbol fill="none" stroke="#1C3B30" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" id="i-recurso" viewBox="0 0 32 32">
+  <path d="M8 4h11l5 5v19H8z"/>
+  <path d="M19 4v5h5M12 13.5h8M12 17h5"/>
+  <path stroke="#B8874B" d="M21 24H13M16 21l-3 3 3 3"/>
+</symbol>
+
+<!-- Empadronamiento: el ayuntamiento -->
+<symbol fill="none" stroke="#1C3B30" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" id="i-padron" viewBox="0 0 32 32">
+  <path d="M4 27h24M6.5 27V14M25.5 27V14M4 14l12-8 12 8z"/>
+  <path stroke="#B8874B" d="M11 17.5v6.5M16 17.5v6.5M21 17.5v6.5"/>
+</symbol>
+
+<!-- Orientación gratuita: la conversación -->
+<symbol fill="none" stroke="#1C3B30" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" id="i-orientacion" viewBox="0 0 32 32">
+  <path d="M6 6h20a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H14l-6 5v-5H6a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2z"/>
+  <path stroke="#B8874B" d="M11 14h.01M16 14h.01M21 14h.01" stroke-width="2.6"/>
+</symbol>
+
+<!-- Asesoría integral: revisar los documentos -->
+<symbol fill="none" stroke="#1C3B30" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" id="i-revision" viewBox="0 0 32 32">
+  <path d="M6 4h11l5 5v10M22 26H6V4"/>
+  <path d="M17 4v5h5M10 13h8M10 17h5"/>
+  <circle stroke="#B8874B" cx="20" cy="21.5" r="4.2"/>
+  <path stroke="#B8874B" d="M23 24.5l4 4"/>
+</symbol>
+
+<!-- Trámite completo: el expediente presentado -->
+<symbol fill="none" stroke="#1C3B30" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" id="i-expediente" viewBox="0 0 32 32">
+  <path d="M4 9a2 2 0 0 1 2-2h6l2.5 3H26a2 2 0 0 1 2 2v13a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2z"/>
+  <circle stroke="#B8874B" cx="21" cy="19" r="4.3"/>
+  <path stroke="#B8874B" d="M19 19l1.5 1.5 3-3"/>
+</symbol>
+</svg>
