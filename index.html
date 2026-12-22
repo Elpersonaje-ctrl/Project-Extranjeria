@@ -127,12 +127,19 @@
         .num span:first-child { color: var(--oro); }
         .sec h2 { font-size: clamp(32px, 8.6vw, 44px); color: var(--bosque); margin-bottom: 10px; }
         .sec .sub { font-size: 17.5px; color: var(--suave); margin-bottom: 22px; }
-        .filas { border-top: 1px solid var(--raya); }
-        .filas a { display: flex; align-items: center; gap: 14px; padding: 18px 0; border-bottom: 1px solid var(--raya); text-decoration: none; }
-        .filas a:hover b { text-decoration: underline; text-decoration-color: var(--oro-raya); text-underline-offset: 4px; }
-        .filas b { display: block; font: 600 22px/1.2 var(--tit); letter-spacing: -.01em; }
-        .filas small { display: block; color: var(--suave); font-size: 15px; margin-top: 4px; }
-        .filas i { margin-left: auto; font-style: normal; font-size: 22px; color: var(--oro-raya); flex: none; }
+        #servicios { padding-top: 34px; }
+        #servicios .num { margin-bottom: 10px; }
+        #servicios h2 { font-size: clamp(30px, 8vw, 44px); margin-bottom: 6px; }
+        #servicios .sub { font-size: 16px; margin-bottom: 14px; }
+        .tarjetas { display: grid; grid-template-columns: 1fr 1fr; gap: 7px; }
+        .tarjetas a { display: flex; flex-direction: column; gap: 7px; min-height: 96px; padding: 11px 11px 10px; background: #fff; border: 1px solid var(--raya); border-radius: 4px; text-decoration: none; color: var(--tinta); }
+        .tarjetas a:hover, .tarjetas a:focus-visible { border-color: var(--bosque); }
+        .tarjetas a:hover b { text-decoration: underline; text-decoration-color: var(--oro-raya); text-underline-offset: 4px; }
+        .tarjetas .ico { width: 26px; height: 26px; }
+        .tarjetas b { font: 600 15.5px/1.18 var(--tit); letter-spacing: -.01em; color: var(--bosque); }
+        .tarjetas small { display: none; }
+        @media (min-width: 600px) { .tarjetas a { padding: 16px 14px 14px; gap: 9px; } .tarjetas .ico { width: 32px; height: 32px; } .tarjetas b { font-size: 18px; } .tarjetas small { display: block; margin-top: auto; font-size: 13.5px; line-height: 1.35; color: var(--suave); } }
+        @media (min-width: 900px) { .tarjetas { grid-template-columns: repeat(4, 1fr); gap: 12px; } .tarjetas a { min-height: 160px; } .tarjetas b { font-size: 19px; } }
         .enlace { display: inline-flex; align-items: center; gap: 8px; margin-top: 18px; font-weight: 600; font-size: 17px; color: var(--bosque); text-decoration: underline; text-decoration-thickness: 1.5px; text-underline-offset: 5px; }
         .precios { border-top: 1px solid color-mix(in srgb, var(--bosque) 18%, transparent); }
         .precio { display: grid; grid-template-columns: 104px minmax(0, 1fr); gap: 16px; padding: 22px 0; border-bottom: 1px solid color-mix(in srgb, var(--bosque) 18%, transparent); }
@@ -237,16 +244,16 @@
             <div class="in">
                 <div class="num"><span>01</span><span>Tu situación</span></div>
                 <h2>¿Qué necesitas resolver?</h2>
-                <p class="sub">Elige lo que más se parece a tu caso y lee la guía.</p>
-                <div class="filas">
-                    <a href="/guias/arraigo-social-guia-2026.html"><svg class="ico" aria-hidden="true"><use href="/iconos.svg#i-arraigo"/></svg><span><b>Vivo en España sin papeles</b><small>Arraigo social, sociolaboral o socioformativo</small></span><i aria-hidden="true">→</i></a>
-                    <a href="/guias/reagrupacion-familiar-requisitos-2026.html"><svg class="ico" aria-hidden="true"><use href="/iconos.svg#i-familia"/></svg><span><b>Quiero traer a mi familia</b><small>Reagrupación familiar · familiar de español</small></span><i aria-hidden="true">→</i></a>
-                    <a href="/guias/renovaciones-modificaciones-residencia-guia-2026.html"><svg class="ico" aria-hidden="true"><use href="/iconos.svg#i-tarjeta"/></svg><span><b>Se me vence la tarjeta</b><small>Renovación o modificación</small></span><i aria-hidden="true">→</i></a>
-                    <a href="/guias/residencia-trabajo-cuenta-ajena-2026.html"><svg class="ico" aria-hidden="true"><use href="/iconos.svg#i-trabajo"/></svg><span><b>Quiero trabajar o cambiar de permiso</b><small>Cuenta ajena · cuenta propia · modificación</small></span><i aria-hidden="true">→</i></a>
-                    <a href="/guias/nacionalidad-espanola-residencia-guia-2026.html"><svg class="ico" aria-hidden="true"><use href="/iconos.svg#i-nacionalidad"/></svg><span><b>Quiero la nacionalidad española</b><small>Nacionalidad por residencia</small></span><i aria-hidden="true">→</i></a>
-                    <a href="/guias/visado-estudios-espana-guia-2026.html"><svg class="ico" aria-hidden="true"><use href="/iconos.svg#i-estudios"/></svg><span><b>Estudio aquí o quiero estudiar</b><small>Estancia por estudios · de estudios a trabajo</small></span><i aria-hidden="true">→</i></a>
-                    <a href="/guias/residencia-larga-duracion-guia-2026.html"><svg class="ico" aria-hidden="true"><use href="/iconos.svg#i-larga"/></svg><span><b>Llevo 5 años con papeles</b><small>Residencia de larga duración</small></span><i aria-hidden="true">→</i></a>
-                    <a href="/guias/recurso-denegacion-extranjeria-guia-2026.html"><svg class="ico" aria-hidden="true"><use href="/iconos.svg#i-recurso"/></svg><span><b>Me han denegado la solicitud</b><small>Recurso de reposición</small></span><i aria-hidden="true">→</i></a>
+                <p class="sub">Elige tu caso y abre su guía.</p>
+                <div class="tarjetas">
+                    <a href="/guias/arraigo-social-guia-2026.html"><svg class="ico" aria-hidden="true"><use href="/iconos.svg#i-arraigo"/></svg><b>Vivo en España sin papeles</b><small>Arraigo social, sociolaboral o socioformativo</small></a>
+                    <a href="/guias/reagrupacion-familiar-requisitos-2026.html"><svg class="ico" aria-hidden="true"><use href="/iconos.svg#i-familia"/></svg><b>Quiero traer a mi familia</b><small>Reagrupación familiar · familiar de español</small></a>
+                    <a href="/guias/renovaciones-modificaciones-residencia-guia-2026.html"><svg class="ico" aria-hidden="true"><use href="/iconos.svg#i-tarjeta"/></svg><b>Se me vence la tarjeta</b><small>Renovación o modificación</small></a>
+                    <a href="/guias/residencia-trabajo-cuenta-ajena-2026.html"><svg class="ico" aria-hidden="true"><use href="/iconos.svg#i-trabajo"/></svg><b>Quiero trabajar o cambiar de permiso</b><small>Cuenta ajena · cuenta propia · modificación</small></a>
+                    <a href="/guias/nacionalidad-espanola-residencia-guia-2026.html"><svg class="ico" aria-hidden="true"><use href="/iconos.svg#i-nacionalidad"/></svg><b>Quiero la nacionalidad española</b><small>Nacionalidad por residencia</small></a>
+                    <a href="/guias/visado-estudios-espana-guia-2026.html"><svg class="ico" aria-hidden="true"><use href="/iconos.svg#i-estudios"/></svg><b>Estudio aquí o quiero estudiar</b><small>Estancia por estudios · de estudios a trabajo</small></a>
+                    <a href="/guias/residencia-larga-duracion-guia-2026.html"><svg class="ico" aria-hidden="true"><use href="/iconos.svg#i-larga"/></svg><b>Llevo 5 años con papeles</b><small>Residencia de larga duración</small></a>
+                    <a href="/guias/recurso-denegacion-extranjeria-guia-2026.html"><svg class="ico" aria-hidden="true"><use href="/iconos.svg#i-recurso"/></svg><b>Me han denegado la solicitud</b><small>Recurso de reposición</small></a>
                 </div>
             </div>
         </section>

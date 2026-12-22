@@ -68,7 +68,7 @@
 /* ---- Iconos (21-12-2026): un solo juego en /iconos.svg, trazo fino verde bosque con detalle en oro ---- */
 .ico { width: 38px; height: 38px; flex: none; }
 .ico-s { width: 28px; height: 28px; }
-.filas a > .ico, .filas-guia a > .ico { align-self: center; }
+.filas-guia a > .ico { align-self: center; }
 .precio .cifra .ico { display: block; margin-bottom: 12px; }
 .grupo-guias h2 { display: flex; align-items: center; gap: 12px; }
 .meta .ico { width: 22px; height: 22px; margin-right: -.4rem; align-self: center; }
