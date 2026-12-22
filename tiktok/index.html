@@ -60,6 +60,7 @@
         .boton svg { width: 24px; height: 24px; flex: none; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linejoin: round; }
         .wa { background: var(--bosque); color: var(--sobre-bosque); }
         .web { background: var(--tarjeta); color: var(--tinta); border: 2px solid var(--raya); }
+        .ae { border-color: var(--bosque); }
         .nota { font-size: 14px; color: var(--suave); text-align: center; margin: -4px 0 0; }
         footer { border-top: 1px solid var(--raya); padding-top: 16px; font-size: 14px; color: var(--suave); text-align: center; display: flex; flex-direction: column; gap: 8px; }
         footer a { color: var(--suave); }
@@ -86,6 +87,11 @@
             Escríbenos por WhatsApp
         </a>
         <p class="nota">Llamada gratuita de lunes a viernes, de 14:00 a 20:00 (hora de España; en Colombia, de 8:00 a 14:00).</p>
+        <!-- Fin del arraigo extraordinario (2026-12-22): los vídeos mandan aquí; ?c=tk pone el código AE-TK en el WhatsApp. -->
+        <a class="boton web ae" href="/arraigo-extraordinario/?c=tk">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15.5" rx="2.5"/><path d="M3.5 10h17M8 2.8V7M16 2.8V7M8.5 15l2.4 2.3 4.6-4.6"/></svg>
+            <span>¿Tienes el arraigo extraordinario? Mira tu fecha</span>
+        </a>
         <a class="boton web" href="/">
             <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M3.5 12h17M12 3.5c2.4 2.3 3.6 5.1 3.6 8.5s-1.2 6.2-3.6 8.5c-2.4-2.3-3.6-5.1-3.6-8.5S9.6 5.8 12 3.5z"/></svg>
             Ver la web de Raíz
