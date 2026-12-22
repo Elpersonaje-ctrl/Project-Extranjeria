@@ -66,22 +66,22 @@
 #app button,#app input{font:inherit;color:inherit}
 #app a{color:inherit}
 #app{display:grid;grid-template-columns:minmax(290px,370px) minmax(0,1fr);min-height:600px}
-#app aside{background:#1c3b30;color:#e4ece7;padding:34px 30px;display:flex;flex-direction:column;gap:30px}
-#app .logo b{font:600 27px/1 Fraunces,Georgia,serif;color:#fff;display:block}
-#app .logo span{font-size:14px;color:#afc3b6}
-#app aside h1{color:#fff;font-size:clamp(29px,3vw,37px)}
-#app aside h3{color:#fff;font-size:19px;margin-bottom:12px}
+#app aside{background:#fff;color:#1b1916;border:2px solid #1c3b30;border-radius:4px;margin:24px 0 24px 24px;padding:32px 28px;display:flex;flex-direction:column;gap:30px}
+#app .logo b{font:600 27px/1 Fraunces,Georgia,serif;color:#1c3b30;display:block}
+#app .logo span{font-size:14px;color:#5c554b}
+#app aside h1{color:#1c3b30;font-size:clamp(29px,3vw,37px)}
+#app aside h3{color:#1c3b30;font-size:19px;margin-bottom:12px}
 #app .tl{list-style:none;margin:0;padding:0}
-#app .tl li{position:relative;padding:0 0 20px 26px;font-size:15px;color:#c9d8cf}
+#app .tl li{position:relative;padding:0 0 20px 26px;font-size:15px;color:#5c554b}
 #app .tl li:last-child{padding-bottom:0}
-#app .tl li::before{content:"";position:absolute;left:0;top:6px;width:11px;height:11px;border-radius:50%;border:2px solid #d9ae72;background:#1c3b30}
-#app .tl li:not(:last-child)::after{content:"";position:absolute;left:6.5px;top:19px;bottom:-4px;width:2px;background:#4d6b5d}
-#app .tl li.on::before{background:#d9ae72}
-#app .tl b{display:block;color:#fff;font-size:17px;font-weight:600}
-#app #resp button{display:block;width:100%;text-align:left;background:none;border:0;border-top:1px solid #3b5c4e;padding:11px 0;cursor:pointer;font-size:15.5px;color:#fff;min-height:44px}
-#app #resp small{display:block;color:#afc3b6;font-size:13.5px}
+#app .tl li::before{content:"";position:absolute;left:0;top:6px;width:11px;height:11px;border-radius:50%;border:2px solid #b8874b;background:#fff}
+#app .tl li:not(:last-child)::after{content:"";position:absolute;left:6.5px;top:19px;bottom:-4px;width:2px;background:#d9d2c3}
+#app .tl li.on::before{background:#b8874b}
+#app .tl b{display:block;color:#1b1916;font-size:17px;font-weight:600}
+#app #resp button{display:block;width:100%;text-align:left;background:none;border:0;border-top:1px solid #d9d2c3;padding:11px 0;cursor:pointer;font-size:15.5px;color:#1b1916;min-height:44px}
+#app #resp small{display:block;color:#5c554b;font-size:13.5px}
 #app #resp button:hover span{text-decoration:underline}
-#app .priv{margin-top:auto;font-size:14px;color:#afc3b6}
+#app .priv{margin-top:auto;font-size:14px;color:#5c554b}
 #app .ae-m{padding:clamp(26px,5vw,64px) clamp(18px,5vw,72px) 44px;display:flex;flex-direction:column;gap:40px}
 #app #v{max-width:860px;width:100%}
 #app .pr{display:flex;align-items:center;gap:14px;font-size:15px;color:#5c554b;margin-bottom:26px}
@@ -94,12 +94,13 @@
 #app .op b{font-weight:600;display:block}
 #app .op span{color:#5c554b;font-size:15.5px}
 #app .op:hover{border-color:#1c3b30}
-#app .op[aria-pressed=true]{border-color:#1c3b30;box-shadow:inset 0 0 0 1px #1c3b30;background:#eceee4}
+#app .op[aria-pressed=true]{border-color:#1c3b30;box-shadow:inset 0 0 0 1px #1c3b30}
 #app .fe{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:12px}
 #app .fe input{background:#fff;border:1px solid #5c554b;border-radius:4px;padding:12px 14px;min-height:52px;flex:1 1 200px;max-width:280px}
 #app label{display:block;font-weight:600;margin-bottom:7px}
-#app .b{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:12px 22px;border-radius:4px;border:1px solid #1c3b30;background:#1c3b30;color:#fff;font-weight:600;text-decoration:none;text-align:center;cursor:pointer}
-#app .b.o{background:none;color:#1c3b30;border-color:#1c3b30}
+#app .b{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:12px 22px;border-radius:4px;border:2px solid #1c3b30;background:#fff;color:#1c3b30;font-weight:600;text-decoration:none;text-align:center;cursor:pointer}
+#app .b.o{background:none;border-width:1px}
+#app .b:not(.wa):hover{background:#eceee4}
 #app .b.wa{background:#25d366;border-color:#25d366;color:#06281a}
 #app .lk{background:none;border:0;padding:10px 0;min-height:44px;text-decoration:underline;text-underline-offset:4px;cursor:pointer;color:#1c3b30;font-weight:600}
 #app .er{color:#9c2b2b;margin-bottom:10px}
@@ -133,14 +134,14 @@
 #app footer{margin-top:auto;border-top:1px solid #d9d2c3;padding-top:18px;font-size:14px;color:#5c554b;max-width:860px}
 @media(max-width:860px){#app{display:flex;flex-direction:column}
 #app aside{display:contents}
-#app .top{background:#1c3b30;padding:20px 18px 24px;display:grid;gap:16px;order:0}
+#app .top{background:#fff;border:2px solid #1c3b30;border-radius:4px;margin:14px 14px 0;padding:18px 16px 20px;display:grid;gap:16px;order:0}
 #app .ae-m{order:1;gap:30px;padding-bottom:30px}
-#app .rest{order:2;background:#1c3b30;color:#e4ece7;padding:26px 18px 30px;display:grid;gap:26px}
+#app .rest{order:2;background:#fff;border:2px solid #1c3b30;border-radius:4px;margin:0 14px 14px;padding:22px 16px 24px;display:grid;gap:26px}
 #app .priv{margin:0}
 #app aside h1{font-size:28px}
 }
 @media(min-width:861px){#app .top,#app .rest{display:grid;gap:30px}
-#app .rest{flex:1;align-content:start;grid-template-rows:auto auto 1fr}
+#app aside{align-self:start}
 #app .priv{align-self:end}
 }
 @media(max-width:640px){#app .two{grid-template-columns:minmax(0,1fr)}
@@ -251,7 +252,7 @@
             <ul class="contacto">
                 <li>WhatsApp: +34 665 11 23 14</li>
                 <li><a href="mailto:contacto@raizextranjeria.es">contacto@raizextranjeria.es</a></li>
-                <li>Lunes a viernes, de 14:00 a 20:00 (hora de España)</li>
+                <li>Lunes a viernes, de 14:00 a 20:00 (hora de España; en Colombia, de 8:00 a 14:00)</li>
             </ul>
             <nav aria-label="Enlaces del pie"><a href="/guias/">Guías</a><a href="https://app.raizextranjeria.es">Tu espacio</a><a href="https://app.raizextranjeria.es/planes">Precios</a><a href="/politica-privacidad.html">Política de privacidad</a><a href="/aviso-legal.html">Aviso legal</a></nav>
             <p class="legal">Raíz es una agencia de representación administrativa (Ley 39/2015). No somos un despacho de abogados ni llevamos recursos judiciales. El asistente virtual ofrece orientación informativa y no sustituye a un abogado. © 2026 Raíz - Asesores Expertos en Extranjería.</p>
@@ -285,7 +286,7 @@ if(t.e==='antes')return`<p class="av"><b>Todavía no se puede presentar.</b> El 
 if(t.e==='abierto')return`<p class="av ${t.dias<=20?'w':''}"><b>Estás en plazo.</b> ${t.dias?`Tu permiso caduca el ${f(t.c)}`:'Tu permiso caduca hoy'}. Si presentas dentro de plazo, sigue siendo válido hasta que te respondan.</p>`;
 return`<p class="av w"><b>Tu permiso ya ha caducado, pero aún puedes presentar</b> hasta el ${f(t.z)}. Hazlo cuanto antes: presentar tarde puede llevar una multa.</p>`};
 const wa=(quiero)=>{const l=[`Hola, ${quiero} (${COD}).`,`Permiso: ${txt(Q[0])}`];if(R.fecha&&R.fecha!=='ns')l.push('Caduca: '+txt(Q[1]));if(R.sit&&R.sit!=='no')l.push('Situación: '+txt(Q[2]));if(R.doc)l.push('Documentos: '+txt(Q[3]));if(R.cert)l.push('Certificado digital: '+txt(Q[4]));return l.join('\n')};
-const envio=(quiero,b,tag)=>{const m=wa(quiero);return`<h3 class="s">${b}</h3><p class="msg">${m}</p><div class="acc"><a class="b wa" data-wa="${tag}-${ch}" target="_blank" rel="noopener" href="https://wa.me/${TEL}?text=${encodeURIComponent(m)}">Abrir WhatsApp con este mensaje</a></div><p class="m">No se envía nada hasta que tú lo mandes, y puedes cambiar el texto. Atendemos de lunes a viernes, de 14:00 a 20:00 (hora de España).</p>`};
+const envio=(quiero,b,tag)=>{const m=wa(quiero);return`<h3 class="s">${b}</h3><p class="msg">${m}</p><div class="acc"><a class="b wa" data-wa="${tag}-${ch}" target="_blank" rel="noopener" href="https://wa.me/${TEL}?text=${encodeURIComponent(m)}">Abrir WhatsApp con este mensaje</a></div><p class="m">No se envía nada hasta que tú lo mandes, y puedes cambiar el texto. Atendemos de lunes a viernes, de 14:00 a 20:00 (hora de España; en Colombia, de 8:00 a 14:00).</p>`};
 const avisa=()=>{const t=plazo();if(t.e!=='antes')return'';const m=`Hola, avisadme cuando se abra mi plazo del arraigo extraordinario (${COD}).\nCaduca: ${f(t.c)}\nPuedo presentar desde: ${f(t.a)}`;return`<div class="avisa"><h3>¿Prefieres esperar?</h3><p>Te escribimos por WhatsApp cuando se abra tu plazo, el ${f(t.a)}. Es gratis y usaremos tu número solo para avisarte.</p><a class="b o" data-wa="avisame-${ch}" target="_blank" rel="noopener" href="https://wa.me/${TEL}?text=${encodeURIComponent(m)}">Avisadme por WhatsApp</a></div>`};
 const fin='<p><button type="button" class="lk" id="otra">Empezar de nuevo</button></p>';
 const LET='<details><summary>Condiciones de la asesoría integral</summary><p>Recibes la revisión en un máximo de 5 días hábiles desde que subes los documentos de la lista. Es una revisión documental: no garantiza el resultado.</p><p>Tienes 14 días para desistir. Si ya hemos empezado, se descuenta la parte hecha; si ya está entregada, no hay devolución.</p></details>';

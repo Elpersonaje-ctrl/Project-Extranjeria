@@ -132,9 +132,9 @@
         #servicios .num { margin-bottom: 10px; }
         #servicios h2 { font-size: clamp(30px, 8vw, 44px); margin-bottom: 6px; }
         #servicios .sub { font-size: 16px; margin-bottom: 14px; }
-        .ahora { display: block; margin-bottom: 10px; padding: 15px 16px; background: var(--bosque); color: #fff; border-radius: 4px; text-decoration: none; }
+        .ahora { display: block; margin-bottom: 10px; padding: 14px 15px; background: var(--blanco); color: var(--bosque); border: 2px solid var(--bosque); border-radius: 4px; text-decoration: none; }
         .ahora b { display: block; font: 600 20px/1.2 var(--tit); }
-        .ahora span { display: block; margin-top: 5px; font-size: 15px; color: var(--fin-t); text-decoration: underline; text-underline-offset: 4px; }
+        .ahora span { display: block; margin-top: 5px; font-size: 15px; color: var(--suave); text-decoration: underline; text-underline-offset: 4px; }
         .tarjetas { display: grid; grid-template-columns: 1fr 1fr; gap: 7px; }
         .tarjetas a { display: flex; flex-direction: column; gap: 7px; min-height: 96px; padding: 11px 11px 10px; background: #fff; border: 1px solid var(--raya); border-radius: 4px; text-decoration: none; color: var(--tinta); }
         .tarjetas a:hover, .tarjetas a:focus-visible { border-color: var(--bosque); }
@@ -171,7 +171,7 @@
         .camino.brota .semilla .brote, .camino.brota .semilla .raiz { stroke-dashoffset: 0; opacity: 1; }
         .paso { position: relative; display: grid; grid-template-columns: 56px minmax(0, 1fr); gap: 16px; padding: 0 0 34px; }
         .paso .n { position: relative; z-index: 2; display: grid; place-items: center; width: 56px; height: 56px; border-radius: 50%; background: var(--fondo); border: 1.5px solid var(--oro-raya); font: 600 24px/1 var(--tit); color: var(--oro); transition: background .2s, border-color .2s, color .2s; }
-        .paso .n.hecho { background: var(--bosque); border-color: var(--bosque); color: #fff; }
+        .paso .n.hecho { border-color: var(--bosque); color: var(--bosque); }
         .paso h3 { font-size: 22px; margin: 12px 0 6px; }
         .paso p { font-size: 16.5px; color: var(--suave); }
         @media (prefers-reduced-motion: reduce) { .semilla .brote, .semilla .raiz, .paso .n { transition: none; } }
@@ -213,7 +213,7 @@
 
                     <div id="ask-tope" class="cta-web alta-web" hidden>
                         <!-- 2026-11-07 (decisión del dueño): al acabar las preguntas, lo primero es la cita gratuita; la cuenta queda como segunda opción. -->
-                        <div class="cita-web"><b>Habla gratis de tu caso con un experto</b><p>Primera cita gratuita por llamada de WhatsApp con un experto en migración: te ayudamos a ver por dónde empezar. De lunes a viernes, de 14:00 a 20:00 (hora de España).</p>
+                        <div class="cita-web"><b>Habla gratis de tu caso con un experto</b><p>Primera cita gratuita por llamada de WhatsApp con un experto en migración: te ayudamos a ver por dónde empezar. De lunes a viernes, de 14:00 a 20:00 (hora de España; en Colombia, de 8:00 a 14:00).</p>
                             <a class="btn-cuenta btn-cita" href="https://wa.me/34665112314?text=Hola%2C%20quiero%20mi%20cita%20gratuita%20con%20un%20experto%20en%20migraci%C3%B3n%20%28WEB%29.%20Mi%20consulta%20es%20sobre%3A%20" target="_blank" rel="noopener">Pedir mi cita gratuita por WhatsApp</a></div>
                         <div><b>Tu caso queda guardado. Sigue donde lo dejaste</b><p>Crea tu cuenta gratis y continúa esta misma conversación aquí mismo, sin límite de preguntas. También podrás guardar tus documentos en tu cuenta, gratis.</p></div>
                         <button type="button" class="btn-google" id="alta-google">Continuar con Google</button>
@@ -239,7 +239,7 @@
                 <ul class="hechos">
                     <li><b>Precio cerrado</b> antes de empezar, con IVA incluido.</li>
                     <li><b>Presentación telemática</b> y seguimiento hasta la resolución.</li>
-                    <li><b>De lunes a viernes</b>, de 14:00 a 20:00 (hora de España).</li>
+                    <li><b>De lunes a viernes</b>, de 14:00 a 20:00 (hora de España; en Colombia, de 8:00 a 14:00).</li>
                 </ul>
             </div>
         </section>
@@ -391,7 +391,7 @@
             <ul class="contacto">
                 <li>WhatsApp: +34 665 11 23 14</li>
                 <li><a href="mailto:contacto@raizextranjeria.es">contacto@raizextranjeria.es</a></li>
-                <li>Lunes a viernes, de 14:00 a 20:00 (hora de España)</li>
+                <li>Lunes a viernes, de 14:00 a 20:00 (hora de España; en Colombia, de 8:00 a 14:00)</li>
             </ul>
             <nav aria-label="Enlaces del pie"><a href="/guias/">Guías</a><a href="https://app.raizextranjeria.es">Tu espacio</a><a href="https://app.raizextranjeria.es/planes">Precios</a><a href="/politica-privacidad.html">Política de privacidad</a><a href="/aviso-legal.html">Aviso legal</a></nav>
             <p class="legal">Raíz es una agencia de representación administrativa (Ley 39/2015). No somos un despacho de abogados ni llevamos recursos judiciales. El asistente virtual ofrece orientación informativa y no sustituye a un abogado. © 2026 Raíz - Asesores Expertos en Extranjería.</p>
@@ -594,7 +594,7 @@
         }
         // Cuenta sin preguntas libres (2026-11-07): primero la cita gratuita por WhatsApp; los servicios, después.
         function finCuenta() {
-            pintarAsistente('<div class="cta-web fin-web"><div><b>Has hecho muchas preguntas hoy</b><p>Habla gratis de tu caso con un experto en migración: primera cita por llamada de WhatsApp para ayudarte a ver por dónde empezar, de lunes a viernes de 14:00 a 20:00 (hora de España).</p></div>' +
+            pintarAsistente('<div class="cta-web fin-web"><div><b>Has hecho muchas preguntas hoy</b><p>Habla gratis de tu caso con un experto en migración: primera cita por llamada de WhatsApp para ayudarte a ver por dónde empezar, de lunes a viernes de 14:00 a 20:00 (hora de España; en Colombia, de 8:00 a 14:00).</p></div>' +
                 '<div class="fin-botones"><a class="btn-cuenta" href="https://wa.me/34665112314?text=Hola%2C%20quiero%20mi%20cita%20gratuita%20con%20un%20experto%20en%20migraci%C3%B3n%20%28WEB%29.%20Mi%20consulta%20es%20sobre%3A%20" target="_blank" rel="noopener">Pedir mi cita gratuita</a><a class="enlace-fin" href="' + APP + '/planes">Ver nuestros servicios</a></div></div>');
         }
 
