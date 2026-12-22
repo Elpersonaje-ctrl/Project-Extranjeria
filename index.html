@@ -69,6 +69,7 @@
         .hero .mini { margin-top: .9rem; font-size: 14px; color: var(--suave); }
         .hero .mini.priv { margin-top: .3rem; }
         .hero .mini a { color: var(--bosque); text-decoration: underline; }
+        .ver-conv { display: block; margin: 0 0 1rem; padding: 0; background: none; border: 0; font: 600 15px var(--txt); color: var(--bosque); text-decoration: underline; text-underline-offset: 4px; cursor: pointer; min-height: 44px; }
         .conv-web { display: flex; flex-direction: column; gap: 1.3rem; margin: 0 0 1.3rem; }
         .msg { display: flex; flex-direction: column; gap: .5rem; }
         .msg.yo { align-items: flex-end; }
@@ -601,6 +602,14 @@
             try {
                 const r = await llamar("verConversacion", { conversacionId });
                 for (const m of r.mensajes) { if (m.rol === "usuario") pintarUsuario(m.texto); else pintarAsistente(htmlRespuesta(m.texto)); }
+                // 2026-12-21 (dueño): al volver, la portada se ve entera; la conversación guardada queda plegada.
+                if (r.mensajes.length && !conv.dataset.abierta) {
+                    $("ask-saludo").hidden = false; conv.hidden = true;
+                    const b = document.createElement("button");
+                    b.type = "button"; b.className = "ver-conv"; b.textContent = "Ver tu conversación anterior con el asistente";
+                    b.onclick = () => { conv.hidden = false; b.remove(); conv.scrollIntoView({ block: "start", behavior: "smooth" }); };
+                    conv.before(b);
+                }
                 pintarSesion();
                 if (!esCuenta() && r.restantes === 0) pedirCuenta();
             } catch (_) { conversacionId = ""; guardarLocal(CLAVE_CONV, ""); }
@@ -609,6 +618,7 @@
         async function enviar(texto) {
             texto = (texto || "").trim();
             if (!texto || ocupado) return;
+            conv.dataset.abierta = "1"; const plegada = document.querySelector(".ver-conv"); if (plegada) plegada.remove();
             ocupado = true; env.disabled = true; ta.value = ""; ta.style.height = "auto";
             pintarUsuario(texto);
             const espera = pintarAsistente('<div class="pensando" aria-label="Escribiendo"><i></i><i></i><i></i></div>');
