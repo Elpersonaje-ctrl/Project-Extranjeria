@@ -15,11 +15,15 @@ a{color:inherit}img{max-width:100%;height:auto}
 /* cabecera */
 .cab{border:0;background:url(/fieltro/lana.webp) 0 0/420px var(--cielo);background-blend-mode:multiply}
 .cab .in{max-width:1080px;display:flex;align-items:center;gap:18px;padding:12px 20px}
-.cab .logo{margin-right:auto;text-decoration:none;line-height:1}
+/* símbolo del logo (22-12-2026): /logo-raiz.svg, delante de la palabra */
+.cab .logo{margin-right:auto;text-decoration:none;line-height:1;display:grid;grid-template-columns:auto auto;column-gap:12px;align-items:center;justify-content:start}
+.cab .logo::before{content:"";grid-row:1/3;width:56px;height:40px;background:url(/logo-raiz.svg) center/contain no-repeat}
 .cab .logo b{font:var(--pt) 28px/1 var(--tit);letter-spacing:var(--le);color:var(--bosque)}
 .cab .logo small{display:block;margin-top:5px;font-size:13px;color:var(--suave)}
 .cab-enlace{font-family:var(--txt);font-weight:600;color:var(--bosque);text-underline-offset:4px;min-height:44px;display:inline-flex;align-items:center;font-size:17px}
 @media(max-width:559px){.cab .cab-guias{display:none}}
+@media(max-width:400px){.cab .in{gap:12px;padding-inline:16px}.cab .logo{column-gap:9px}.cab .logo::before{width:45px;height:32px}}
+@media(max-width:384px){.cab .logo small{display:none}}
 .wa-mini{display:grid;place-items:center;width:44px;height:44px;border-radius:50%;background:var(--wa);color:#06281A}
 .logo small{letter-spacing:0;text-transform:none;font-family:var(--txt)}
 /* cielo: la primera pantalla y el prado son una sola escena */
