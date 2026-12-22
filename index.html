@@ -15,23 +15,23 @@
     <meta property="og:url" content="https://raizextranjeria.es/">
     <meta property="og:image" content="https://raizextranjeria.es/og-image.png">
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="theme-color" content="#1C3B30">
-    <link rel="preload" href="/fuentes/fraunces.woff2" as="font" type="font/woff2" crossorigin>
-    <link rel="preload" href="/fuentes/inter.woff2" as="font" type="font/woff2" crossorigin>
+    <meta name="theme-color" content="#D6E5E2">
+    <link rel="preload" href="/fuentes/besley.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="/fuentes/atkinson.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="stylesheet" href="/comun.css">
     <link rel="icon" href="/favicon.ico" sizes="any">
     <link rel="icon" href="/favicon.svg" type="image/svg+xml">
     <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-    <!-- Portada nueva (21-12-2026, R-260): diseño editorial sin recuadros, con la identidad de marca
-         (verde bosque y oro; títulos en Fraunces). La maqueta está en propuestas-diseno/g-portada-sin-cajas.html.
+    <!-- Portada de fieltro (22-12-2026): el mundo de la semillita. Letras Besley (títulos) y Atkinson (texto).
+         El aspecto está en /portada.css y los dibujos en /fieltro/ (originales en Raiz-Videos/broll/semilla-fieltro).
          El chat (ids ask-* y alta-*) y su script de módulo son los de siempre: no cambies sus ids. -->
     <style>
-        /* Letras (Fraunces, Inter y Special Elite), cabecera, pie y WhatsApp flotante: en /comun.css, iguales en toda la web */
+        /* Aquí solo quedan los colores y el chat; el resto de la portada, en /portada.css */
         :root {
             --bosque: #1C3B30; --oro: #8F6630; --oro-raya: #B8874B; --fondo: #FAF8F3; --tinta: #1B1916; --suave: #5C554B;
             --raya: #D9D2C3; --tinte: #ECEEE4; --wa: #25D366; --wa-tinta: #06281A; --gratis: #13843F;
             --fin-t: #E4ECE7; --fin-s: #AFC3B6; --blanco: #FFFFFF;
-            --tit: 'Fraunces', Georgia, serif; --txt: 'Inter', system-ui, sans-serif;
+            --tit: 'Besley', Georgia, serif; --txt: 'Atkinson', system-ui, sans-serif;
             /* nombres que usa el chat */
             --forest: var(--bosque); --forest-light: #2B5A47; --ink: var(--tinta); --ink-soft: var(--suave); --ink-faint: #8A8274;
             --surface: var(--blanco); --rule: var(--raya); --gold-texto: var(--oro); --sand-dark: #F1EEE6; --font-display: var(--tit); --font-utility: var(--txt);
@@ -45,19 +45,6 @@
         a { color: inherit; }
         a:focus-visible, button:focus-visible, textarea:focus-visible { outline: 3px solid var(--oro-raya); outline-offset: 3px; }
         .in { max-width: 760px; margin: 0 auto; }
-
-        /* Portada */
-        .hero { padding: 40px 20px 34px; background: var(--tinte); }
-        .kicker { display: flex; align-items: center; gap: 10px; font-size: 13.5px; font-weight: 400; letter-spacing: .16em; text-transform: uppercase; color: var(--oro); margin-bottom: 18px; }
-        .kicker::before { content: ""; width: 28px; height: 2px; background: var(--oro-raya); }
-        .hero h1 { font-size: clamp(40px, 11vw, 64px); color: var(--bosque); margin-bottom: 18px; }
-        .hero .lead { font-size: 20px; line-height: 1.45; color: var(--suave); }
-        .hero .lead b { color: var(--tinta); font-weight: 600; }
-        .o-asistente { margin: 30px 0 12px; font-weight: 600; font-size: 17px; color: var(--bosque); }
-        .o-asistente span { font-weight: 400; color: var(--suave); }
-        .hechos { margin: 30px 0 0; padding: 0; list-style: none; border-top: 1px solid color-mix(in srgb, var(--bosque) 18%, transparent); }
-        .hechos li { padding: 12px 0; border-bottom: 1px solid color-mix(in srgb, var(--bosque) 18%, transparent); font-size: 16px; color: var(--suave); }
-        .hechos b { color: var(--tinta); font-weight: 600; }
 
         /* Chat (mismos ids y clases que antes; solo cambia el aspecto) */
         .comp-caja { background: var(--blanco); border: 1px solid var(--bosque); border-radius: 4px; padding: .55rem .55rem .55rem 1rem; display: flex; align-items: flex-end; gap: .6rem; }
@@ -120,71 +107,8 @@
         .fin-web { margin: 0; }
         .fin-web .fin-botones { display: flex; gap: 1rem; align-items: center; flex-wrap: wrap; }
         .fin-web .enlace-fin { color: var(--bosque); text-decoration: underline; font-size: 15px; }
-
-        /* Secciones */
-        .sec { padding: 46px 20px 42px; border-top: 1px solid var(--tinta); }
-        .tinte { background: var(--tinte); }
-        .num { display: flex; justify-content: space-between; font-size: 13.5px; font-weight: 400; letter-spacing: .16em; text-transform: uppercase; color: var(--suave); margin-bottom: 16px; }
-        .num span:first-child { color: var(--oro); }
-        .sec h2 { font-size: clamp(32px, 8.6vw, 44px); color: var(--bosque); margin-bottom: 10px; }
-        .sec .sub { font-size: 17.5px; color: var(--suave); margin-bottom: 22px; }
-        .ahora { display: block; margin-bottom: 30px; padding: 14px 15px; background: var(--blanco); color: var(--bosque); border: 2px solid var(--bosque); border-radius: 4px; text-decoration: none; }
-        .ahora b { display: block; font: 600 20px/1.2 var(--tit); }
-        .ahora span { display: block; margin-top: 5px; font-size: 15px; color: var(--suave); text-decoration: underline; text-underline-offset: 4px; }
-        .enlace { display: inline-flex; align-items: center; gap: 8px; margin-top: 18px; font-weight: 600; font-size: 17px; color: var(--bosque); text-decoration: underline; text-decoration-thickness: 1.5px; text-underline-offset: 5px; }
-        .precios { border-top: 1px solid color-mix(in srgb, var(--bosque) 18%, transparent); }
-        .precio { display: grid; grid-template-columns: 104px minmax(0, 1fr); gap: 16px; padding: 22px 0; border-bottom: 1px solid color-mix(in srgb, var(--bosque) 18%, transparent); }
-        .precio .cifra { font: 600 32px/1 var(--tit); letter-spacing: -.015em; color: var(--bosque); }
-        .precio .cifra small { display: block; font: 500 13px var(--txt); color: var(--suave); margin-bottom: 4px; letter-spacing: 0; }
-        .precio.gratis .cifra { color: var(--gratis); }
-        .precio h3 { font-size: 21px; margin-bottom: 6px; }
-        .precio p { font-size: 16px; color: var(--suave); }
-        .nota { font-size: 14.5px; color: var(--suave); margin-top: 16px; }
-        /* 03 · El camino: una semilla baja por los tres pasos mientras lees, enciende cada paso al pasar
-           y echa raíces al final. Se mueve solo con el dedo (no hay animación en bucle); si el móvil
-           pide «reducir movimiento», se ve directamente brotada. Decorativa: los lectores de pantalla la ignoran. */
-        .camino { position: relative; padding: 46px 0 76px; }
-        .camino-linea, .camino-hecho { position: absolute; left: 27px; width: 2px; top: 0; }
-        .camino-linea { background: repeating-linear-gradient(to bottom, var(--oro-raya) 0 2px, transparent 2px 8px); }
-        .camino-hecho { background: var(--bosque); height: 0; }
-        .tierra { position: absolute; left: 0; width: 150px; height: 1px; background: var(--tinta); top: 0; }
-        .semilla { position: absolute; left: 0; top: 0; width: 56px; height: 80px; z-index: 1; pointer-events: none; will-change: transform; overflow: visible; }
-        .semilla .cuerpo { fill: var(--oro-raya); stroke: var(--bosque); stroke-width: 1.4; }
-        .semilla .veta { stroke: var(--bosque); stroke-width: 1; fill: none; opacity: .55; }
-        .semilla .brote, .semilla .raiz { fill: none; stroke-linecap: round; stroke-linejoin: round; stroke-dasharray: 1; stroke-dashoffset: 1; opacity: 0; transition: stroke-dashoffset .6s ease-out, opacity .15s; }
-        .semilla .brote { stroke: var(--bosque); stroke-width: 1.6; }
-        .semilla .hoja { fill: color-mix(in srgb, var(--bosque) 14%, transparent); }
-        .semilla .raiz { stroke: var(--oro-raya); stroke-width: 1.4; transition-delay: .15s; }
-        .camino.brota .semilla .brote, .camino.brota .semilla .raiz { stroke-dashoffset: 0; opacity: 1; }
-        .paso { position: relative; display: grid; grid-template-columns: 56px minmax(0, 1fr); gap: 16px; padding: 0 0 34px; }
-        .paso .n { position: relative; z-index: 2; display: grid; place-items: center; width: 56px; height: 56px; border-radius: 50%; background: var(--fondo); border: 1.5px solid var(--oro-raya); font: 600 24px/1 var(--tit); color: var(--oro); transition: background .2s, border-color .2s, color .2s; }
-        .paso .n.hecho { border-color: var(--bosque); color: var(--bosque); }
-        .paso h3 { font-size: 22px; margin: 12px 0 6px; }
-        .paso p { font-size: 16.5px; color: var(--suave); }
-        @media (prefers-reduced-motion: reduce) { .semilla .brote, .semilla .raiz, .paso .n { transition: none; } }
-        .equipo p { color: var(--suave); }
-        /* 01 · La semillita de fieltro pregunta (originales en Raiz-Videos/broll/semilla-fieltro); al elegir una frase echa raíces y se abre solo lo suyo */
-        .pregunta { display: grid; grid-template-columns: 136px minmax(0, 1fr); gap: 18px; align-items: center; margin-bottom: 20px; }
-        .semillita { display: grid; }
-        .semillita img { grid-area: 1 / 1; display: block; width: 100%; height: auto; transition: opacity .35s; }
-        .semillita img + img, #guias:has(details[open]) .semillita img:first-child { opacity: 0; }
-        #guias:has(details[open]) .semillita img + img { opacity: 1; }
-        .pregunta .sub { margin-bottom: 0; }
-        @media (prefers-reduced-motion: no-preference) { #guias:has(details[open]) .semillita { animation: saltito .45s ease-out; } @keyframes saltito { 40% { transform: translateY(-9px); } } }
-        details.momento { display: block; padding: 0; }
-        .momento summary { display: grid; grid-template-columns: 38px minmax(0, 1fr) 20px; gap: 16px; align-items: center; min-height: 64px; padding: 12px 0; cursor: pointer; list-style: none; font: 600 20px/1.25 var(--tit); color: var(--bosque); }
-        .momento summary::-webkit-details-marker { display: none; }
-        .momento summary::after { content: "+"; font: 400 26px/1 var(--txt); text-align: center; }
-        .momento[open] summary::after { content: "−"; }
-        .momento summary:hover span { text-decoration: underline; text-decoration-thickness: 1.5px; text-underline-offset: 5px; }
-        .momento summary:focus-visible { outline: 2px solid var(--bosque); outline-offset: 2px; }
-        .momento .resp { margin: 0 0 18px 54px; padding: 14px 16px 10px; background: var(--blanco); border: 2px solid var(--bosque); border-radius: 4px; }
-        .momento .resp p { margin: 0 0 6px; }
-        @media (max-width: 480px) { .pregunta { grid-template-columns: 100px minmax(0, 1fr); gap: 12px; } .momento .resp { margin-left: 0; } }
-        .equipo p + p { margin-top: 12px; }
-
-        @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } .flota { transition: none; } }
     </style>
+    <link rel="stylesheet" href="/portada.css">
     <script data-goatcounter="https://raizextranjeria.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
     <script src="/wa-clics.js" defer></script>
 </head>
@@ -205,15 +129,16 @@
     <!-- /CABECERA-COMUN -->
 
     <main>
-        <section id="inicio" class="hero">
+        <section id="inicio" class="cielo">
+            <img class="nube n1" src="/fieltro/nube1.webp" alt="" width="560" height="354" aria-hidden="true"><img class="nube n2" src="/fieltro/nube2.webp" alt="" width="560" height="365" aria-hidden="true" loading="lazy"><img class="nube n3" src="/fieltro/nube2.webp" alt="" width="560" height="365" aria-hidden="true" loading="lazy">
             <div class="in">
                 <div id="ask-saludo">
-                    <span class="kicker">Extranjería en España</span>
                     <h1>Llevamos tu trámite de extranjería de principio a fin.</h1>
-                    <p class="lead">Escríbenos y te ayudamos a ver por dónde empezar. <b>La primera orientación es gratis.</b></p>
+                    <p class="lead">Escríbenos y te ayudamos a ver por dónde empezar. La primera orientación es gratis.</p>
                     <a class="btn-wa" id="cta" data-wa="inicio" href="https://wa.me/34665112314?text=Hola%2C%20tengo%20una%20duda%20de%20extranjer%C3%ADa%20%28WEB%29" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#wa"/></svg>Escríbenos por WhatsApp</a>
-                    <p class="o-asistente">O pregúntale a nuestro asistente virtual <span>(gratis, al momento)</span>:</p>
                 </div>
+                <div class="chat">
+                    <p class="o-asistente">O pregúntale a nuestro asistente virtual, gratis y al momento</p>
                     <div id="ask-conv" class="conv-web" aria-live="polite" hidden></div>
 
                     <div id="ask-tope" class="cta-web alta-web" hidden>
@@ -241,29 +166,26 @@
                     </form>
                     <p class="mini" id="ask-pie">Asistente virtual con inteligencia artificial. Orientación informativa: no sustituye a un abogado.</p>
                     <p class="mini priv">Guardamos tus preguntas para mejorar el servicio y este navegador recuerda tu conversación para que puedas seguirla. No escribas tu DNI ni datos de salud. <a href="politica-privacidad.html">Política de privacidad</a>.</p>
-                <ul class="hechos">
-                    <li><b>Precio cerrado</b> antes de empezar, con IVA incluido.</li>
-                    <li><b>Presentación telemática</b> y seguimiento hasta la resolución.</li>
-                    <li><b>De lunes a viernes</b>, de 14:00 a 20:00 (hora de España; en Colombia, de 8:00 a 14:00).</li>
-                </ul>
+                </div>
+            </div>
+            <!-- La semillita pregunta desde su prado: saluda, parpadea y echa raíces al elegir una frase (script de abajo) -->
+            <div class="prado" id="guias">
+                <div class="in pregunta">
+                    <h2>Hola, ¿me cuentas en qué momento estás?</h2>
+                    <p>Toca la frase que más se parezca a tu caso y te enseño las guías que te pueden ayudar.</p>
+                </div>
+                <img class="campo" src="/fieltro/prado.webp" alt="" width="2400" height="640" aria-hidden="true">
+                <div class="ella" id="ella" data-pose="quieta" aria-hidden="true"><i class="sombra"></i><div class="cuerpo-s"><img class="p quieta" src="/fieltro/semilla-quieta.webp" alt="" width="520" height="675"><img class="p saluda1" src="/fieltro/semilla-saluda1.webp" alt="" width="520" height="675"><img class="p saluda2" src="/fieltro/semilla-saluda2.webp" alt="" width="520" height="675"><img class="p parpadea" src="/fieltro/semilla-parpadea.webp" alt="" width="520" height="675"><img class="p raices" src="/fieltro/semilla-raices.webp" alt="" width="232" height="472"></div></div>
             </div>
         </section>
 
-        <section id="guias" class="sec">
+        <section class="sec lista" aria-label="Tu situación">
             <div class="in">
-                <div class="num"><span>01</span><span>Tu situación</span></div>
-                <a class="ahora" id="servicios" href="/arraigo-extraordinario/"><b>¿Tienes el arraigo extraordinario de 2026?</b><span>Calcula cuándo presentar y mira si puedes hacerlo tú</span></a>
-                <div class="pregunta">
-                    <div class="semillita" aria-hidden="true"><img src="/semilla-hola.webp" alt="" width="400" height="692" decoding="async"><img src="/semilla-raices.webp" alt="" width="400" height="692" decoding="async"></div>
-                    <div>
-                        <h2>Hola, ¿me cuentas en qué momento estás?</h2>
-                        <p class="sub">Toca la frase que más se parezca a tu caso y te enseño las guías que te pueden ayudar.</p>
-                    </div>
-                </div>
+                <a class="ahora" id="servicios" href="/arraigo-extraordinario/"><img class="fi" src="/fieltro/calendario.webp" alt="" width="220" height="220" loading="lazy" decoding="async"><span><b>¿Tienes el arraigo extraordinario de 2026?</b><u>Calcula cuándo presentar y mira si puedes hacerlo tú</u></span></a>
                 <!-- GUIAS-PORTADA: la escribe Herramientas-Internas/generar_guias.py desde GRUPOS; cámbiala allí -->
                 <div class="momentos">
                     <details class="momento" name="momento">
-                        <summary><svg class="ico" aria-hidden="true"><use href="/iconos.svg#i-arraigo"/></svg><span>Vivo en España y aún no tengo papeles</span></summary>
+                        <summary><img class="fi" src="/fieltro/arraigo.webp" alt="" width="220" height="220" loading="lazy" decoding="async"><span>Vivo en España y aún no tengo papeles</span></summary>
                         <div class="resp">
                             <p>Gracias por contármelo. Hay varios arraigos, y estas guías te explican qué pide cada uno.</p>
                             <ul>
@@ -275,7 +197,7 @@
                         </div>
                     </details>
                     <details class="momento" name="momento">
-                        <summary><svg class="ico" aria-hidden="true"><use href="/iconos.svg#i-familia"/></svg><span>Quiero tener conmigo a mi familia</span></summary>
+                        <summary><img class="fi" src="/fieltro/familia.webp" alt="" width="220" height="220" loading="lazy" decoding="async"><span>Quiero tener conmigo a mi familia</span></summary>
                         <div class="resp">
                             <p>Qué bonito motivo. El camino cambia según quién sea tu familiar y qué papeles tengas tú.</p>
                             <ul>
@@ -287,7 +209,7 @@
                         </div>
                     </details>
                     <details class="momento" name="momento">
-                        <summary><svg class="ico" aria-hidden="true"><use href="/iconos.svg#i-trabajo"/></svg><span>Vengo a trabajar o a estudiar</span></summary>
+                        <summary><img class="fi" src="/fieltro/trabajo.webp" alt="" width="220" height="220" loading="lazy" decoding="async"><span>Vengo a trabajar o a estudiar</span></summary>
                         <div class="resp">
                             <p>¡Mucho ánimo con el plan! Elige la guía que más se parezca a lo tuyo.</p>
                             <ul>
@@ -299,7 +221,7 @@
                         </div>
                     </details>
                     <details class="momento" name="momento">
-                        <summary><svg class="ico" aria-hidden="true"><use href="/iconos.svg#i-tarjeta"/></svg><span>Ya tengo papeles: renovar o dar el siguiente paso</span></summary>
+                        <summary><img class="fi" src="/fieltro/tarjeta.webp" alt="" width="220" height="220" loading="lazy" decoding="async"><span>Ya tengo papeles: renovar o dar el siguiente paso</span></summary>
                         <div class="resp">
                             <p>Muy bien. Mira la fecha de tu tarjeta y empieza con tiempo.</p>
                             <ul>
@@ -310,7 +232,7 @@
                         </div>
                     </details>
                     <details class="momento" name="momento">
-                        <summary><svg class="ico" aria-hidden="true"><use href="/iconos.svg#i-recurso"/></svg><span>Me han denegado la solicitud</span></summary>
+                        <summary><img class="fi" src="/fieltro/recurso.webp" alt="" width="220" height="220" loading="lazy" decoding="async"><span>Me han denegado la solicitud</span></summary>
                         <div class="resp">
                             <p>Lo siento. Mira hoy la fecha de la notificación: el plazo para recurrir es corto.</p>
                             <ul>
@@ -319,7 +241,7 @@
                         </div>
                     </details>
                     <details class="momento" name="momento">
-                        <summary><svg class="ico" aria-hidden="true"><use href="/iconos.svg#i-revision"/></svg><span>No lo tengo claro</span></summary>
+                        <summary><img class="fi" src="/fieltro/revision.webp" alt="" width="220" height="220" loading="lazy" decoding="async"><span>No lo tengo claro</span></summary>
                         <div class="resp">
                             <p>No pasa nada, para eso estamos. Cuéntanoslo con tus palabras y te ayudamos a ver por dónde empezar. Es gratis.</p>
                             <ul>
@@ -330,20 +252,24 @@
                     </details>
                 </div>
                 <!-- /GUIAS-PORTADA -->
-                <a class="enlace" href="/guias/">Ver cada guía con su resumen →</a>
+                <a class="enlace" href="/guias/">Ver cada guía con su resumen</a>
+                <ul class="hechos">
+                    <li><b>Precio cerrado</b> antes de empezar, con IVA incluido.</li>
+                    <li><b>Presentación telemática</b> y seguimiento hasta la resolución.</li>
+                    <li><b>De lunes a viernes</b>, de 14:00 a 20:00 (hora de España; en Colombia, de 8:00 a 14:00).</li>
+                </ul>
             </div>
         </section>
 
         <!-- Precios (ESTRATEGIA_VIGENTE.md §3). Si cambian los precios o lo que es gratis, cámbialos aquí también. -->
-        <section id="precios" class="sec tinte">
+        <section id="precios" class="sec lana">
             <div class="in">
-                <div class="num"><span>02</span><span>Precios</span></div>
                 <h2>Empieza gratis. Paga solo si lo necesitas.</h2>
                 <p class="sub">Sabes lo que cuesta antes de dar cada paso.</p>
                 <div class="precios">
-                    <div class="precio gratis"><div class="cifra"><svg class="ico" aria-hidden="true"><use href="/iconos.svg#i-orientacion"/></svg>Gratis</div><div><h3>Orientación y Tu espacio</h3><p>Una llamada de WhatsApp para ver por dónde empezar, guías de cada trámite y, con tu cuenta gratis, el asistente sin límite de preguntas y tus documentos guardados.</p></div></div>
-                    <div class="precio"><div class="cifra"><svg class="ico" aria-hidden="true"><use href="/iconos.svg#i-revision"/></svg>29 €</div><div><h3>Asesoría integral</h3><p>La lista de documentos de tu trámite, la revisión de un asesor y el camino a seguir. Se descuenta si contratas el trámite en los 30 días siguientes.</p></div></div>
-                    <div class="precio"><div class="cifra"><svg class="ico" aria-hidden="true"><use href="/iconos.svg#i-expediente"/></svg><small>desde</small>190 €</div><div><h3>Trámite completo</h3><p>Preparamos y presentamos tu expediente, respondemos a los requerimientos y lo seguimos hasta la resolución.</p></div></div>
+                    <div class="precio gratis"><div class="cifra"><img class="fi" src="/fieltro/orientacion.webp" alt="" width="220" height="220" loading="lazy" decoding="async">Gratis</div><div><h3>Orientación y Tu espacio</h3><p>Una llamada de WhatsApp para ver por dónde empezar, guías de cada trámite y, con tu cuenta gratis, el asistente sin límite de preguntas y tus documentos guardados.</p></div></div>
+                    <div class="precio"><div class="cifra"><img class="fi" src="/fieltro/asesoria.webp" alt="" width="220" height="220" loading="lazy" decoding="async">29 €</div><div><h3>Asesoría integral</h3><p>La lista de documentos de tu trámite, la revisión de un asesor y el camino a seguir. Se descuenta si contratas el trámite en los 30 días siguientes.</p></div></div>
+                    <div class="precio"><div class="cifra"><img class="fi" src="/fieltro/expediente.webp" alt="" width="220" height="220" loading="lazy" decoding="async"><small>desde</small>190 €</div><div><h3>Trámite completo</h3><p>Preparamos y presentamos tu expediente, respondemos a los requerimientos y lo seguimos hasta la resolución.</p></div></div>
                 </div>
                 <p class="nota">IVA incluido. Las tasas oficiales se pagan aparte. 190&nbsp;€ en arraigos, nacionalidad, renovaciones y modificaciones, y larga duración; 270&nbsp;€ en reagrupación familiar, familiares de español, trabajo y estudios. <a href="https://app.raizextranjeria.es/planes">Todo lo que incluye cada opción</a>.</p>
             </div>
@@ -351,32 +277,17 @@
 
         <section id="como-funciona" class="sec">
             <div class="in">
-                <div class="num"><span>03</span><span>Cómo trabajamos</span></div>
                 <h2>Tres pasos</h2>
-                <div class="camino" id="camino">
-                    <span class="camino-linea" aria-hidden="true"></span>
-                    <span class="camino-hecho" aria-hidden="true"></span>
-                    <span class="tierra" aria-hidden="true"></span>
-                    <svg class="semilla" viewBox="0 0 56 80" aria-hidden="true">
-                        <path class="raiz" pathLength="1" d="M28 49c-1 9 0 17 2 27"/>
-                        <path class="raiz" pathLength="1" d="M27 52c-6 3-10 9-12 16"/>
-                        <path class="raiz" pathLength="1" d="M29 53c6 2 10 7 12 14"/>
-                        <path class="brote" pathLength="1" d="M28 31c0-6 1-11 3-15"/>
-                        <path class="brote hoja" pathLength="1" d="M31 17c-6-4-13-2-15 4 6 3 12 1 15-4z"/>
-                        <path class="brote hoja" pathLength="1" d="M30 21c5-5 12-6 15-1-5 4-11 4-15 1z"/>
-                        <path class="cuerpo" d="M28 30c6 3 8 12 0 20-8-8-6-17 0-20z"/>
-                        <path class="veta" d="M28 33v14"/>
-                    </svg>
-                    <div class="paso"><span class="n">1</span><div><h3>Nos escribes</h3><p>Te llamamos por WhatsApp y te ayudamos a ver por dónde empezar.</p></div></div>
-                    <div class="paso"><span class="n">2</span><div><h3>Revisamos tus documentos</h3><p>Con la Asesoría integral sabes qué camino tomar y qué te falta.</p></div></div>
-                    <div class="paso"><span class="n">3</span><div><h3>Presentamos tu trámite</h3><p>Por vía telemática. Ves cada novedad en Tu espacio.</p></div></div>
-                </div>
+                <ol class="pasos">
+                    <li><img src="/fieltro/semilla-viento.webp" alt="" width="303" height="408" loading="lazy" decoding="async"><div><h3>1. Nos escribes</h3><p>Te llamamos por WhatsApp y te ayudamos a ver por dónde empezar.</p></div></li>
+                    <li><img src="/fieltro/semilla-trabaja.webp" alt="" width="281" height="384" loading="lazy" decoding="async"><div><h3>2. Revisamos tus documentos</h3><p>Con la Asesoría integral sabes qué camino tomar y qué te falta.</p></div></li>
+                    <li><img src="/fieltro/semilla-arbol.webp" alt="" width="375" height="491" loading="lazy" decoding="async"><div><h3>3. Presentamos tu trámite</h3><p>Por vía telemática. Ves cada novedad en Tu espacio.</p></div></li>
+                </ol>
             </div>
         </section>
 
-        <section class="sec equipo">
+        <section class="sec lana equipo">
             <div class="in">
-                <div class="num"><span>04</span><span>Quién te atiende</span></div>
                 <h2>Personas, no formularios</h2>
                 <p>Alejandra y Sebastián contestan tu WhatsApp y llevan tu expediente de principio a fin.</p>
                 <p>Raíz es una agencia de representación administrativa: preparamos y presentamos tu solicitud ante la Administración en tu nombre.</p>
@@ -413,33 +324,22 @@
             io.observe(document.getElementById('inicio')); io.observe(document.getElementById('cta2'));
         })();
 
-        // 03 · La semilla baja por el camino al ritmo de la lectura y echa raíces al final.
+        // La semilla se mueve a pasitos, como en stop motion: saluda al aparecer, parpadea de vez en cuando
+        // y, al tocar una frase, da un salto y echa raíces. Con «reducir movimiento» se queda quieta.
         (function () {
-            var c = document.getElementById('camino'); if (!c) return;
-            var sem = c.querySelector('.semilla'), lin = c.querySelector('.camino-linea'), hecho = c.querySelector('.camino-hecho'), tierra = c.querySelector('.tierra');
-            var nums = [].slice.call(c.querySelectorAll('.paso .n'));
-            var quieto = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
-            var ini = 0, fin = 0, centros = [], pend = false;
-            function medir() {
-                var r = c.getBoundingClientRect();
-                centros = nums.map(function (n) { var b = n.getBoundingClientRect(); return b.top - r.top + b.height / 2; });
-                ini = 14; fin = c.offsetHeight - 58;
-                lin.style.top = hecho.style.top = ini + 'px'; lin.style.height = (fin - ini) + 'px';
-                tierra.style.top = (fin + 10) + 'px';
-                pintar();
-            }
-            function pintar() {
-                pend = false;
-                var y = quieto ? fin : Math.min(fin, Math.max(ini, innerHeight * 0.55 - c.getBoundingClientRect().top));
-                sem.style.transform = 'translateY(' + (y - 40) + 'px)';
-                hecho.style.height = (y - ini) + 'px';
-                nums.forEach(function (n, i) { n.classList.toggle('hecho', y >= centros[i]); });
-                c.classList.toggle('brota', y >= fin - 1);
-            }
-            addEventListener('scroll', function () { if (!pend) { pend = true; requestAnimationFrame(pintar); } }, { passive: true });
-            addEventListener('resize', medir);
-            if (document.fonts && document.fonts.ready) document.fonts.ready.then(medir);
-            medir();
+          var ella = document.getElementById('ella'), quieto = matchMedia('(prefers-reduced-motion: reduce)').matches, cola = [], abierta = false;
+          function pose(n) { ella.dataset.pose = n; }
+          function luego(f, ms) { cola.push(setTimeout(f, ms)); }
+          function para() { cola.forEach(clearTimeout); cola = []; }
+          function saluda() { para(); for (var i = 0; i < 6; i++) luego(pose.bind(null, i % 2 ? 'saluda2' : 'saluda1'), i * 190); luego(function () { pose('quieta'); parpadea(); }, 1250); }
+          function parpadea() { luego(function () { pose('parpadea'); luego(function () { pose('quieta'); parpadea(); }, 160); }, 2600 + Math.random() * 2200); }
+          pose('quieta');
+          if (!quieto) new IntersectionObserver(function (e) { if (e[0].isIntersecting) { if (!abierta) saluda(); } else para(); }, { threshold: .6 }).observe(ella);
+          var ds = document.querySelectorAll('details.momento');
+          ds.forEach(function (d) { d.addEventListener('toggle', function () {
+            var hay = !!document.querySelector('details.momento[open]'); if (hay === abierta && !d.open) return; abierta = hay;
+            if (hay) { para(); pose('raices'); ella.classList.remove('salta'); void ella.offsetWidth; ella.classList.add('salta'); } else { pose('quieta'); if (!quieto) parpadea(); }
+          }); });
         })();
 
         // Enlaces antiguos #article-N: llevan a su guía.
