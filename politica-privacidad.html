@@ -14,87 +14,19 @@
     <meta property="og:url" content="https://raizextranjeria.es/politica-privacidad.html">
     <meta property="og:image" content="https://raizextranjeria.es/og-image.png">
 
-    <link rel="preload" href="/fuentes/fraunces.woff2" as="font" type="font/woff2" crossorigin>
-    <link rel="preload" href="/fuentes/inter.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="/fuentes/besley.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="/fuentes/atkinson.woff2" as="font" type="font/woff2" crossorigin>
 
-    <style>
-        :root {
-            --forest: #1C3B30;
-            --forest-light: #2F5C4C;
-            --gold: #B8874B;
-            --gold-light: #D9AE72;
-            --sand: #FAF8F3;
-            --sand-dark: #f3efe6;
-            --ink: #1B1916;
-            --ink-soft: #5C554B;
-            --rule: #C7B78E;
-            --font-display: 'Fraunces', Georgia, serif;
-            --font-sans: 'Inter', system-ui, -apple-system, sans-serif;
-            --font-utility: 'Special Elite', 'Space Mono', monospace;
-        }
-        body {
-            font-family: var(--font-sans);
-            color: var(--ink);
-            background-color: var(--sand);
-        }
-        h1, h2, .font-serif-editorial {
-            font-family: var(--font-display);
-        }
-        .font-stamp {
-            font-family: var(--font-utility);
-        }
-        .policy-content h2 {
-            color: var(--forest);
-            font-weight: 700;
-            font-size: 1.35rem;
-            margin-top: 2.5rem;
-            margin-bottom: 0.75rem;
-        }
-        .policy-content h3 {
-            color: var(--forest);
-            font-weight: 600;
-            font-size: 1.05rem;
-            margin-top: 1.5rem;
-            margin-bottom: 0.5rem;
-        }
-        .policy-content p, .policy-content li {
-            color: var(--ink-soft);
-            line-height: 1.7;
-            font-size: 0.925rem;
-        }
-        .policy-content ul {
-            list-style: disc;
-            padding-left: 1.25rem;
-            margin-bottom: 1rem;
-        }
-        .policy-content li {
-            margin-bottom: 0.4rem;
-        }
-        .policy-content p {
-            margin-bottom: 1rem;
-        }
-        .policy-content a {
-            color: var(--forest);
-            font-weight: 600;
-            text-decoration: underline;
-        }
-        .placeholder {
-            background-color: var(--gold-light);
-            color: var(--forest);
-            padding: 0 4px;
-            border-radius: 3px;
-            font-weight: 600;
-        }
-    </style>
     <link rel="stylesheet" href="/comun.css">
-    <link rel="stylesheet" href="/estilos.css"> <!-- Tailwind ya preparado (generar_guias.py); va el último, como iba el de cdn.tailwindcss.com -->
+    <link rel="stylesheet" href="/portada.css">
+    <link rel="stylesheet" href="/guia.css">
     <script data-goatcounter="https://raizextranjeria.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
     <script src="/wa-clics.js" defer></script>
     <link rel="icon" href="/favicon.ico" sizes="any">
     <link rel="icon" href="/favicon.svg" type="image/svg+xml">
     <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 </head>
-<body class="flex flex-col min-h-screen">
+<body>
 
     <!-- CABECERA-COMUN: la escribe Herramientas-Internas/generar_guias.py; cámbiala allí, no aquí -->
     <header class="cab">
@@ -107,22 +39,19 @@
     </header>
     <!-- /CABECERA-COMUN -->
 
-    <main class="flex-1">
-        <section class="py-16 bg-white border-b border-[#C7B78E]">
-            <div class="max-w-3xl mx-auto px-6">
-                <span class="font-stamp text-xs text-[#8F6630] uppercase tracking-[0.2em] block mb-2">Legal</span>
-                <h1 class="font-serif-editorial text-3xl md:text-4xl text-[#1C3B30] font-bold">Política de Privacidad y Protección de Datos Personales</h1>
-                <p class="text-sm text-[#4A4032] mt-3">Última actualización: 22 de diciembre de 2026</p>
-            </div>
-        </section>
+    <main class="guia">
+        <header class="g-cielo"><div class="g-in">
+            <h1>Política de Privacidad y Protección de Datos Personales</h1>
+            <p class="g-fecha">Última actualización: 22 de diciembre de 2026</p>
+        </div></header>
 
-        <section class="py-12 bg-[#fbfaf7]">
-            <div class="max-w-3xl mx-auto px-6 policy-content">
+        <section class="g-lee">
+            <div class="g-in cuerpo legal-t">
 
                 <p>De conformidad con el Reglamento (UE) 2016/679 del Parlamento Europeo y del Consejo, de 27 de abril de 2016 (RGPD), y la Ley Orgánica 3/2018, de 5 de diciembre, de Protección de Datos Personales y garantía de los derechos digitales (LOPDGDD), se informa a los usuarios del sitio web <strong>raizextranjeria.es</strong> (en adelante, "el sitio web") de la política de tratamiento de datos personales aplicada por el Responsable del Tratamiento identificado a continuación.</p>
 
                 <details class="indice-guia" id="indice-guia">
-                    <summary>Índice <span>· 10 apartados</span></summary>
+                    <summary>Índice <span>10 apartados</span></summary>
                     <ol>
                         <li><a href="#apartado-1">Identidad del Responsable del Tratamiento</a></li>
                         <li><a href="#apartado-2">Marco legal de la actividad</a></li>

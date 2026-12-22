@@ -2,7 +2,7 @@
 <html lang="es">
 <head>
     <meta charset="UTF-8">
-    <meta name="color-scheme" content="light dark">
+    <meta name="color-scheme" content="light">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Arraigo social 2026: requisitos y documentación | Raíz</title>
     <meta name="description" content="Los 2 años de permanencia, las dos vías (vínculo familiar o informe de integración), medios de vida, documentación y errores que tumban el expediente.">
@@ -18,48 +18,18 @@
     <meta property="og:url" content="https://raizextranjeria.es/guias/arraigo-social-guia-2026.html">
     <meta property="og:image" content="https://raizextranjeria.es/og-image.png">
     <meta name="twitter:card" content="summary_large_image">
-    <link rel="preload" href="/fuentes/fraunces.woff2" as="font" type="font/woff2" crossorigin>
-    <link rel="preload" href="/fuentes/inter.woff2" as="font" type="font/woff2" crossorigin>
-    <meta name="theme-color" content="#1C3B30">
-    <style>
-        :root { --forest:#1C3B30; --forest-light:#2B5A47; --gold:#B8874B; --gold-texto:#8F6630; --sand:#FAF8F3; --tinte:#ECEEE4; --ink:#1B1916; --ink-soft:#5C554B; --rule:#D9D2C3; --surface:#fff; }
-        body { font-family:'Inter',system-ui,sans-serif; font-size:17px; color:var(--ink); background:var(--sand); -webkit-font-smoothing:antialiased; }
-        h1,h2,h3,h4 { font-family:'Fraunces',Georgia,serif; font-weight:600; letter-spacing:-.015em; text-wrap:balance; }
-        :focus-visible { outline:3px solid var(--gold); outline-offset:3px; }
-        /* Guías con el diseño de la portada (21-12-2026): rayas finas, sin recuadros ni esquinas redondas */
-        .volver { display:inline-flex; align-items:center; min-height:44px; font-weight:600; font-size:15px; color:var(--forest); text-decoration:underline; text-underline-offset:4px; }
-        .meta { display:flex; flex-wrap:wrap; gap:.2rem 1.2rem; margin-top:1.4rem; font-size:13px; letter-spacing:.14em; text-transform:uppercase; color:var(--gold-texto); }
-        .guia h1 { font-size:clamp(34px, 8.5vw, 52px); line-height:1.08; color:var(--forest); margin-top:.7rem; }
-        .guia .raya { height:1px; background:var(--ink); margin:1.8rem 0; }
-        .cuerpo p { line-height:1.75; }
-        .cuerpo ul { list-style:disc; padding-left:1.4rem; }
-        .cuerpo a { color:var(--forest); text-decoration:underline; text-underline-offset:3px; }
-        .cuerpo h2 { font-size:1.5rem; line-height:1.2; color:var(--forest); margin-top:2.2rem; }
-        .cuerpo ul.lista-guia { list-style:none; padding:0; border-top:1px solid var(--rule); }
-        .cuerpo ul.lista-guia li { position:relative; padding:.6rem 0 .6rem 1.6rem; border-bottom:1px solid var(--rule); line-height:1.6; }
-        .cuerpo ul.lista-guia li::before { content:""; position:absolute; left:.1rem; top:1.15rem; width:.7rem; height:1px; background:var(--gold); }
-        .cuerpo h2[id] { scroll-margin-top:84px; }
-        .cta-guia { margin-top:3rem; padding:1.4rem 1.3rem 1.5rem; background:var(--tinte); border-top:2px solid var(--forest); }
-        .cta-guia h2 { font-size:1.6rem; color:var(--forest); }
-        .cta-guia p { margin-top:.5rem; color:var(--ink-soft); }
-        .cta-guia .btn-wa { margin-top:1.2rem; }
-        .enlace-sec { display:inline-flex; align-items:center; min-height:44px; margin-top:.6rem; color:var(--forest); font-weight:600; font-size:16px; text-decoration:underline; text-underline-offset:4px; }
-        .filas-guia { list-style:none; margin:1rem 0 0; padding:0; border-top:1px solid var(--rule); }
-        .filas-guia a { display:flex; align-items:center; gap:14px; padding:16px 0; border-bottom:1px solid var(--rule); text-decoration:none; color:inherit; }
-        .filas-guia a:hover b { text-decoration:underline; text-decoration-color:var(--gold); text-underline-offset:4px; }
-        .filas-guia .etiqueta { display:block; font-size:12.5px; letter-spacing:.14em; text-transform:uppercase; color:var(--gold-texto); }
-        .filas-guia b { display:block; margin-top:4px; font:600 20px/1.25 'Fraunces',Georgia,serif; letter-spacing:-.01em; color:var(--ink); }
-        .filas-guia small { display:block; margin-top:5px; font-size:15px; line-height:1.5; color:var(--ink-soft); }
-        .filas-guia i { margin-left:auto; font-style:normal; font-size:22px; color:var(--gold); flex:none; }
-        .grupo-guias h2 { font-size:clamp(24px, 6vw, 30px); line-height:1.15; color:var(--forest); margin-top:2.6rem; }
-        .aviso-guia { margin-top:2rem; font-size:14.5px; line-height:1.6; color:var(--ink-soft); }
-    </style>
+    <link rel="preload" href="/fuentes/besley.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="/fuentes/atkinson.woff2" as="font" type="font/woff2" crossorigin>
+    <meta name="theme-color" content="#D6E5E2">
     <link rel="stylesheet" href="/comun.css">
-    <link rel="stylesheet" href="/estilos.css">
+    <link rel="stylesheet" href="/portada.css">
+    <link rel="stylesheet" href="/guia.css">
     <script data-goatcounter="https://raizextranjeria.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
     <script src="/wa-clics.js" defer></script>
+    <link rel="stylesheet" href="/semilla/semilla.css">
+    <script src="/semilla/semilla.js" defer></script>
 </head>
-<body class="flex flex-col min-h-screen">
+<body>
     <!-- CABECERA-COMUN: la escribe Herramientas-Internas/generar_guias.py; cámbiala allí, no aquí -->
     <header class="cab">
         <div class="in">
@@ -71,14 +41,16 @@
     </header>
     <!-- /CABECERA-COMUN -->
 
-    <main class="flex-grow">
-        <article class="guia max-w-3xl mx-auto px-5 py-8 md:py-14">
-            <a href="/guias/" class="volver">← Todas las guías</a>
-            <div class="meta etiqueta"><svg class="ico" aria-hidden="true"><use href="/iconos.svg#i-arraigo"/></svg><span>Arraigo Social</span><span>3 SEP 2026</span></div>
-            <h1>Arraigo Social en 2026: guía completa de requisitos y procedimiento</h1>
-            <div class="raya"></div>
+    <main>
+        <article class="guia">
+            <header class="g-cielo"><div class="g-in">
+                <a href="/guias/" class="volver">Todas las guías</a>
+                <h1>Arraigo Social en 2026: guía completa de requisitos y procedimiento</h1>
+                <p class="g-fecha">3 de septiembre de 2026</p>
+            </div></header>
+            <div class="g-lee"><div class="g-in">
             <details class="indice-guia" id="indice-guia">
-                <summary>En esta guía <span>· 7 apartados</span></summary>
+                <summary>En esta guía <span>7 apartados</span></summary>
                 <ol>
                     <li><a href="#los-dos-anos-de-permanencia-continuada">Los dos años de permanencia continuada</a></li>
                     <li><a href="#las-dos-vias-vinculo-familiar-o-informe-de-integracion-socia">Las dos vías: vínculo familiar o Informe de Integración Social</a></li>
@@ -90,37 +62,38 @@
                 </ol>
             </details>
             <script>if (matchMedia('(min-width: 768px)').matches) document.getElementById('indice-guia').open = true;</script>
-            <div class="cuerpo text-[#1B1916] space-y-4">
-<p class="font-bold">El Arraigo Social es la vía de regularización pensada para quien ya lleva tiempo viviendo en España de forma irregular y ha echado raíces aquí. Concede una autorización de residencia y trabajo de un año, renovable, y abre el camino a la residencia de larga duración y a la nacionalidad.</p>
+            <div class="cuerpo">
+<p>El Arraigo Social es la vía de regularización pensada para quien ya lleva tiempo viviendo en España de forma irregular y ha echado raíces aquí. Concede una autorización de residencia y trabajo de un año, renovable, y abre el camino a la residencia de larga duración y a la nacionalidad.</p>
 <p>Está regulado en los artículos 124 a 127 del Reglamento de Extranjería (Real Decreto 1155/2024), en vigor desde mayo de 2025. Conviene aclarar de entrada una duda muy habitual: solicitar el arraigo cumpliendo los requisitos no desencadena una orden de expulsión. La gran mayoría de las denegaciones se deben a errores del expediente, no al hecho de "hacerse visible" ante la Administración.</p>
-<h2 id="los-dos-anos-de-permanencia-continuada" class="font-bold text-[#1C3B30] mt-4">Los dos años de permanencia continuada</h2>
+<h2 id="los-dos-anos-de-permanencia-continuada"><img src="/fieltro/calendario.webp" alt="" width="190" height="190" loading="lazy" decoding="async"><span>Los dos años de permanencia continuada</span></h2>
 <p>El primer requisito es acreditar <strong>2 años de permanencia continuada</strong> en España (no 3, como exigía el reglamento anterior). "Continuada" no significa no haber salido nunca: las salidas de España no pueden sumar más de 90 días en esos dos años (Instrucciones SEM 1/2025). La prueba principal es el <strong>certificado de empadronamiento histórico</strong>, y se refuerza con todo documento que lleve tu nombre y una fecha: tarjeta sanitaria, informes médicos, matrículas, cursos, recibos. Un vacío de padrón en medio de esos dos años es el problema más frecuente de este trámite, por eso conviene empadronarse desde el primer día y en cada domicilio.</p>
-<h2 id="las-dos-vias-vinculo-familiar-o-informe-de-integracion-socia" class="font-bold text-[#1C3B30] mt-4">Las dos vías: vínculo familiar o Informe de Integración Social</h2>
+<h2 id="las-dos-vias-vinculo-familiar-o-informe-de-integracion-socia"><img src="/fieltro/familia.webp" alt="" width="190" height="190" loading="lazy" decoding="async"><span>Las dos vías: vínculo familiar o Informe de Integración Social</span></h2>
 <p>Además de la permanencia y los medios de vida, hay que acreditar una de estas dos cosas. La <strong>primera vía</strong> es el vínculo familiar: si tienes cónyuge, pareja registrada o un familiar directo de primer grado en línea directa que sea extranjero con residencia legal en España, ese vínculo te exime del informe. Debe ser un familiar extranjero con residencia legal; el vínculo con un ciudadano español corresponde a otra vía distinta.</p>
 <p>La <strong>segunda vía</strong>, la que utiliza la mayoría, es el <strong>Informe de Integración Social</strong>, que emite la comunidad autónoma donde resides. En Galicia esta competencia está delegada en los servicios sociales del ayuntamiento. El informe valora el tiempo de permanencia, la vivienda, el conocimiento del idioma (castellano y también gallego en Galicia), la inserción en redes sociales del entorno, la participación en programas de integración y los medios de vida. Desde la reforma de 2026, la Administración dispone de un mes para emitirlo; si transcurre ese plazo sin informe, puedes acreditar la integración por cualquier otro medio de prueba admisible y presentar igualmente el arraigo.</p>
-<h2 id="los-medios-de-vida" class="font-bold text-[#1C3B30] mt-4">Los medios de vida</h2>
+<h2 id="los-medios-de-vida"><img src="/fieltro/trabajo.webp" alt="" width="190" height="190" loading="lazy" decoding="async"><span>Los medios de vida</span></h2>
 <p>Hay que demostrar medios de vida equivalentes al 100% del IPREM, que en 2026 son 600 euros al mes. A diferencia del Arraigo Sociolaboral, aquí <strong>no es obligatorio un contrato de trabajo</strong>: los medios pueden acreditarse con un contrato de trabajo o con recursos económicos propios disponibles en España. Si acudes a la vía del vínculo familiar con un extranjero residente, ese familiar debe acreditar su propio 100% del IPREM más otro 100% por ti. Los ingresos deben ser estables y verificables, no un movimiento puntual poco antes de presentar.</p>
-<h2 id="documentacion" class="font-bold text-[#1C3B30] mt-4">Documentación</h2>
-<ul class="lista-guia"><li>Pasaporte completo en vigor</li><li>Certificado de empadronamiento histórico que cubra los dos años</li><li>Certificado de antecedentes penales de tu país y de los países donde hayas residido los últimos cinco años, apostillado y traducido por traductor jurado</li><li>Certificado de antecedentes penales de España</li><li>El Informe de Integración Social o la prueba del vínculo familiar junto con la residencia legal de ese familiar</li><li>Acreditación de medios de vida</li><li>Fotografía reciente</li><li>Justificante del pago de la tasa</li></ul>
+<h2 id="documentacion"><img src="/fieltro/expediente.webp" alt="" width="190" height="190" loading="lazy" decoding="async"><span>Documentación</span></h2>
+<ul><li>Pasaporte completo en vigor</li><li>Certificado de empadronamiento histórico que cubra los dos años</li><li>Certificado de antecedentes penales de tu país y de los países donde hayas residido los últimos cinco años, apostillado y traducido por traductor jurado</li><li>Certificado de antecedentes penales de España</li><li>El Informe de Integración Social o la prueba del vínculo familiar junto con la residencia legal de ese familiar</li><li>Acreditación de medios de vida</li><li>Fotografía reciente</li><li>Justificante del pago de la tasa</li></ul>
 <p>Todo documento extranjero debe ir legalizado o apostillado y traducido.</p>
-<h2 id="tramitacion-y-plazos" class="font-bold text-[#1C3B30] mt-4">Tramitación y plazos</h2>
+<h2 id="tramitacion-y-plazos"><img src="/fieltro/asesoria.webp" alt="" width="190" height="190" loading="lazy" decoding="async"><span>Tramitación y plazos</span></h2>
 <p>El Arraigo Social se presenta cuando tienes toda la documentación lista, sin ventana de fechas, de forma telemática. Si a Extranjería le falta algún documento, envía un requerimiento de subsanación con un plazo de 10 a 15 días hábiles que no se prorroga: dejarlo pasar es la causa más evitable de pérdida del expediente. Concedida la autorización, dispones de un mes para pedir cita y expedir la TIE.</p>
-<h2 id="que-viene-despues" class="font-bold text-[#1C3B30] mt-4">Qué viene después</h2>
+<h2 id="que-viene-despues"><img src="/fieltro/tarjeta.webp" alt="" width="190" height="190" loading="lazy" decoding="async"><span>Qué viene después</span></h2>
 <p>La autorización dura un año. Antes de que caduque se renueva o, más habitualmente, se modifica a una residencia y trabajo ordinaria de cuatro años. A los cinco años de residencia legal continuada puedes solicitar la residencia de larga duración. Y si eres nacional de un país iberoamericano, Andorra, Filipinas, Guinea Ecuatorial o Portugal, o acreditas origen sefardí, a los dos años de residencia legal puedes pedir la nacionalidad española.</p>
-<h2 id="errores-frecuentes-de-denegacion" class="font-bold text-[#1C3B30] mt-4">Errores frecuentes de denegación</h2>
-<ul class="lista-guia"><li>Vacíos de empadronamiento o padrón incoherente con el domicilio real</li><li>Certificado de antecedentes penales caducado o sin apostillar</li><li>Medios de vida insuficientes o mal acreditados</li><li>Informe de Integración desfavorable</li><li>Documentos extranjeros sin legalizar ni traducir</li><li>Elegir mal la vía cuando el caso encajaba mejor en el Arraigo Sociolaboral o en el Arraigo Familiar</li></ul>
+<h2 id="errores-frecuentes-de-denegacion"><img src="/fieltro/recurso.webp" alt="" width="190" height="190" loading="lazy" decoding="async"><span>Errores frecuentes de denegación</span></h2>
+<ul><li>Vacíos de empadronamiento o padrón incoherente con el domicilio real</li><li>Certificado de antecedentes penales caducado o sin apostillar</li><li>Medios de vida insuficientes o mal acreditados</li><li>Informe de Integración desfavorable</li><li>Documentos extranjeros sin legalizar ni traducir</li><li>Elegir mal la vía cuando el caso encajaba mejor en el Arraigo Sociolaboral o en el Arraigo Familiar</li></ul>
 <p>Este artículo es información general y no sustituye el análisis individual de tu caso. Si llevas dos años o más en España y quieres saber si tu expediente está listo, puedes preguntarle a Raíz. Raíz es una agencia de representación administrativa conforme a la Ley 39/2015; no es un despacho de abogados y no interviene en recursos judiciales.</p>
             </div>
 
-            <nav class="mt-12" aria-label="Guías relacionadas">
-                <h2 class="text-2xl text-[#1C3B30]">Sigue leyendo</h2>
-                <ul class="filas-guia">
-                    <li><a href="/guias/arraigo-sociolaboral-guia-2026.html"><svg class="ico" aria-hidden="true"><use href="/iconos.svg#i-arraigo"/></svg><span><span class="etiqueta">Arraigo Sociolaboral</span><b>Arraigo Sociolaboral en 2026: el arraigo con contrato de trabajo</b></span><i aria-hidden="true">→</i></a></li>
-                    <li><a href="/guias/arraigo-socioformativo-guia-2026.html"><svg class="ico" aria-hidden="true"><use href="/iconos.svg#i-arraigo"/></svg><span><span class="etiqueta">Arraigo para la Formación</span><b>Arraigo para la formación (socioformativo) en 2026: requisitos y cómo funciona</b></span><i aria-hidden="true">→</i></a></li>
-                    <li><a href="/guias/renovaciones-modificaciones-residencia-guia-2026.html"><svg class="ico" aria-hidden="true"><use href="/iconos.svg#i-tarjeta"/></svg><span><span class="etiqueta">Renovaciones y Modificaciones</span><b>Renovar o modificar tu autorización de residencia en 2026: plazos y requisitos</b></span><i aria-hidden="true">→</i></a></li>
+            <nav class="g-mas" aria-label="Guías relacionadas">
+                <h2>Sigue leyendo</h2>
+                <ul>
+                    <li><a href="/guias/arraigo-sociolaboral-guia-2026.html"><img src="/fieltro/arraigo.webp" alt="" width="190" height="190" loading="lazy" decoding="async"><span>Arraigo Sociolaboral en 2026: el arraigo con contrato de trabajo</span></a></li>
+                    <li><a href="/guias/arraigo-socioformativo-guia-2026.html"><img src="/fieltro/arraigo.webp" alt="" width="190" height="190" loading="lazy" decoding="async"><span>Arraigo para la formación (socioformativo) en 2026: requisitos y cómo funciona</span></a></li>
+                    <li><a href="/guias/renovaciones-modificaciones-residencia-guia-2026.html"><img src="/fieltro/tarjeta.webp" alt="" width="190" height="190" loading="lazy" decoding="async"><span>Renovar o modificar tu autorización de residencia en 2026: plazos y requisitos</span></a></li>
                 </ul>
             </nav>
-
+            </div></div>
+            <div class="g-cierre"><div class="g-in">
             <div class="cta-guia">
                 <h2>¿Tienes una duda sobre tu caso?</h2>
                 <p>Escríbenos por WhatsApp y te ayudamos a ver por dónde empezar. La primera orientación es gratis, de lunes a viernes de 14:00 a 20:00 (hora de España; en Colombia, de 8:00 a 14:00).</p>
@@ -128,6 +101,7 @@
                 <a href="/#inicio" class="enlace-sec">O pregúntale a nuestro asistente virtual</a>
             </div>
             <p class="aviso-guia">Esta guía es informativa y no sustituye el asesoramiento de un abogado. Raíz es una agencia de representación administrativa (Ley 39/2015) y no gestiona recursos judiciales. Consulta siempre la normativa vigente antes de presentar una solicitud.</p>
+            </div></div>
         </article>
     </main>
 

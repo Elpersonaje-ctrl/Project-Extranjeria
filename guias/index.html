@@ -2,7 +2,7 @@
 <html lang="es">
 <head>
     <meta charset="UTF-8">
-    <meta name="color-scheme" content="light dark">
+    <meta name="color-scheme" content="light">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Guías de extranjería en España | Raíz</title>
     <meta name="description" content="Guías claras y comprobadas con la normativa vigente: arraigos, reagrupación, trabajo, estudios, renovaciones, larga duración, nacionalidad y recursos.">
@@ -18,48 +18,16 @@
     <meta property="og:url" content="https://raizextranjeria.es/guias/">
     <meta property="og:image" content="https://raizextranjeria.es/og-image.png">
     <meta name="twitter:card" content="summary_large_image">
-    <link rel="preload" href="/fuentes/fraunces.woff2" as="font" type="font/woff2" crossorigin>
-    <link rel="preload" href="/fuentes/inter.woff2" as="font" type="font/woff2" crossorigin>
-    <meta name="theme-color" content="#1C3B30">
-    <style>
-        :root { --forest:#1C3B30; --forest-light:#2B5A47; --gold:#B8874B; --gold-texto:#8F6630; --sand:#FAF8F3; --tinte:#ECEEE4; --ink:#1B1916; --ink-soft:#5C554B; --rule:#D9D2C3; --surface:#fff; }
-        body { font-family:'Inter',system-ui,sans-serif; font-size:17px; color:var(--ink); background:var(--sand); -webkit-font-smoothing:antialiased; }
-        h1,h2,h3,h4 { font-family:'Fraunces',Georgia,serif; font-weight:600; letter-spacing:-.015em; text-wrap:balance; }
-        :focus-visible { outline:3px solid var(--gold); outline-offset:3px; }
-        /* Guías con el diseño de la portada (21-12-2026): rayas finas, sin recuadros ni esquinas redondas */
-        .volver { display:inline-flex; align-items:center; min-height:44px; font-weight:600; font-size:15px; color:var(--forest); text-decoration:underline; text-underline-offset:4px; }
-        .meta { display:flex; flex-wrap:wrap; gap:.2rem 1.2rem; margin-top:1.4rem; font-size:13px; letter-spacing:.14em; text-transform:uppercase; color:var(--gold-texto); }
-        .guia h1 { font-size:clamp(34px, 8.5vw, 52px); line-height:1.08; color:var(--forest); margin-top:.7rem; }
-        .guia .raya { height:1px; background:var(--ink); margin:1.8rem 0; }
-        .cuerpo p { line-height:1.75; }
-        .cuerpo ul { list-style:disc; padding-left:1.4rem; }
-        .cuerpo a { color:var(--forest); text-decoration:underline; text-underline-offset:3px; }
-        .cuerpo h2 { font-size:1.5rem; line-height:1.2; color:var(--forest); margin-top:2.2rem; }
-        .cuerpo ul.lista-guia { list-style:none; padding:0; border-top:1px solid var(--rule); }
-        .cuerpo ul.lista-guia li { position:relative; padding:.6rem 0 .6rem 1.6rem; border-bottom:1px solid var(--rule); line-height:1.6; }
-        .cuerpo ul.lista-guia li::before { content:""; position:absolute; left:.1rem; top:1.15rem; width:.7rem; height:1px; background:var(--gold); }
-        .cuerpo h2[id] { scroll-margin-top:84px; }
-        .cta-guia { margin-top:3rem; padding:1.4rem 1.3rem 1.5rem; background:var(--tinte); border-top:2px solid var(--forest); }
-        .cta-guia h2 { font-size:1.6rem; color:var(--forest); }
-        .cta-guia p { margin-top:.5rem; color:var(--ink-soft); }
-        .cta-guia .btn-wa { margin-top:1.2rem; }
-        .enlace-sec { display:inline-flex; align-items:center; min-height:44px; margin-top:.6rem; color:var(--forest); font-weight:600; font-size:16px; text-decoration:underline; text-underline-offset:4px; }
-        .filas-guia { list-style:none; margin:1rem 0 0; padding:0; border-top:1px solid var(--rule); }
-        .filas-guia a { display:flex; align-items:center; gap:14px; padding:16px 0; border-bottom:1px solid var(--rule); text-decoration:none; color:inherit; }
-        .filas-guia a:hover b { text-decoration:underline; text-decoration-color:var(--gold); text-underline-offset:4px; }
-        .filas-guia .etiqueta { display:block; font-size:12.5px; letter-spacing:.14em; text-transform:uppercase; color:var(--gold-texto); }
-        .filas-guia b { display:block; margin-top:4px; font:600 20px/1.25 'Fraunces',Georgia,serif; letter-spacing:-.01em; color:var(--ink); }
-        .filas-guia small { display:block; margin-top:5px; font-size:15px; line-height:1.5; color:var(--ink-soft); }
-        .filas-guia i { margin-left:auto; font-style:normal; font-size:22px; color:var(--gold); flex:none; }
-        .grupo-guias h2 { font-size:clamp(24px, 6vw, 30px); line-height:1.15; color:var(--forest); margin-top:2.6rem; }
-        .aviso-guia { margin-top:2rem; font-size:14.5px; line-height:1.6; color:var(--ink-soft); }
-    </style>
+    <link rel="preload" href="/fuentes/besley.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="/fuentes/atkinson.woff2" as="font" type="font/woff2" crossorigin>
+    <meta name="theme-color" content="#D6E5E2">
     <link rel="stylesheet" href="/comun.css">
-    <link rel="stylesheet" href="/estilos.css">
+    <link rel="stylesheet" href="/portada.css">
+    <link rel="stylesheet" href="/guia.css">
     <script data-goatcounter="https://raizextranjeria.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
     <script src="/wa-clics.js" defer></script>
 </head>
-<body class="flex flex-col min-h-screen">
+<body>
     <!-- CABECERA-COMUN: la escribe Herramientas-Internas/generar_guias.py; cámbiala allí, no aquí -->
     <header class="cab">
         <div class="in">
@@ -71,52 +39,57 @@
     </header>
     <!-- /CABECERA-COMUN -->
 
-    <main class="flex-grow">
-        <div class="guia max-w-3xl mx-auto px-5 py-8 md:py-14">
-            <span class="meta etiqueta">Guías de extranjería</span>
-            <h1>Guías de extranjería en España</h1>
-            <p class="mt-4 text-[#5C554B] leading-relaxed">Explicadas en lenguaje claro y comprobadas contra la normativa vigente (Reglamento de Extranjería, Real Decreto 1155/2024, y Código Civil). Empieza por el momento en que estás.</p>
-            <section class="grupo-guias">
-                <h2><svg class="ico" aria-hidden="true"><use href="/iconos.svg#i-arraigo"/></svg>Vivo en España y aún no tengo papeles</h2>
-                <ul class="filas-guia">
-                    <li><a href="/guias/arraigo-social-guia-2026.html"><svg class="ico" aria-hidden="true"><use href="/iconos.svg#i-arraigo"/></svg><span><span class="etiqueta">Arraigo Social</span><b>Arraigo Social en 2026: guía completa de requisitos y procedimiento</b><small>Los 2 años de permanencia, las dos vías (vínculo familiar o Informe de Integración Social), los medios de vida, la documentación y los errores que retrasan o tumban el expediente.</small></span><i aria-hidden="true">→</i></a></li>
-                    <li><a href="/guias/arraigo-socioformativo-guia-2026.html"><svg class="ico" aria-hidden="true"><use href="/iconos.svg#i-arraigo"/></svg><span><span class="etiqueta">Arraigo para la Formación</span><b>Arraigo para la formación (socioformativo) en 2026: requisitos y cómo funciona</b><small>Qué formaciones sirven, cuándo presentar la solicitud si la matrícula tiene plazo, el informe de integración social, las 30 horas de trabajo permitidas y cómo se prorroga.</small></span><i aria-hidden="true">→</i></a></li>
-                    <li><a href="/guias/arraigo-sociolaboral-guia-2026.html"><svg class="ico" aria-hidden="true"><use href="/iconos.svg#i-arraigo"/></svg><span><span class="etiqueta">Arraigo Sociolaboral</span><b>Arraigo Sociolaboral en 2026: el arraigo con contrato de trabajo</b><small>En qué se diferencia del Arraigo Social, cómo tiene que ser el contrato (20 horas y SMI proporcional), qué debe cumplir el empleador y la novedad de poder trabajar desde la admisión a trámite.</small></span><i aria-hidden="true">→</i></a></li>
-                    <li><a href="/guias/padron-renovar-cada-dos-anos-extranjeros.html"><svg class="ico" aria-hidden="true"><use href="/iconos.svg#i-padron"/></svg><span><span class="etiqueta">Empadronamiento</span><b>Empadronamiento de extranjeros: por qué caduca cada dos años y cómo renovarlo</b><small>Si no eres comunitario y no tienes residencia de larga duración, tu inscripción en el padrón caduca a los dos años aunque tengas papeles. Qué dice la ley, qué pasa si caduca y cómo evitar un hueco que complique tu arraigo o tu nacionalidad.</small></span><i aria-hidden="true">→</i></a></li>
+    <main>
+        <div class="guia">
+            <header class="g-cielo"><div class="g-in con-dibujo">
+                <a href="/" class="volver">Inicio</a><img class="g-dibujo" src="/fieltro/semilla-saluda1.webp" alt="" width="190" height="190" decoding="async">
+                <h1>Guías de extranjería en España</h1>
+                <p class="g-intro">Explicadas en lenguaje claro y comprobadas contra la normativa vigente (Reglamento de Extranjería, Real Decreto 1155/2024, y Código Civil). Empieza por el momento en que estás.</p>
+            </div></header>
+            <div class="g-lee"><div class="g-in">
+            <section class="g-grupo">
+                <h2><img src="/fieltro/arraigo.webp" alt="" width="190" height="190" loading="lazy" decoding="async"><span>Vivo en España y aún no tengo papeles</span></h2>
+                <ul>
+                    <li><a href="/guias/arraigo-social-guia-2026.html"><b>Arraigo Social en 2026: guía completa de requisitos y procedimiento</b><small>Los 2 años de permanencia, las dos vías (vínculo familiar o Informe de Integración Social), los medios de vida, la documentación y los errores que retrasan o tumban el expediente.</small></a></li>
+                    <li><a href="/guias/arraigo-socioformativo-guia-2026.html"><b>Arraigo para la formación (socioformativo) en 2026: requisitos y cómo funciona</b><small>Qué formaciones sirven, cuándo presentar la solicitud si la matrícula tiene plazo, el informe de integración social, las 30 horas de trabajo permitidas y cómo se prorroga.</small></a></li>
+                    <li><a href="/guias/arraigo-sociolaboral-guia-2026.html"><b>Arraigo Sociolaboral en 2026: el arraigo con contrato de trabajo</b><small>En qué se diferencia del Arraigo Social, cómo tiene que ser el contrato (20 horas y SMI proporcional), qué debe cumplir el empleador y la novedad de poder trabajar desde la admisión a trámite.</small></a></li>
+                    <li><a href="/guias/padron-renovar-cada-dos-anos-extranjeros.html"><b>Empadronamiento de extranjeros: por qué caduca cada dos años y cómo renovarlo</b><small>Si no eres comunitario y no tienes residencia de larga duración, tu inscripción en el padrón caduca a los dos años aunque tengas papeles. Qué dice la ley, qué pasa si caduca y cómo evitar un hueco que complique tu arraigo o tu nacionalidad.</small></a></li>
                 </ul>
             </section>
-            <section class="grupo-guias">
-                <h2><svg class="ico" aria-hidden="true"><use href="/iconos.svg#i-familia"/></svg>Quiero tener conmigo a mi familia</h2>
-                <ul class="filas-guia">
-                    <li><a href="/guias/arraigo-familiar-menor-discapacidad-ue.html"><svg class="ico" aria-hidden="true"><use href="/iconos.svg#i-familia"/></svg><span><span class="etiqueta">Arraigo Familiar</span><b>Arraigo Familiar: la vía para quien cuida a un menor o persona con discapacidad de la UE</b><small>Si cuidas a un menor o a una persona con discapacidad con nacionalidad de la Unión Europea, puedes optar a la residencia sin esperar los 2 años que exigen los demás arraigos.</small></span><i aria-hidden="true">→</i></a></li>
-                    <li><a href="/guias/reagrupacion-familiar-requisitos-2026.html"><svg class="ico" aria-hidden="true"><use href="/iconos.svg#i-familia"/></svg><span><span class="etiqueta">Reagrupación Familiar</span><b>Reagrupación Familiar en 2026: a quién puedes traer, ingresos, vivienda y plazos</b><small>Quién puede reagrupar, la lista de familiares reagrupables uno por uno, los ingresos según IPREM, el informe de vivienda adecuada, los plazos reales y qué pasa en caso de separación.</small></span><i aria-hidden="true">→</i></a></li>
-                    <li><a href="/guias/residencia-familiar-ciudadano-espanol-2026.html"><svg class="ico" aria-hidden="true"><use href="/iconos.svg#i-familia"/></svg><span><span class="etiqueta">Familiar de Español</span><b>Residencia de familiar de ciudadano español en 2026: el nuevo régimen</b><small>Desde 2025 los familiares de españoles tienen un régimen propio, distinto del comunitario: autorización de 5 años y trabajo automático, pero con un requisito de dependencia económica para ascendientes e hijos mayores de 26 que conviene entender bien.</small></span><i aria-hidden="true">→</i></a></li>
-                    <li><a href="/guias/dependencia-economica-51-pib-familiares.html"><svg class="ico" aria-hidden="true"><use href="/iconos.svg#i-familia"/></svg><span><span class="etiqueta">Familiar de Español</span><b>La regla del 51 % del PIB para traer a tus padres: qué es y qué pasa si no llegas</b><small>Para traer a tus padres o a un hijo mayor de 26 hay que demostrar que dependen de ti. El 51 % del PIB per cápita de su país es una presunción que lo facilita, no un requisito cerrado. Qué dice el Reglamento, qué pasa si no llegas y qué cambió el Tribunal Supremo en 2026.</small></span><i aria-hidden="true">→</i></a></li>
+            <section class="g-grupo">
+                <h2><img src="/fieltro/familia.webp" alt="" width="190" height="190" loading="lazy" decoding="async"><span>Quiero tener conmigo a mi familia</span></h2>
+                <ul>
+                    <li><a href="/guias/arraigo-familiar-menor-discapacidad-ue.html"><b>Arraigo Familiar: la vía para quien cuida a un menor o persona con discapacidad de la UE</b><small>Si cuidas a un menor o a una persona con discapacidad con nacionalidad de la Unión Europea, puedes optar a la residencia sin esperar los 2 años que exigen los demás arraigos.</small></a></li>
+                    <li><a href="/guias/reagrupacion-familiar-requisitos-2026.html"><b>Reagrupación Familiar en 2026: a quién puedes traer, ingresos, vivienda y plazos</b><small>Quién puede reagrupar, la lista de familiares reagrupables uno por uno, los ingresos según IPREM, el informe de vivienda adecuada, los plazos reales y qué pasa en caso de separación.</small></a></li>
+                    <li><a href="/guias/residencia-familiar-ciudadano-espanol-2026.html"><b>Residencia de familiar de ciudadano español en 2026: el nuevo régimen</b><small>Desde 2025 los familiares de españoles tienen un régimen propio, distinto del comunitario: autorización de 5 años y trabajo automático, pero con un requisito de dependencia económica para ascendientes e hijos mayores de 26 que conviene entender bien.</small></a></li>
+                    <li><a href="/guias/dependencia-economica-51-pib-familiares.html"><b>La regla del 51 % del PIB para traer a tus padres: qué es y qué pasa si no llegas</b><small>Para traer a tus padres o a un hijo mayor de 26 hay que demostrar que dependen de ti. El 51 % del PIB per cápita de su país es una presunción que lo facilita, no un requisito cerrado. Qué dice el Reglamento, qué pasa si no llegas y qué cambió el Tribunal Supremo en 2026.</small></a></li>
                 </ul>
             </section>
-            <section class="grupo-guias">
-                <h2><svg class="ico" aria-hidden="true"><use href="/iconos.svg#i-trabajo"/></svg>Vengo a trabajar o a estudiar</h2>
-                <ul class="filas-guia">
-                    <li><a href="/guias/residencia-trabajo-cuenta-ajena-2026.html"><svg class="ico" aria-hidden="true"><use href="/iconos.svg#i-trabajo"/></svg><span><span class="etiqueta">Residencia y Trabajo</span><b>Residencia y trabajo por cuenta ajena en 2026: guía completa</b><small>La solicitud la presenta el empleador. Cómo se supera la situación nacional de empleo, qué debe cumplir la empresa y el trabajador, los plazos y los límites de la autorización inicial.</small></span><i aria-hidden="true">→</i></a></li>
-                    <li><a href="/guias/residencia-trabajo-cuenta-propia-2026.html"><svg class="ico" aria-hidden="true"><use href="/iconos.svg#i-trabajo"/></svg><span><span class="etiqueta">Residencia y Trabajo</span><b>Residencia y trabajo por cuenta propia en 2026: montar tu negocio en España</b><small>Los cuatro requisitos, qué tiene que demostrar el plan de negocio, la inversión, el alta en autónomos y los plazos de la autorización de residencia por cuenta propia.</small></span><i aria-hidden="true">→</i></a></li>
-                    <li><a href="/guias/visado-estudios-espana-guia-2026.html"><svg class="ico" aria-hidden="true"><use href="/iconos.svg#i-estudios"/></svg><span><span class="etiqueta">Estudiantes</span><b>Visado de estudios en España 2026: guía completa paso a paso</b><small>Qué puedes estudiar y dónde, cuánto dinero tienes que demostrar, los plazos legales y el calendario académico, y los errores que hacen que te denieguen el visado de estudiante.</small></span><i aria-hidden="true">→</i></a></li>
-                    <li><a href="/guias/modificacion-estudios-trabajo.html"><svg class="ico" aria-hidden="true"><use href="/iconos.svg#i-estudios"/></svg><span><span class="etiqueta">Estudiantes</span><b>Modificación de Estancia por Estudios a Trabajo</b><small>Si has completado tu carrera o máster recientemente en un centro de estudios de España, te explicamos cómo regularizar tu residencia laboral.</small></span><i aria-hidden="true">→</i></a></li>
+            <section class="g-grupo">
+                <h2><img src="/fieltro/trabajo.webp" alt="" width="190" height="190" loading="lazy" decoding="async"><span>Vengo a trabajar o a estudiar</span></h2>
+                <ul>
+                    <li><a href="/guias/residencia-trabajo-cuenta-ajena-2026.html"><b>Residencia y trabajo por cuenta ajena en 2026: guía completa</b><small>La solicitud la presenta el empleador. Cómo se supera la situación nacional de empleo, qué debe cumplir la empresa y el trabajador, los plazos y los límites de la autorización inicial.</small></a></li>
+                    <li><a href="/guias/residencia-trabajo-cuenta-propia-2026.html"><b>Residencia y trabajo por cuenta propia en 2026: montar tu negocio en España</b><small>Los cuatro requisitos, qué tiene que demostrar el plan de negocio, la inversión, el alta en autónomos y los plazos de la autorización de residencia por cuenta propia.</small></a></li>
+                    <li><a href="/guias/visado-estudios-espana-guia-2026.html"><b>Visado de estudios en España 2026: guía completa paso a paso</b><small>Qué puedes estudiar y dónde, cuánto dinero tienes que demostrar, los plazos legales y el calendario académico, y los errores que hacen que te denieguen el visado de estudiante.</small></a></li>
+                    <li><a href="/guias/modificacion-estudios-trabajo.html"><b>Modificación de Estancia por Estudios a Trabajo</b><small>Si has completado tu carrera o máster recientemente en un centro de estudios de España, te explicamos cómo regularizar tu residencia laboral.</small></a></li>
                 </ul>
             </section>
-            <section class="grupo-guias">
-                <h2><svg class="ico" aria-hidden="true"><use href="/iconos.svg#i-tarjeta"/></svg>Ya tengo papeles: renovar o dar el siguiente paso</h2>
-                <ul class="filas-guia">
-                    <li><a href="/guias/renovaciones-modificaciones-residencia-guia-2026.html"><svg class="ico" aria-hidden="true"><use href="/iconos.svg#i-tarjeta"/></svg><span><span class="etiqueta">Renovaciones y Modificaciones</span><b>Renovar o modificar tu autorización de residencia en 2026: plazos y requisitos</b><small>Cuándo pedir la renovación para no quedarte sin papeles, qué pasa si se te pasa la fecha, cómo se prorroga un arraigo, cómo pasar del arraigo a una autorización de residencia y trabajo de cuatro años y qué hacer al año si tus papeles vienen de la regularización extraordinaria de 2026.</small></span><i aria-hidden="true">→</i></a></li>
-                    <li><a href="/guias/residencia-larga-duracion-guia-2026.html"><svg class="ico" aria-hidden="true"><use href="/iconos.svg#i-larga"/></svg><span><span class="etiqueta">Residencia de Larga Duración</span><b>Residencia de larga duración en 2026: nacional o UE, requisitos y ausencias permitidas</b><small>Los cinco años de residencia legal, cuánto tiempo puedes pasar fuera sin romper la continuidad, la diferencia entre larga duración nacional y larga duración-UE, la documentación y el plazo de tres meses con silencio positivo.</small></span><i aria-hidden="true">→</i></a></li>
-                    <li><a href="/guias/nacionalidad-espanola-residencia-guia-2026.html"><svg class="ico" aria-hidden="true"><use href="/iconos.svg#i-nacionalidad"/></svg><span><span class="etiqueta">Nacionalidad</span><b>Nacionalidad española por residencia en 2026: requisitos, exámenes y plazos</b><small>Cuántos años de residencia legal necesitas según tu país (10, 5, 2 o 1), los exámenes CCSE y DELE y quién está exento, la documentación, el plazo de un año y el paso final de la jura.</small></span><i aria-hidden="true">→</i></a></li>
+            <section class="g-grupo">
+                <h2><img src="/fieltro/tarjeta.webp" alt="" width="190" height="190" loading="lazy" decoding="async"><span>Ya tengo papeles: renovar o dar el siguiente paso</span></h2>
+                <ul>
+                    <li><a href="/guias/renovaciones-modificaciones-residencia-guia-2026.html"><b>Renovar o modificar tu autorización de residencia en 2026: plazos y requisitos</b><small>Cuándo pedir la renovación para no quedarte sin papeles, qué pasa si se te pasa la fecha, cómo se prorroga un arraigo, cómo pasar del arraigo a una autorización de residencia y trabajo de cuatro años y qué hacer al año si tus papeles vienen de la regularización extraordinaria de 2026.</small></a></li>
+                    <li><a href="/guias/residencia-larga-duracion-guia-2026.html"><b>Residencia de larga duración en 2026: nacional o UE, requisitos y ausencias permitidas</b><small>Los cinco años de residencia legal, cuánto tiempo puedes pasar fuera sin romper la continuidad, la diferencia entre larga duración nacional y larga duración-UE, la documentación y el plazo de tres meses con silencio positivo.</small></a></li>
+                    <li><a href="/guias/nacionalidad-espanola-residencia-guia-2026.html"><b>Nacionalidad española por residencia en 2026: requisitos, exámenes y plazos</b><small>Cuántos años de residencia legal necesitas según tu país (10, 5, 2 o 1), los exámenes CCSE y DELE y quién está exento, la documentación, el plazo de un año y el paso final de la jura.</small></a></li>
                 </ul>
             </section>
-            <section class="grupo-guias">
-                <h2><svg class="ico" aria-hidden="true"><use href="/iconos.svg#i-recurso"/></svg>Me han denegado la solicitud</h2>
-                <ul class="filas-guia">
-                    <li><a href="/guias/recurso-denegacion-extranjeria-guia-2026.html"><svg class="ico" aria-hidden="true"><use href="/iconos.svg#i-recurso"/></svg><span><span class="etiqueta">Recursos Administrativos</span><b>Me denegaron el permiso de residencia: cómo recurrir y en qué plazos (2026)</b><small>Qué hacer si Extranjería deniega tu solicitud: el recurso de reposición en un mes, el contencioso-administrativo en dos meses, qué hacer si no te contestan y cuándo conviene volver a presentar en lugar de recurrir.</small></span><i aria-hidden="true">→</i></a></li>
+            <section class="g-grupo">
+                <h2><img src="/fieltro/recurso.webp" alt="" width="190" height="190" loading="lazy" decoding="async"><span>Me han denegado la solicitud</span></h2>
+                <ul>
+                    <li><a href="/guias/recurso-denegacion-extranjeria-guia-2026.html"><b>Me denegaron el permiso de residencia: cómo recurrir y en qué plazos (2026)</b><small>Qué hacer si Extranjería deniega tu solicitud: el recurso de reposición en un mes, el contencioso-administrativo en dos meses, qué hacer si no te contestan y cuándo conviene volver a presentar en lugar de recurrir.</small></a></li>
                 </ul>
             </section>
+            </div></div>
+            <div class="g-cierre"><div class="g-in">
             <div class="cta-guia">
                 <h2>¿No encuentras tu caso?</h2>
                 <p>Escríbenos por WhatsApp y te ayudamos a ver por dónde empezar. La primera orientación es gratis, de lunes a viernes de 14:00 a 20:00 (hora de España; en Colombia, de 8:00 a 14:00).</p>
@@ -124,6 +97,7 @@
                 <a href="/#inicio" class="enlace-sec">O pregúntale a nuestro asistente virtual</a>
             </div>
             <p class="aviso-guia">Estas guías son informativas y no sustituyen el asesoramiento de un abogado. Raíz es una agencia de representación administrativa (Ley 39/2015) y no gestiona recursos judiciales.</p>
+            </div></div>
         </div>
     </main>
 

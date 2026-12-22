@@ -127,3 +127,4 @@ details.momento{display:block;padding:0}.momentos{border:0}
  .sec>.in,.fin .in{max-width:1040px}
  .n1{top:12px;right:1%;width:190px}.n2{top:455px;left:calc(50% - 190px);right:auto;width:118px}.n3{top:440px;right:1%;width:104px}}
 .precio .cifra:not(:has(small)) .fi{grid-row:auto}
+.fin .btn-wa{color:#06281A}

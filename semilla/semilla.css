@@ -1,0 +1,28 @@
+/* Semilla de Raíz: capa decorativa que acompaña la lectura de la guía. No recibe toques salvo el bocadillo final. */
+.sm-capa{position:fixed;inset:0;z-index:45;pointer-events:none;overflow:hidden}
+.sm-capa img{position:absolute;display:block;user-select:none;-webkit-user-drag:none}
+.sm-rama{top:0;left:0;will-change:transform}
+.sm-tierra{position:relative;margin:2.5rem 0 0;pointer-events:none}
+.sm-tierra img{position:absolute;bottom:0;left:50%;transform:translateX(-50%);filter:drop-shadow(0 10px 14px rgba(33,27,20,.18))}
+.sm-semilla{position:absolute;left:0;top:0;will-change:transform}
+.sm-semilla .sm-giro{position:absolute;inset:0;transform-origin:50% 12%}
+.sm-semilla img{inset:0;width:100%;height:100%;opacity:0;transform:scale(var(--k,1));transform-origin:50% 88%;filter:drop-shadow(0 8px 10px rgba(33,27,20,.22))}
+.sm-semilla img.on{opacity:1;transform:scale(var(--k,1))}
+.sm-colgando .sm-giro{animation:sm-columpio 2.6s steps(7) infinite alternate}
+@keyframes sm-columpio{from{transform:rotate(-5deg)}to{transform:rotate(5deg)}}
+.sm-quieta img.on{animation:sm-respira 2.4s steps(4) infinite alternate}
+@keyframes sm-respira{from{transform:scale(var(--k,1))}to{transform:scale(calc(var(--k,1) * 1.03)) translateY(-1%)}}
+.sm-viento{position:absolute;width:70px;height:40px;opacity:0;transition:opacity .4s}
+.sm-viento.on{opacity:.7}
+.sm-viento path{fill:none;stroke:#7E9A86;stroke-width:2.2;stroke-linecap:round;stroke-dasharray:60;animation:sm-sopla 1.6s linear infinite}
+.sm-viento path:nth-child(2){animation-delay:.5s}
+@keyframes sm-sopla{from{stroke-dashoffset:60}to{stroke-dashoffset:-60}}
+.sm-bocadillo{position:absolute;left:0;top:0;max-width:190px;background:#fff;color:#211B14;border:2px dashed #1C3B30;border-radius:16px;padding:9px 13px;font:600 16px/1.3 Atkinson,system-ui,sans-serif;box-shadow:0 8px 20px -10px rgba(33,27,20,.35);opacity:0;transform:translateY(6px) scale(.96);transition:opacity .25s,transform .35s cubic-bezier(.3,1.6,.5,1);white-space:normal}
+.sm-bocadillo.on{opacity:1;transform:none}
+.sm-bocadillo a{color:#1F7A4A;pointer-events:auto;text-decoration:underline;text-underline-offset:2px}
+.sm-bocadillo.con-enlace.on{pointer-events:auto}
+.sm-cerrar{position:absolute;left:12px;bottom:16px;visibility:hidden;pointer-events:auto;width:44px;height:44px;border-radius:50%;border:2px dashed #1C3B30;background:rgba(255,255,255,.92);color:#4A4032;font:600 20px/1 Atkinson,system-ui,sans-serif;display:grid;place-items:center;cursor:pointer;opacity:0;transition:opacity .3s}
+.sm-cerrar.on{opacity:1;visibility:visible}
+.sm-semilla.sm-aparta{transition:transform .5s ease-in-out}
+.sm-cerrar:focus-visible{outline:2px solid #B8874B;outline-offset:2px}
+@media (prefers-reduced-motion:reduce){.sm-colgando .sm-giro,.sm-quieta img.on,.sm-viento path{animation:none}.sm-semilla img{transition:opacity .15s}}
