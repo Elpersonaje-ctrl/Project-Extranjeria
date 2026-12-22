@@ -163,11 +163,11 @@
         .paso p { font-size: 16.5px; color: var(--suave); }
         @media (prefers-reduced-motion: reduce) { .semilla .brote, .semilla .raiz, .paso .n { transition: none; } }
         .equipo p { color: var(--suave); }
-        /* 01 · La semilla pregunta; al elegir una frase echa raíces y se abre solo lo suyo */
-        .pregunta { display: grid; grid-template-columns: 80px minmax(0, 1fr); gap: 18px; align-items: center; margin-bottom: 20px; }
-        .pregunta .semilla { position: static; width: 80px; height: 146px; }
+        /* 01 · Brote (personaje de los vídeos, recortado de A-brote-original.png) pregunta; al elegir una frase da un saltito y se abre solo lo suyo */
+        .pregunta { display: grid; grid-template-columns: 112px minmax(0, 1fr); gap: 18px; align-items: center; margin-bottom: 20px; }
+        .brote-img { display: block; width: 100%; height: auto; }
         .pregunta .sub { margin-bottom: 0; }
-        .pregunta .brote, #guias:has(details[open]) .pregunta .raiz { stroke-dashoffset: 0; opacity: 1; }
+        @media (prefers-reduced-motion: no-preference) { #guias:has(details[open]) .brote-img { animation: saltito .45s ease-out; } @keyframes saltito { 40% { transform: translateY(-9px); } } }
         details.momento { display: block; padding: 0; }
         .momento summary { display: grid; grid-template-columns: 38px minmax(0, 1fr) 20px; gap: 16px; align-items: center; min-height: 64px; padding: 12px 0; cursor: pointer; list-style: none; font: 600 20px/1.25 var(--tit); color: var(--bosque); }
         .momento summary::-webkit-details-marker { display: none; }
@@ -177,7 +177,7 @@
         .momento summary:focus-visible { outline: 2px solid var(--bosque); outline-offset: 2px; }
         .momento .resp { margin: 0 0 18px 54px; padding: 14px 16px 10px; background: var(--blanco); border: 2px solid var(--bosque); border-radius: 4px; }
         .momento .resp p { margin: 0 0 6px; }
-        @media (max-width: 480px) { .pregunta { grid-template-columns: 52px minmax(0, 1fr); gap: 14px; align-items: start; } .pregunta .semilla { width: 52px; height: 95px; } .momento .resp { margin-left: 0; } }
+        @media (max-width: 480px) { .pregunta { grid-template-columns: 84px minmax(0, 1fr); gap: 14px; } .momento .resp { margin-left: 0; } }
         .equipo p + p { margin-top: 12px; }
 
         @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } .flota { transition: none; } }
@@ -251,16 +251,7 @@
                 <div class="num"><span>01</span><span>Tu situación</span></div>
                 <a class="ahora" id="servicios" href="/arraigo-extraordinario/"><b>¿Tienes el arraigo extraordinario de 2026?</b><span>Calcula cuándo presentar y mira si puedes hacerlo tú</span></a>
                 <div class="pregunta">
-                    <svg class="semilla" viewBox="12 12 36 66" aria-hidden="true">
-                        <path class="raiz" pathLength="1" d="M28 49c-1 9 0 17 2 27"/>
-                        <path class="raiz" pathLength="1" d="M27 52c-6 3-10 9-12 16"/>
-                        <path class="raiz" pathLength="1" d="M29 53c6 2 10 7 12 14"/>
-                        <path class="brote" pathLength="1" d="M28 31c0-6 1-11 3-15"/>
-                        <path class="brote hoja" pathLength="1" d="M31 17c-6-4-13-2-15 4 6 3 12 1 15-4z"/>
-                        <path class="brote hoja" pathLength="1" d="M30 21c5-5 12-6 15-1-5 4-11 4-15 1z"/>
-                        <path class="cuerpo" d="M28 30c6 3 8 12 0 20-8-8-6-17 0-20z"/>
-                        <path class="veta" d="M28 33v14"/>
-                    </svg>
+                    <img class="brote-img" src="/brote.webp" alt="" width="360" height="551" loading="lazy" decoding="async">
                     <div>
                         <h2>Hola, ¿me cuentas en qué momento estás?</h2>
                         <p class="sub">Toca la frase que más se parezca a tu caso y te enseño las guías que te pueden ayudar.</p>
