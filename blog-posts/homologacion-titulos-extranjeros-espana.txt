@@ -1,0 +1,83 @@
+TITULO: Homologar tu título extranjero en España: qué pedir, documentos y plazos
+CATEGORIA: homologacion
+CATEGORIA_VISIBLE: Homologación de títulos
+FECHA: 22 DIC 2026
+RESUMEN: Homologación, equivalencia o convalidación: cuál te toca según lo que estudiaste y para qué lo quieres. Documentos, tasa, plazos y qué cambia el 17 de enero de 2027.
+TITULO_SEO: Homologar un título extranjero en España
+DESCRIPCION: Homologación, equivalencia o convalidación: cuál te toca, documentos, tasa y plazos, y qué cambia el 17 de enero de 2027 con el Real Decreto 1074/2026.
+RELACIONADAS: residencia-trabajo-cuenta-ajena-2026, visado-estudios-espana-guia-2026, arraigo-socioformativo-guia-2026
+---CONTENIDO---
+<p class="font-bold">Lo que estudiaste en tu país puede valer en España, pero no todos los títulos siguen el mismo camino. Antes de pagar una tasa, aclara dos cosas: qué estudiaste y para qué lo necesitas. De eso depende qué tienes que pedir.</p>
+
+<h4>Qué trámite te toca</h4>
+
+<ul>
+<li><strong>Homologación:</strong> si tu título universitario da acceso a una profesión regulada, como medicina, enfermería, fisioterapia, farmacia, magisterio, arquitectura o algunas ingenierías. Si tienes la nacionalidad de un país de la Unión Europea y tu profesión reconocida en otro, hay un procedimiento propio.</li>
+<li><strong>Declaración de equivalencia:</strong> si tu título universitario no lleva a una profesión regulada. Reconoce tu nivel de estudios (Grado o Máster) y sirve, por ejemplo, para seguir estudiando o presentarte a procesos de selección. No te permite ejercer una profesión regulada.</li>
+<li><strong>Convalidación de estudios universitarios:</strong> si quieres continuar la carrera aquí. Se pide a la universidad española donde vas a estudiar.</li>
+<li><strong>Estudios no universitarios:</strong> si terminaste la secundaria, el bachillerato o una formación profesional. Es otro procedimiento, que explicamos más abajo.</li>
+</ul>
+
+<p>Si tu profesión no está regulada, la ley no te exige homologar el título para trabajar en ella, aunque una empresa puede pedirte que acredites tus estudios.</p>
+
+<h4>Homologar el título no te da papeles</h4>
+
+<p>Es un trámite distinto de la residencia. Tener el título homologado no te autoriza a vivir ni a trabajar en España: para eso necesitas tu propio permiso. Los dos trámites se piden por separado y ante organismos diferentes.</p>
+
+<h4>Qué cambia el 17 de enero de 2027</h4>
+
+<p>El Real Decreto 1074/2026, publicado en el BOE el 28 de noviembre de 2026, regula de nuevo el reconocimiento de títulos universitarios extranjeros. Entra en vigor el 17 de enero de 2027. Hasta ese día se aplica el Real Decreto 889/2022.</p>
+
+<ul>
+<li><strong>Si pides la homologación o la equivalencia antes de esa fecha,</strong> tu expediente empieza con las reglas de 2022. Después tendrás treinta días naturales, contados desde el 17 de enero, para pedir que se tramite con las nuevas.</li>
+<li><strong>Si la pides después,</strong> se aplican directamente las reglas nuevas.</li>
+<li><strong>Más tiempo para completar formación:</strong> si te conceden la homologación con condiciones, la norma nueva da hasta cinco años para superarlas. Antes eran cuatro.</li>
+</ul>
+
+<h4>Documentos para un título universitario</h4>
+
+<ul>
+<li>Documento de identidad en vigor: pasaporte o NIE.</li>
+<li>El título, o el certificado que acredita que se ha expedido.</li>
+<li>El certificado académico de la universidad, con la duración oficial de la carrera, las asignaturas aprobadas y las horas. Para la homologación hacen falta las horas de cada asignatura y, con la norma nueva, también las de prácticas.</li>
+<li>El justificante de pago de la tasa.</li>
+<li>Para la homologación, un certificado de español de nivel B2 o superior. No se pide a quien tiene la nacionalidad de un país donde el español es lengua oficial.</li>
+<li>Desde el 17 de enero de 2027, el certificado de empadronamiento si estás empadronado en España y no autorizas a que consulten tus datos.</li>
+</ul>
+
+<p>El título y el certificado académico tienen que llevar la apostilla de La Haya o, si tu país no forma parte de ese convenio, la legalización por vía diplomática. Si no están en español, también necesitan traducción oficial. Los documentos expedidos en la Unión Europea, el Espacio Económico Europeo o Suiza no necesitan legalización.</p>
+
+<h4>Cuánto cuesta y cuánto tarda</h4>
+
+<p>Hay que pagar una tasa oficial por cada solicitud (modelo 790, código 107). El importe vigente está en la <a href="https://www.ciencia.gob.es/Universidades/validate/tasa.html" target="_blank" rel="noopener">web del Ministerio de Ciencia, Innovación y Universidades</a>. Si te deniegan la solicitud, la tasa no se devuelve.</p>
+
+<p>El plazo legal para resolver es de seis meses. Si pasa ese tiempo sin respuesta, puedes entender que la solicitud está denegada y recurrir, aunque el Ministerio sigue obligado a contestar.</p>
+
+<h4>Cómo se presenta</h4>
+
+<p>La solicitud de un título universitario se hace solo por internet, en la sede electrónica del Ministerio. Puedes presentarla tú con certificado electrónico o hacerlo por medio de un representante. Las notificaciones también llegan por internet, así que revísalas a menudo: si falta algún documento, los plazos para aportarlo son cortos.</p>
+
+<h4>Si estudiaste secundaria, bachillerato o formación profesional</h4>
+
+<p>Lo lleva el Ministerio de Educación, Formación Profesional y Deportes. En Galicia, Cataluña y el País Vasco esta competencia está traspasada a la comunidad autónoma. Puedes pedirlo en cualquier momento del año.</p>
+
+<ul>
+<li>Necesitas tu documento de identidad, el título o diploma y el certificado con los cursos, las asignaturas y las notas.</li>
+<li>Los documentos también deben ir legalizados y, si no están en español, con traducción oficial.</li>
+<li>Se paga una tasa, salvo para homologar el Graduado en ESO, que es gratis.</li>
+<li>El plazo para resolver es de tres meses desde que el expediente está completo.</li>
+</ul>
+
+<p>Mientras esperas la respuesta, puedes usar el «volante de inscripción condicional». Con el sello del registro, te permite matricularte o presentarte a exámenes oficiales de forma provisional. Si después te deniegan la homologación, esa matrícula queda sin efecto.</p>
+
+<h4>Errores que conviene evitar</h4>
+
+<ul>
+<li>Pedir la homologación cuando lo que necesitas es la equivalencia, o al revés.</li>
+<li>Traducir el título antes de apostillarlo: la apostilla también tiene que quedar traducida.</li>
+<li>Presentar un certificado de notas sin horas ni duración de la carrera.</li>
+<li>Venir a España sin haber legalizado los documentos: hacerlo desde aquí suele ser más lento.</li>
+<li>Presentar un título propio o de un centro que no es oficial en su país: no se puede homologar.</li>
+</ul>
+
+<p>Este artículo es información general y no sustituye el análisis individual de tu caso. Si no sabes qué trámite te toca, puedes preguntarle a Raíz. Raíz es una agencia de representación administrativa conforme a la Ley 39/2015; no es un despacho de abogados y no interviene en recursos judiciales.</p>
