@@ -35,6 +35,7 @@ RELACIONADAS: residencia-larga-duracion-guia-2026, nacionalidad-espanola-residen
 <h4 class="font-bold text-[#1C3B30] mt-4">Si tus papeles vienen de la regularización extraordinaria de 2026</h4>
 
 <p>La autorización de la regularización extraordinaria (disposiciones adicionales vigésima y vigesimoprimera del Reglamento, añadidas por el Real Decreto 316/2026) dura <strong>un año</strong>. Al terminar ese año no se "renueva": en los <strong>dos meses anteriores</strong> a que caduque hay que pedir una <strong>modificación</strong> conforme al artículo 191, la misma que se explica en el apartado anterior.</p>
+<p><a href="/arraigo-extraordinario/"><strong>Calcula tus fechas y mira cómo presentarlo</strong></a> en nuestra página sobre el arraigo extraordinario.</p>
 
 <ul>
 <li>Como ya llevarás un año con residencia legal y esa autorización te permitía trabajar, se te piden los requisitos de renovación del artículo 80 (por cuenta ajena) o del 86 (por cuenta propia), y la nueva autorización dura <strong>cuatro años</strong>.</li>
